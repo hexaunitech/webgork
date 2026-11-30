@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebGrok | Website Development & Custom Web Solutions</title>
+    <meta name="description"
+        content="WebGrok builds professional business websites, landing pages, e-commerce stores, and custom web applications. Discuss your project with our team.">
+
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ============================================================
+       SECTION 1: HEADER / NAVBAR
+  ============================================================= -->
+    <header class="navbar">
+        <div class="navbar-inner">
+
+            <!-- Logo -->
+            <a href="/" class="brand">
+                <span class="brand-mark"><i class="fas fa-code"></i></span>
+                <span class="brand-name">Web<span>Grok</span></span>
+            </a>
+
+            <!-- Desktop navigation -->
+            <nav class="nav-links" aria-label="Primary">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#work">Work</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <!-- Actions -->
+            <div class="nav-actions">
+                <a href="https://wa.me/923107454676?text=Hi%20WebGrok%2C%20I%20came%20across%20your%20website%20and%20would%20like%20to%20discuss%20a%20project.%20Can%20we%20talk%3F"
+                    class="whatsapp-link" target="_blank" rel="noopener" aria-label="WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>WhatsApp</span>
+                </a>
+                <a href="#contact" class="btn-primary">
+                    Get a Free Consultation
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <!-- Mobile menu toggle -->
+            <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+
+        <!-- Mobile menu -->
+        <nav class="mobile-menu" aria-label="Mobile">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#work">Work</a>
+            <a href="#contact">Contact</a>
+            <a href="#contact" class="btn-primary mobile-cta">Get a Free Consultation</a>
+        </nav>
+    </header>
+
+
+    <!-- ============================================================
+       SECTION 2: HERO
+  ============================================================= -->
+    <section class="hero" id="home">
+
+        <!-- Background layers -->
+        <div class="hero-bg" aria-hidden="true">
+            <div class="hero-orb hero-orb-1"></div>
+            <div class="hero-orb hero-orb-2"></div>
+            <div class="hero-grid"></div>
+        </div>
+
+        <div class="hero-container">
+
+            <!-- LEFT: Content -->
+            <div class="hero-content">
+
+                <span class="hero-eyebrow">
+                    <span class="eyebrow-dot"></span>
+                    Web Development &amp; Digital Solutions
+                </span>
+
+                <h1 class="hero-headline">
+                    Build a Website That
+                    <span class="gradient-text">Moves Your Business</span>
+                    Forward.
+                </h1>
+
+                <p class="hero-subtext">
+                    From business websites and high-converting landing pages to custom
+                    web applications, WebGrok builds reliable digital experiences
+                    designed around your goals.
+                </p>
+
+                <div class="hero-ctas">
+                    <a href="#contact" class="btn-primary btn-lg">
+                        Discuss Your Project
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#services" class="btn-secondary btn-lg">
+                        <i class="fas fa-compass"></i>
+                        Explore Our Services
+                    </a>
+                </div>
+
+                <!-- Trust line -->
+                <ul class="trust-line">
+                    <li><i class="fas fa-check-circle"></i> Clear communication</li>
+                    <li><i class="fas fa-check-circle"></i> Practical solutions</li>
+                    <li><i class="fas fa-check-circle"></i> Ongoing support</li>
+                </ul>
+
+            </div>
+
+            <!-- RIGHT: Visual — browser mockup with code -->
+            <div class="hero-visual">
+
+                <!-- Floating stat card 1 -->
+                <div class="float-card float-card-1">
+                    <span class="float-icon orange"><i class="fas fa-mobile-screen"></i></span>
+                    <div>
+                        <strong>100% Responsive</strong>
+                        <small>Mobile-first by default</small>
+                    </div>
+                </div>
+
+                <!-- Floating stat card 2 -->
+                <div class="float-card float-card-2">
+                    <span class="float-icon purple"><i class="fas fa-rocket"></i></span>
+                    <div>
+                        <strong>Fast to Launch</strong>
+                        <small>Clear scope, real timelines</small>
+                    </div>
+                </div>
+
+                <!-- Browser mockup -->
+                <div class="browser-mockup">
+                    <div class="browser-bar">
+                        <div class="browser-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <div class="browser-url">
+                            <i class="fas fa-lock"></i> webgrok.online
+                        </div>
+                    </div>
+
+                    <div class="browser-body">
+                        <div class="mock-head">
+                            <span class="mock-tag">WebGrok Build</span>
+                            <span class="mock-status"><i class="fas fa-circle"></i> Live</span>
+                        </div>
+
+                        <div class="mock-code">
+                            <div class="code-line"><span class="c-keyword">const</span> website = <span
+                                    class="c-fn">await</span> build({</div>
+                            <div class="code-line indent"><span class="c-prop">pages</span>: <span
+                                    class="c-string">'business'</span>,</div>
+                            <div class="code-line indent"><span class="c-prop">responsive</span>: <span
+                                    class="c-bool">true</span>,</div>
+                            <div class="code-line indent"><span class="c-prop">seo</span>: <span
+                                    class="c-string">'foundation'</span>,</div>
+                            <div class="code-line indent"><span class="c-prop">support</span>: <span
+                                    class="c-bool">true</span></div>
+                            <div class="code-line">});</div>
+                        </div>
+
+                        <div class="mock-footer">
+                            <div class="mock-avatars">
+                                <span>WG</span><span>UX</span><span>DEV</span>
+                            </div>
+                            <span class="mock-meta">Project delivered ✓</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- decorative glow ring -->
+                <div class="visual-ring" aria-hidden="true"></div>
+            </div>
+
+        </div>
+
+        <!-- Bottom fade -->
+        <div class="hero-fade" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============================================================
+       SECTION 3: SHORT INTRODUCTION
+  ============================================================= -->
+    <section class="intro" id="about">
+        <div class="intro-container">
+            <div class="intro-glow" aria-hidden="true"></div>
+
+            <div class="intro-content">
+                <span class="section-eyebrow">
+                    <span class="eyebrow-dot"></span>
+                    Why Your Website Matters
+                </span>
+
+                <h2 class="section-heading">
+                    Your Business Deserves More Than
+                    <span class="gradient-text">Just a Website.</span>
+                </h2>
+
+                <p class="intro-copy">
+                    Your website is often the first place customers meet your business.
+                    We help you make that first impression count with thoughtful design,
+                    clean development, useful functionality, and a structure that makes
+                    it easy for visitors to take the next step.
+                </p>
+
+                <a href="#services" class="btn-secondary">
+                    <i class="fas fa-layer-group"></i>
+                    See What We Build
+                </a>
+            </div>
+
+            <div class="intro-stats">
+                <div class="stat-card">
+                    <span class="stat-icon orange"><i class="fas fa-gauge-high"></i></span>
+                    <strong>Fast</strong>
+                    <small>Performance-first builds</small>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-icon pink"><i class="fas fa-mobile-screen"></i></span>
+                    <strong>Responsive</strong>
+                    <small>Looks right on every screen</small>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-icon purple"><i class="fas fa-shield-halved"></i></span>
+                    <strong>Reliable</strong>
+                    <small>Maintainable, clean code</small>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-icon violet"><i class="fas fa-headset"></i></span>
+                    <strong>Supported</strong>
+                    <small>Help after launch</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ============================================================
+       SECTION 4: CORE SERVICES
+  ============================================================= -->
+    <section class="services" id="services">
+        <div class="services-bg" aria-hidden="true">
+            <div class="services-orb"></div>
+        </div>
+
+        <div class="services-container">
+
+            <div class="section-head">
+                <span class="section-eyebrow">
+                    <span class="eyebrow-dot"></span>
+                    Our Core Services
+                </span>
+                <h2 class="section-heading">
+                    What We Can <span class="gradient-text">Build for You</span>
+                </h2>
+                <p class="section-subtext">
+                    From business websites to custom web applications — every project is
+                    planned around your goals, your audience, and the outcome you need.
+                </p>
+            </div>
+
+            <div class="services-grid">
+
+                <!-- 01 -->
+                <article class="service-card">
+                    <div class="service-top">
+                        <span class="service-icon orange"><i class="fas fa-globe"></i></span>
+                        <span class="service-num">01</span>
+                    </div>
+                    <h3>Website Development</h3>
+                    <p>Professional, responsive websites for businesses, brands, and service providers.</p>
+                    <a href="#contact" class="service-link">
+                        Discuss this <i class="fas fa-arrow-right"></i>
+                    </a>
+                </article>
+
+                <!-- 02 -->
+                <article class="service-card">
+                    <div class="service-top">
+                        <span class="service-icon pink"><i class="fas fa-bullseye"></i></span>
+                        <span class="service-num">02</span>
+                    </div>
+                    <h3>Landing Pages</h3>
+                    <p>Focused pages built to explain your offer and encourage enquiries, bookings, or sign-ups.</p>
+                    <a href="#contact" class="service-link">
+                        Discuss this <i class="fas fa-arrow-right"></i>
+                    </a>
+                </article>
+
+                <!-- 03 -->
+                <article class="service-card">
+                    <div class="service-top">
+                        <span class="service-icon purple"><i class="fas fa-window-restore"></i></span>
+                        <span class="service-num">03</span>
+                    </div>
+                    <h3>Custom Web Applications</h3>
+                    <p>Dashboards, portals, management systems, and tailored browser-based tools.</p>
+                    <a href="#contact" class="service-link">
+                        Discuss this <i class="fas fa-arrow-right"></i>
+                    </a>
+                </article>
+
+                <!-- 04 -->
+                <article class="service-card">
+                    <div class="service-top">
+                        <span class="service-icon violet"><i class="fas fa-cart-shopping"></i></span>
+                        <span class="service-num">04</span>
+                    </div>
+                    <h3>E-commerce Websites</h3>
+                    <p>Online stores with product pages, shopping flows, and manageable content.</p>
+                    <a href="#contact" class="service-link">
+                        Discuss this <i class="fas fa-arrow-right"></i>
+                    </a>
+                </article>
+
+                <!-- 05 -->
+                <article class="service-card">
+                    <div class="service-top">
+                        <span class="service-icon orange"><i class="fas fa-screwdriver-wrench"></i></span>
+                        <span class="service-num">05</span>
+                    </div>
+                    <h3>Website Redesign &amp; Maintenance</h3>
+                    <p>Improve an existing website, fix issues, update content, and keep it running.</p>
+                    <a href="#contact" class="service-link">
+                        Discuss this <i class="fas fa-arrow-right"></i>
+                    </a>
+                </article>
+
+                <!-- 06 -->
+                <article class="service-card">
+                    <div class="service-top">
+                        <span class="service-icon pink"><i class="fas fa-magnifying-glass-chart"></i></span>
+                        <span class="service-num">06</span>
+                    </div>
+                    <h3>SEO-Friendly Website Setup</h3>
+                    <p>Search-friendly structure, metadata, performance basics, and technical foundations.</p>
+                    <a href="#contact" class="service-link">
+                        Discuss this <i class="fas fa-arrow-right"></i>
+                    </a>
+                </article>
+
+            </div>
+        </div>
+    </section>
+    <!-- ============================================================
+       SECTION 5: WHY WEBGROK
+  ============================================================= -->
+    <section class="why" id="why">
+        <div class="why-bg" aria-hidden="true">
+            <div class="why-orb"></div>
+            <div class="why-grid"></div>
+        </div>
+
+        <div class="why-container">
+
+            <div class="why-content">
+                <span class="section-eyebrow">
+                    <span class="eyebrow-dot"></span>
+                    Why WebGrok
+                </span>
+
+                <h2 class="section-heading">
+                    A Practical Partner for
+                    <span class="gradient-text">Your Online Growth</span>
+                </h2>
+
+                <p class="why-copy">
+                    We focus on what your business actually needs. You get direct
+                    communication, a clear project scope, responsive layouts,
+                    maintainable development, and support after launch.
+                </p>
+
+                <ul class="why-points">
+                    <li>
+                        <span class="why-check"><i class="fas fa-check"></i></span>
+                        Built around your goals
+                    </li>
+                    <li>
+                        <span class="why-check"><i class="fas fa-check"></i></span>
+                        Mobile-friendly by default
+                    </li>
+                    <li>
+                        <span class="why-check"><i class="fas fa-check"></i></span>
+                        Clear project communication
+                    </li>
+                    <li>
+                        <span class="why-check"><i class="fas fa-check"></i></span>
+                        Scalable foundations
+                    </li>
+                    <li>
+                        <span class="why-check"><i class="fas fa-check"></i></span>
+                        Support when you need it
+                    </li>
+                </ul>
+
+                <a href="#contact" class="btn-primary">
+                    Start a Conversation
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="why-visual">
+                <div class="why-card why-card-main">
+                    <div class="why-card-head">
+                        <span class="why-card-icon"><i class="fas fa-comments"></i></span>
+                        <div>
+                            <strong>Direct Communication</strong>
+                            <small>No middle layers — talk to the builder</small>
+                        </div>
+                    </div>
+                    <div class="why-bar"><span style="width: 100%"></span></div>
+                </div>
+
+                <div class="why-card why-card-sub">
+                    <div class="why-card-head">
+                        <span class="why-card-icon pink"><i class="fas fa-list-check"></i></span>
+                        <div>
+                            <strong>Clear Scope</strong>
+                            <small>Every project planned before we build</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="why-card why-card-sub">
+                    <div class="why-card-head">
+                        <span class="why-card-icon purple"><i class="fas fa-code-branch"></i></span>
+                        <div>
+                            <strong>Clean Development</strong>
+                            <small>Maintainable, scalable foundations</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="why-card why-card-sub">
+                    <div class="why-card-head">
+                        <span class="why-card-icon violet"><i class="fas fa-life-ring"></i></span>
+                        <div>
+                            <strong>Post-Launch Support</strong>
+                            <small>Help when you need it</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="why-ring" aria-hidden="true"></div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ============================================================
+       SECTION 6: HOW IT WORKS (PROCESS)
+  ============================================================= -->
+    <section class="process" id="process">
+        <div class="process-container">
+
+            <div class="section-head">
+                <span class="section-eyebrow">
+                    <span class="eyebrow-dot"></span>
+                    How It Works
+                </span>
+                <h2 class="section-heading">
+                    From Idea to <span class="gradient-text">Launch</span>
+                </h2>
+                <p class="section-subtext">
+                    A simple, transparent process — so you always know what's happening,
+                    what's next, and what we need from you.
+                </p>
+            </div>
+
+            <div class="process-timeline">
+
+                <div class="process-step">
+                    <div class="step-marker">
+                        <span class="step-num">01</span>
+                    </div>
+                    <div class="step-content">
+                        <h3>Discover</h3>
+                        <p>We learn about your business, audience, goals, and required features.</p>
+                    </div>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-marker">
+                        <span class="step-num">02</span>
+                    </div>
+                    <div class="step-content">
+                        <h3>Plan</h3>
+                        <p>We define the pages, functionality, timeline, and project scope.</p>
+                    </div>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-marker">
+                        <span class="step-num">03</span>
+                    </div>
+                    <div class="step-content">
+                        <h3>Design &amp; Build</h3>
+                        <p>We create the experience and develop the website or application.</p>
+                    </div>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-marker">
+                        <span class="step-num">04</span>
+                    </div>
+                    <div class="step-content">
+                        <h3>Review &amp; Launch</h3>
+                        <p>You review the work, we refine it, and then prepare the launch.</p>
+                    </div>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-marker">
+                        <span class="step-num">05</span>
+                    </div>
+                    <div class="step-content">
+                        <h3>Support</h3>
+                        <p>We can help with updates, maintenance, and future improvements.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- ============================================================
+       SECTION 7: WORK / PORTFOLIO
+  ============================================================= -->
+    <section class="work" id="work">
+        <div class="work-bg" aria-hidden="true">
+            <div class="work-orb"></div>
+        </div>
+
+        <div class="work-container">
+
+            <div class="section-head">
+                <span class="section-eyebrow">
+                    <span class="eyebrow-dot"></span>
+                    Selected Work
+                </span>
+                <h2 class="section-heading">
+                    Work That <span class="gradient-text">Solves Real Problems</span>
+                </h2>
+                <p class="section-subtext">
+                    Explore selected websites, web applications, and digital projects
+                    created by WebGrok.
+                </p>
+            </div>
+
+            <div class="work-grid">
+
+                <article class="work-card">
+                    <div class="work-thumb">
+                        <div class="work-thumb-inner">
+                            <span class="work-tag">Business Website</span>
+                            <div class="work-thumb-mock">
+                                <div class="wtm-bar"><span></span><span></span><span></span></div>
+                                <div class="wtm-hero"></div>
+                                <div class="wtm-line"></div>
+                                <div class="wtm-line short"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="work-body">
+                        <h3>Business Website</h3>
+                        <p>Professional website for a local service provider with clear service pages and easy contact
+                            flow.</p>
+                        <div class="work-meta">
+                            <span>Role: Design + Build</span>
+                            <a href="#contact" class="work-link">View project <i
+                                    class="fas fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="work-card">
+                    <div class="work-thumb">
+                        <div class="work-thumb-inner">
+                            <span class="work-tag">Landing Page</span>
+                            <div class="work-thumb-mock alt">
+                                <div class="wtm-bar"><span></span><span></span><span></span></div>
+                                <div class="wtm-hero tall"></div>
+                                <div class="wtm-line"></div>
+                                <div class="wtm-line short"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="work-body">
+                        <h3>Lead-Generation Landing Page</h3>
+                        <p>Focused landing page designed around a single call-to-action and clear enquiry flow.</p>
+                        <div class="work-meta">
+                            <span>Role: Design + Build</span>
+                            <a href="#contact" class="work-link">View project <i
+                                    class="fas fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="work-card">
+                    <div class="work-thumb">
+                        <div class="work-thumb-inner">
+                            <span class="work-tag">Web App</span>
+                            <div class="work-thumb-mock dark">
+                                <div class="wtm-bar"><span></span><span></span><span></span></div>
+                                <div class="wtm-app">
+                                    <div class="wtm-side"></div>
+                                    <div class="wtm-main">
+                                        <div class="wtm-line"></div>
+                                        <div class="wtm-line short"></div>
+                                        <div class="wtm-line"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="work-body">
+                        <h3>Dashboard / Web Application</h3>
+                        <p>Custom dashboard for managing data, users, and internal workflows in one browser-based tool.
+                        </p>
+                        <div class="work-meta">
+                            <span>Role: Plan + Build</span>
+                            <a href="#contact" class="work-link">View project <i
+                                    class="fas fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="work-note">
+                <i class="fas fa-circle-info"></i>
+                Selected projects shown are representative demos. Real client work can be added once permission is
+                confirmed.
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ============================================================
+       SECTION 8: ABOUT
+  ============================================================= -->
+    <section class="about" id="about-section">
+        <div class="about-container">
+
+            <div class="about-visual">
+                <div class="about-card">
+                    <div class="about-card-head">
+                        <span class="about-icon"><i class="fas fa-code"></i></span>
+                        <div>
+                            <strong>WebGrok</strong>
+                            <small>Website-first digital agency</small>
+                        </div>
+                    </div>
+                    <div class="about-divider"></div>
+                    <div class="about-rows">
+                        <div class="about-row">
+                            <span>Focus</span>
+                            <strong>Websites &amp; web apps</strong>
+                        </div>
+                        <div class="about-row">
+                            <span>Approach</span>
+                            <strong>Practical, business-first</strong>
+                        </div>
+                        <div class="about-row">
+                            <span>Delivery</span>
+                            <strong>Clear scope, real timelines</strong>
+                        </div>
+                        <div class="about-row">
+                            <span>Support</span>
+                            <strong>Available after launch</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-ring" aria-hidden="true"></div>
+            </div>
+
+            <div class="about-content">
+                <span class="section-eyebrow">
+                    <span class="eyebrow-dot"></span>
+                    About WebGrok
+                </span>
+                <h2 class="section-heading">
+                    Technology With a
+                    <span class="gradient-text">Clear Purpose</span>
+                </h2>
+                <p class="about-copy">
+                    WebGrok is a digital agency focused on building useful, dependable
+                    web experiences. We bring together development, practical
+                    problem-solving, and a business-first mindset to turn ideas into
+                    working digital products.
+                </p>
+                <p class="about-copy">
+                    Our work is centered on websites — because a well-built site is often
+                    the strongest foundation for everything else a business does online.
+                </p>
+
+                <div class="about-badges">
+                    <span class="about-badge"><i class="fas fa-globe"></i> Web Development</span>
+                    <span class="about-badge"><i class="fas fa-pen-ruler"></i> Design</span>
+                    <span class="about-badge"><i class="fas fa-magnifying-glass-chart"></i> SEO Foundations</span>
+                    <span class="about-badge"><i class="fas fa-screwdriver-wrench"></i> Maintenance</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ============================================================
+       SECTION 9: FAQ
+  ============================================================= -->
+    <section class="faq" id="faq">
+        <div class="faq-container">
+
+            <div class="section-head">
+                <span class="section-eyebrow">
+                    <span class="eyebrow-dot"></span>
+                    Frequently Asked Questions
+                </span>
+                <h2 class="section-heading">
+                    Answers to <span class="gradient-text">Common Questions</span>
+                </h2>
+            </div>
+
+            <div class="faq-list">
+
+                <details class="faq-item" open>
+                    <summary>
+                        <span>What kind of websites do you develop?</span>
+                        <i class="fas fa-plus"></i>
+                    </summary>
+                    <div class="faq-answer">
+                        We build business websites, landing pages, e-commerce websites,
+                        custom portals, dashboards, and web applications.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>
+                        <span>Can you redesign my existing website?</span>
+                        <i class="fas fa-plus"></i>
+                    </summary>
+                    <div class="faq-answer">
+                        Yes. We can review your current website, identify improvements, and
+                        discuss a redesign or targeted fixes.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>
+                        <span>Will my website work on mobile?</span>
+                        <i class="fas fa-plus"></i>
+                    </summary>
+                    <div class="faq-answer">
+                        Yes. Responsive behaviour across common screen sizes is part of the
+                        build process.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>
+                        <span>Do you provide SEO?</span>
+                        <i class="fas fa-plus"></i>
+                    </summary>
+                    <div class="faq-answer">
+                        We can set up SEO foundations such as page titles, meta
+                        descriptions, heading structure, indexability checks, and
+                        performance basics. SEO outcomes depend on competition, content,
+                        and ongoing work.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>
+                        <span>How much does a website cost?</span>
+                        <i class="fas fa-plus"></i>
+                    </summary>
+                    <div class="faq-answer">
+                        Pricing depends on the scope, number of pages, design requirements,
+                        integrations, and functionality. Contact us for a project estimate.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>
+                        <span>Can you maintain the website after launch?</span>
+                        <i class="fas fa-plus"></i>
+                    </summary>
+                    <div class="faq-answer">
+                        Yes. Ongoing maintenance and improvement options can be discussed
+                        based on your needs.
+                    </div>
+                </details>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ============================================================
+       SECTION 10: FINAL CTA
+  ============================================================= -->
+    <section class="final-cta" id="contact">
+        <div class="final-cta-bg" aria-hidden="true">
+            <div class="final-orb final-orb-1"></div>
+            <div class="final-orb final-orb-2"></div>
+            <div class="final-grid"></div>
+        </div>
+
+        <div class="final-cta-container">
+            <span class="section-eyebrow">
+                <span class="eyebrow-dot"></span>
+                Let's Build Something
+            </span>
+            <h2 class="final-heading">
+                Have a Website Idea?
+                <span class="gradient-text">Let's Build It.</span>
+            </h2>
+            <p class="final-subtext">
+                Tell us what you want to launch, improve, or automate. We'll discuss the
+                right approach for your goals and budget.
+            </p>
+
+            <div class="final-ctas">
+                <a href="mailto:hello@webgrok.online" class="btn-primary btn-lg">
+                    Start Your Project
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="https://wa.me/923107454676?text=Hi%20WebGrok%2C%20I%27m%20interested%20in%20a%20website%2Fweb%20application%20project.%20I%27d%20like%20to%20discuss%20requirements%20and%20get%20a%20quote."
+                    class="btn-secondary btn-lg" target="_blank" rel="noopener">
+                    <i class="fab fa-whatsapp"></i>
+                    Chat on WhatsApp
+                </a>
+            </div>
+
+            <div class="final-contact-row">
+                <a href="mailto:hello@webgrok.online" class="contact-pill">
+                    <i class="fas fa-envelope"></i> hello@webgrok.online
+                </a>
+                <a href="https://wa.me/923107454676?text=Hi%20WebGrok%2C%20I%27d%20like%20to%20know%20more%20about%20your%20services%20and%20pricing.%20Can%20you%20share%20details%3F"
+                    class="contact-pill" target="_blank" rel="noopener">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+    <!-- ============================================================
+       SECTION 11: FOOTER
+  ============================================================= -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-container">
+
+                <!-- Brand column -->
+                <div class="footer-brand">
+                    <a href="/" class="brand">
+                        <span class="brand-mark"><i class="fas fa-code"></i></span>
+                        <span class="brand-name">Web<span>Grok</span></span>
+                    </a>
+                    <p class="footer-tagline">
+                        Websites that work for your business. Plan, design, develop, and
+                        improve web experiences built around real goals.
+                    </p>
+                    <div class="footer-socials">
+                        <a href="https://wa.me/923107454676?text=Hi%20WebGrok%2C%20I%20came%20across%20your%20website%20and%20would%20like%20to%20discuss%20a%20project.%20Can%20we%20talk%3F"
+                            target="_blank" rel="noopener" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="mailto:hello@webgrok.online" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        <a href="#" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Links: Company -->
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about-section">About</a></li>
+                        <li><a href="#work">Work</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Links: Services -->
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Website Development</a></li>
+                        <li><a href="#services">Landing Pages</a></li>
+                        <li><a href="#services">Web Applications</a></li>
+                        <li><a href="#services">E-commerce</a></li>
+                        <li><a href="#services">Redesign &amp; Maintenance</a></li>
+                        <li><a href="#services">SEO-Friendly Setup</a></li>
+                    </ul>
+                </div>
+
+                <!-- Links: Resources -->
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#process">How It Works</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact column -->
+                <div class="footer-col footer-contact">
+                    <h4>Get in Touch</h4>
+                    <ul>
+                        <li>
+                            <a href="mailto:hello@webgrok.online">
+                                <i class="fas fa-envelope"></i> hello@webgrok.online
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://wa.me/923107454676?text=Hi%20WebGrok%2C%20I%27d%20like%20to%20know%20more%20about%20your%20services%20and%20pricing.%20Can%20you%20share%20details%3F"
+                                target="_blank" rel="noopener">
+                                <i class="fab fa-whatsapp"></i> WhatsApp
+                            </a>
+                        </li>
+                        <li>
+                            <span><i class="fas fa-globe"></i> webgrok.online</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="btn-primary footer-cta">
+                        Start a Project
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-inner">
+                <p>© <span id="year"></span> WebGrok. All rights reserved.</p>
+                <p class="footer-bottom-meta">
+                    <span>webgrok.online</span>
+                    <span class="dot">•</span>
+                    <span>Website-first digital agency</span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
