@@ -1,0 +1,11 @@
+<main class="blog-main">
+  <nav class="blog-breadcrumb"><a href="/blogs">Blog</a><span aria-hidden="true"> / </span><%= blog.title %></nav>
+  <article class="blog-article">
+    <header class="article-heading">
+      <% if (blog.datePublished) { %><p class="blog-date"><time datetime="<%= blog.datePublished %>"><%= blog.datePublished %></time></p><% } %>
+      <h1><%= blog.title %></h1><p class="article-description"><%= blog.description %></p>
+    </header>
+    <% if (blog.image) { %><img class="article-cover" src="<%= blog.image %>" alt="<%= blog.imageAlt || blog.title %>"><% } %>
+    <div class="article-content"><%- bodyHtml %></div>
+  </article>
+</main>

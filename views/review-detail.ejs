@@ -1,0 +1,14 @@
+<main class="reviews-main review-detail-main">
+  <nav class="blog-breadcrumb"><a href="/reviews">Reviews</a><span aria-hidden="true"> / </span><%= review.name %></nav>
+  <article class="review-detail-card">
+    <p class="review-eyebrow">Client review · <%= review.service %></p>
+    <p class="review-stars review-stars-large" role="img" aria-label="<%= review.stars %> out of 5 stars"><% for (let star = 1; star <= 5; star++) { %><i class="<%= star <= review.stars ? 'fa-solid' : 'fa-regular' %> fa-star" aria-hidden="true"></i><% } %></p>
+    <blockquote><%= review.content %></blockquote>
+    <div class="review-author review-author-detail">
+      <% if (review.image) { %><img class="review-avatar" src="<%= review.image %>" alt="<%= review.imageAlt || review.name %>"><% } else { %><span class="review-avatar review-initials" aria-hidden="true"><%= review.name.trim().split(/\s+/).slice(0, 2).map(part => part[0]).join('').toUpperCase() %></span><% } %>
+      <div><h1><%= review.name %></h1><p><%= [review.role, review.company].filter(Boolean).join(' · ') || review.service %></p><% if (review.datePublished) { %><time datetime="<%= review.datePublished %>"><%= review.datePublished %></time><% } %></div>
+    </div>
+    <% if (review.source && review.sourceUrl) { %><p class="review-source">Originally shared on <a href="<%= review.sourceUrl %>" target="_blank" rel="noopener noreferrer"><%= review.source %></a></p><% } else if (review.source) { %><p class="review-source">Source: <%= review.source %></p><% } %>
+    <a class="review-open" href="/reviews">← All client reviews</a>
+  </article>
+</main>

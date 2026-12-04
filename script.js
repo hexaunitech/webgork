@@ -21,6 +21,8 @@ document.addEventListener('DOMContentLoaded', () => {
         <li><a href="#services">Services</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#process">Process</a></li>
+        <li><a href="/blogs">Blog</a></li>
+        <li><a href="/reviews">Reviews</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
       <a href="#contact" class="mobile-cta">

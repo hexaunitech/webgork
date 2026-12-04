@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title><%= title %></title>
+  <meta name="description" content="<%= description %>">
+  <meta name="keywords" content="<%= (keywords || []).join(', ') %>">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="<%= canonical %>">
+  <meta property="og:type" content="<%= type %>">
+  <meta property="og:site_name" content="WebGork">
+  <meta property="og:title" content="<%= title %>">
+  <meta property="og:description" content="<%= description %>">
+  <meta property="og:url" content="<%= canonical %>">
+  <% if (typeof image !== 'undefined' && image) { %><meta property="og:image" content="<%= new URL(image, siteUrl).href %>"><% } %>
+  <meta name="twitter:card" content="<%= typeof image !== 'undefined' && image ? 'summary_large_image' : 'summary' %>">
+  <meta name="twitter:title" content="<%= title %>">
+  <meta name="twitter:description" content="<%= description %>">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/blog.css">
+  <% if (typeof fontAwesome !== 'undefined' && fontAwesome) { %><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"><% } %>
+  <link rel="icon" href="/favicon.ico">
+  <% if (articleSchema) { %><script type="application/ld+json"><%- articleSchema %></script><% } %>
+  <% if (serviceSchema) { %><script type="application/ld+json"><%- serviceSchema %></script><% } %>
+  <script type="application/ld+json"><%- websiteSchema %></script>
+</head>
+<body class="blog-site">
+  <%- include('partials/header') %>
+  <%- include(page) %>
+  <%- include('partials/footer') %>
+  <script src="/script.js" defer></script>
+</body>
+</html>

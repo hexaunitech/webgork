@@ -2098,36 +2098,14 @@ a {
 .footer-logo {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-  font-weight: 800;
-  font-size: 1.3rem;
-  letter-spacing: -0.04em;
-  color: var(--ink);
+  max-width: 270px;
   margin-bottom: 16px;
 }
 
-.footer-mark {
-  width: 36px;
-  height: 36px;
-  border-radius: 10px;
-  background: var(--orange);
-  display: grid;
-  place-items: center;
-}
-
-.footer-mark svg {
-  width: 18px;
-  height: 18px;
-  stroke: #fff;
-  stroke-width: 2.5;
-  fill: none;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.footer-logo em {
-  font-style: normal;
-  color: var(--orange);
+.footer-logo img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .footer-brand p {
