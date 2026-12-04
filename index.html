@@ -2,982 +2,846 @@
 <html lang="en">
 
 <head>
+    <!-- Basic SEO -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WebGork | Website Development & Custom Web Solutions</title>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow">
+    <meta name="author" content="WebGork">
+    <meta name="publisher" content="WebGork">
+    <meta name="language" content="English">
+    <meta name="revisit-after" content="7 days">
+
+    <title>WebGork | Web Development, SEO & Digital Solutions</title>
+
     <meta name="description"
-        content="WebGork builds professional business websites, landing pages, e-commerce stores, and custom web applications. Discuss your project with our team.">
+        content="WebGork provides professional web development, SEO, website speed optimization, backend development, hosting, server management and AI automation solutions for businesses.">
+
+    <meta name="keywords"
+        content="WebGork, web development company, web development services, website development Pakistan, web development Karachi, SEO services Pakistan, SEO company Karachi, technical SEO, website speed optimization, backend development, PHP development, Node.js development, React development, website hosting, VPS server management, AI automation, digital solutions">
+
+    <meta name="theme-color" content="#171717">
+    <meta name="color-scheme" content="light">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://webgork.online/">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicon.png">
 
     <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap"
         rel="stylesheet">
-    <!-- Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
-    <!-- Styles -->
-    <link rel="stylesheet" href="style.css">
+    <!-- Open Graph / Facebook / WhatsApp -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="WebGork">
+    <meta property="og:title" content="WebGork | Web Development & Digital Solutions">
+    <meta property="og:description"
+        content="Build, optimize and grow your business online with WebGork. Professional web development, SEO, speed optimization and digital solutions.">
+    <meta property="og:url" content="https://webgork.online/">
+    <meta property="og:image" content="https://webgork.online/og-image.jpg">
+    <meta property="og:image:alt" content="WebGork - Digital Services and Web Solutions">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="WebGork | Web Development & Digital Solutions">
+    <meta name="twitter:description"
+        content="Professional web development, SEO, website optimization, hosting and AI solutions for businesses.">
+    <meta name="twitter:image" content="https://webgork.online/og-image.jpg">
+
+    <!-- Structured Data: Organization & Website -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Organization",
+                "@id": "https://webgork.online/#organization",
+                "name": "WebGork",
+                "url": "https://webgork.online/",
+                "logo": {
+                    "@type": "ImageObject",
+                    "url": "https://webgork.online/logo.png"
+                },
+                "email": "info@webgork.online",
+                "telephone": "+923107454676",
+                "description": "WebGork provides web development, SEO, website speed optimization, hosting, server management and digital solutions.",
+                "contactPoint": {
+                    "@type": "ContactPoint",
+                    "telephone": "+923107454676",
+                    "contactType": "customer support",
+                    "availableLanguage": ["English", "Urdu"]
+                },
+                "sameAs": [
+                    "https://wa.me/923107454676"
+                ]
+            },
+            {
+                "@type": "WebSite",
+                "@id": "https://webgork.online/#website",
+                "url": "https://webgork.online/",
+                "name": "WebGork",
+                "publisher": {
+                    "@id": "https://webgork.online/#organization"
+                },
+                "inLanguage": "en"
+            }
+        ]
+    }
+    </script>
+
 </head>
 
 <body>
 
-    <!-- ============================================================
-       SECTION 1: HEADER / NAVBAR
-  ============================================================= -->
-    <header class="navbar">
-        <div class="navbar-inner">
-
-            <!-- Logo -->
-            <a href="/" class="brand">
-                <picture>
-                    <source srcset="logo-mobile.png" media="(max-width: 768px)">
-                    <img src="logo.png" height="40" alt="WebGork">
-                </picture>
+    <!-- ================= HEADER ================= -->
+    <header class="site-header">
+        <nav class="nav-pill">
+            <a href="#" class="logo">
+                <img src="logo.png" height="50" alt="">
             </a>
 
-            <!-- Desktop navigation -->
-            <nav class="nav-links" aria-label="Primary">
-                <a href="#home" class="active">Home</a>
-                <a href="#about">About</a>
-                <a href="#services">Services</a>
-                <a href="#work">Work</a>
-                <a href="#contact">Contact</a>
-            </nav>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#process">Process</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
 
-            <!-- Actions -->
-            <div class="nav-actions">
-                <a href="https://wa.me/923107454676?text=Hi%20WebGork%2C%20I%20came%20across%20your%20website%20and%20would%20like%20to%20discuss%20a%20project.%20Can%20we%20talk%3F"
-                    class="whatsapp-link" target="_blank" rel="noopener" aria-label="WhatsApp">
-                    <i class="fab fa-whatsapp"></i>
-                    <span>WhatsApp</span>
+            <div class="nav-right">
+                <a href="#contact" class="btn-cta">
+                    <span>Let's Talk</span>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 12h14M13 6l6 6-6 6" />
+                    </svg>
                 </a>
-                <a href="#contact" class="btn-primary">
-                    Get a Free Consultation
-                    <i class="fas fa-arrow-right"></i>
-                </a>
+                <button class="menu-toggle" aria-label="Menu">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                        stroke-linecap="round">
+                        <path d="M4 7h16M4 12h16M4 17h16" />
+                    </svg>
+                </button>
             </div>
-
-            <!-- Mobile menu toggle -->
-            <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
-                <span></span><span></span><span></span>
-            </button>
-        </div>
-
-        <!-- Mobile menu -->
-        <nav class="mobile-menu" aria-label="Mobile">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#services">Services</a>
-            <a href="#work">Work</a>
-            <a href="#contact">Contact</a>
-            <a href="#contact" class="btn-primary mobile-cta">Get a Free Consultation</a>
         </nav>
     </header>
 
-
-    <!-- ============================================================
-       SECTION 2: HERO
-  ============================================================= -->
+    <!-- ================= HERO ================= -->
     <section class="hero" id="home">
+        <div class="hero-glow glow-orange"></div>
+        <div class="hero-glow glow-yellow"></div>
+        <div class="hero-glow glow-deep"></div>
+        <div class="hero-beam"></div>
+        <div class="hero-vignette"></div>
+        <div class="hero-bottom-shadow"></div>
 
-        <!-- Background layers -->
-        <div class="hero-bg" aria-hidden="true">
-            <div class="hero-orb hero-orb-1"></div>
-            <div class="hero-orb hero-orb-2"></div>
-            <div class="hero-grid"></div>
-        </div>
-
-        <div class="hero-container">
-
-            <!-- LEFT: Content -->
+        <div class="hero-inner">
             <div class="hero-content">
+                <span class="hero-badge">Digital Services &amp; Web Solutions</span>
 
-                <span class="hero-eyebrow">
-                    <span class="eyebrow-dot"></span>
-                    Web Development &amp; Digital Solutions
-                </span>
-
-                <h1 class="hero-headline">
-                    Build a Website That
-                    <span class="gradient-text">Moves Your Business</span>
-                    Forward.
+                <h1>
+                    <span class="line"><span>We build digital</span></span>
+                    <span class="line"><span>experiences that</span></span>
+                    <span class="line"><span>actually <span class="serif">perform.</span></span></span>
                 </h1>
 
-                <p class="hero-subtext">
-                    From business websites and high-converting landing pages to custom
-                    web applications, WebGork builds reliable digital experiences
-                    designed around your goals.
+                <p>
+                    WebGork helps businesses grow online with reliable web development,
+                    technical SEO, speed optimization, and hosting — built to last, built to perform.
                 </p>
 
-                <div class="hero-ctas">
-                    <a href="#contact" class="btn-primary btn-lg">
-                        Discuss Your Project
-                        <i class="fas fa-arrow-right"></i>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-orange btn-lg">
+                        Start a Project
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14M13 6l6 6-6 6" />
+                        </svg>
                     </a>
-                    <a href="#services" class="btn-secondary btn-lg">
-                        <i class="fas fa-compass"></i>
-                        Explore Our Services
-                    </a>
+                    <a href="#services" class="btn btn-outline-light btn-lg">Explore Services</a>
                 </div>
-
-                <!-- Trust line -->
-                <ul class="trust-line">
-                    <li><i class="fas fa-check-circle"></i> Clear communication</li>
-                    <li><i class="fas fa-check-circle"></i> Practical solutions</li>
-                    <li><i class="fas fa-check-circle"></i> Ongoing support</li>
-                </ul>
-
             </div>
 
-            <!-- RIGHT: Visual — browser mockup with code -->
+            <!-- ============ PROFESSIONAL BROWSER DASHBOARD ============ -->
             <div class="hero-visual">
-
-                <!-- Floating stat card 1 -->
-                <div class="float-card float-card-1">
-                    <span class="float-icon orange"><i class="fas fa-mobile-screen"></i></span>
-                    <div>
-                        <strong>100% Responsive</strong>
-                        <small>Mobile-first by default</small>
-                    </div>
-                </div>
-
-                <!-- Floating stat card 2 -->
-                <div class="float-card float-card-2">
-                    <span class="float-icon purple"><i class="fas fa-rocket"></i></span>
-                    <div>
-                        <strong>Fast to Launch</strong>
-                        <small>Clear scope, real timelines</small>
-                    </div>
-                </div>
-
-                <!-- Browser mockup -->
-                <div class="browser-mockup">
+                <div class="browser">
                     <div class="browser-bar">
-                        <div class="browser-dots">
-                            <span></span><span></span><span></span>
-                        </div>
+                        <div class="browser-dots"><i></i><i></i><i></i></div>
                         <div class="browser-url">
-                            <i class="fas fa-lock"></i> webgork.online
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="11" width="18" height="11" rx="2" />
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                            </svg>
+                            webgork.online/analytics
                         </div>
                     </div>
 
                     <div class="browser-body">
-                        <div class="mock-head">
-                            <span class="mock-tag">WebGork Build</span>
-                            <span class="mock-status"><i class="fas fa-circle"></i> Live</span>
-                        </div>
-
-                        <div class="mock-code">
-                            <div class="code-line"><span class="c-keyword">const</span> website = <span
-                                    class="c-fn">await</span> build({</div>
-                            <div class="code-line indent"><span class="c-prop">pages</span>: <span
-                                    class="c-string">'business'</span>,</div>
-                            <div class="code-line indent"><span class="c-prop">responsive</span>: <span
-                                    class="c-bool">true</span>,</div>
-                            <div class="code-line indent"><span class="c-prop">seo</span>: <span
-                                    class="c-string">'foundation'</span>,</div>
-                            <div class="code-line indent"><span class="c-prop">support</span>: <span
-                                    class="c-bool">true</span></div>
-                            <div class="code-line">});</div>
-                        </div>
-
-                        <div class="mock-footer">
-                            <div class="mock-avatars">
-                                <span>WG</span><span>UX</span><span>DEV</span>
+                        <div class="app-head">
+                            <div class="app-head-left">
+                                <div class="app-avatar">W</div>
+                                <div>
+                                    <div class="app-title">Site Performance</div>
+                                    <div class="app-subtitle">Last 30 days</div>
+                                </div>
                             </div>
-                            <span class="mock-meta">Project delivered ✓</span>
+                            <div class="app-live"><span class="dot"></span> Live</div>
+                        </div>
+
+                        <div class="tabs">
+                            <div class="tab active">Overview</div>
+                            <div class="tab">Speed</div>
+                            <div class="tab">SEO</div>
+                        </div>
+
+                        <div class="stat-grid">
+                            <div class="stat-card">
+                                <div class="stat-label">Lighthouse</div>
+                                <div class="stat-val">98<small>+12</small></div>
+                                <div class="stat-spark">
+                                    <span style="height: 40%"></span>
+                                    <span style="height: 55%"></span>
+                                    <span style="height: 45%"></span>
+                                    <span style="height: 70%"></span>
+                                    <span style="height: 65%"></span>
+                                    <span class="hot" style="height: 100%"></span>
+                                </div>
+                            </div>
+
+                            <div class="stat-card">
+                                <div class="stat-label">Load Time</div>
+                                <div class="stat-val">0.8s<small>-68%</small></div>
+                                <div class="stat-spark">
+                                    <span class="hot" style="height: 100%"></span>
+                                    <span style="height: 85%"></span>
+                                    <span style="height: 70%"></span>
+                                    <span style="height: 55%"></span>
+                                    <span style="height: 40%"></span>
+                                    <span style="height: 30%"></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="activity">
+                            <div class="activity-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                                    <path d="M22 4L12 14.01l-3-3" />
+                                </svg>
+                            </div>
+                            <div class="activity-text">
+                                All checks <strong>passed</strong> — site is fully optimized
+                            </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- decorative glow ring -->
-                <div class="visual-ring" aria-hidden="true"></div>
+                <!-- Floating badges -->
+                <div class="float-badge fb-1">
+                    <div class="fb-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                        </svg>
+                    </div>
+                    <div class="fb-label">
+                        <small>Speed</small>
+                        <strong>0.8s Load</strong>
+                    </div>
+                </div>
+
+                <div class="float-badge fb-2">
+                    <div class="fb-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 21l-4.35-4.35" />
+                            <circle cx="11" cy="11" r="8" />
+                        </svg>
+                    </div>
+                    <div class="fb-label">
+                        <small>SEO Score</small>
+                        <strong>100 / 100</strong>
+                    </div>
+                </div>
+
+                <div class="float-badge fb-3">
+                    <div class="fb-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        </svg>
+                    </div>
+                    <div class="fb-label">
+                        <small>Security</small>
+                        <strong>SSL Active</strong>
+                    </div>
+                </div>
             </div>
 
         </div>
-
-        <!-- Bottom fade -->
-        <div class="hero-fade" aria-hidden="true"></div>
     </section>
-
-    <!-- ============================================================
-       SECTION 3: SHORT INTRODUCTION
-  ============================================================= -->
-    <section class="intro" id="about">
-        <div class="intro-container">
-            <div class="intro-glow" aria-hidden="true"></div>
-
-            <div class="intro-content">
-                <span class="section-eyebrow">
-                    <span class="eyebrow-dot"></span>
-                    Why Your Website Matters
-                </span>
-
-                <h2 class="section-heading">
-                    Your Business Deserves More Than
-                    <span class="gradient-text">Just a Website.</span>
-                </h2>
-
-                <p class="intro-copy">
-                    Your website is often the first place customers meet your business.
-                    We help you make that first impression count with thoughtful design,
-                    clean development, useful functionality, and a structure that makes
-                    it easy for visitors to take the next step.
-                </p>
-
-                <a href="#services" class="btn-secondary">
-                    <i class="fas fa-layer-group"></i>
-                    See What We Build
-                </a>
-            </div>
-
-            <div class="intro-stats">
-                <div class="stat-card">
-                    <span class="stat-icon orange"><i class="fas fa-gauge-high"></i></span>
-                    <strong>Fast</strong>
-                    <small>Performance-first builds</small>
-                </div>
-                <div class="stat-card">
-                    <span class="stat-icon pink"><i class="fas fa-mobile-screen"></i></span>
-                    <strong>Responsive</strong>
-                    <small>Looks right on every screen</small>
-                </div>
-                <div class="stat-card">
-                    <span class="stat-icon purple"><i class="fas fa-shield-halved"></i></span>
-                    <strong>Reliable</strong>
-                    <small>Maintainable, clean code</small>
-                </div>
-                <div class="stat-card">
-                    <span class="stat-icon violet"><i class="fas fa-headset"></i></span>
-                    <strong>Supported</strong>
-                    <small>Help after launch</small>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <!-- ============================================================
-       SECTION 4: CORE SERVICES
-  ============================================================= -->
+    <!-- ================= SERVICES ================= -->
     <section class="services" id="services">
-        <div class="services-bg" aria-hidden="true">
-            <div class="services-orb"></div>
-        </div>
-
-        <div class="services-container">
+        <div class="container">
 
             <div class="section-head">
-                <span class="section-eyebrow">
-                    <span class="eyebrow-dot"></span>
-                    Our Core Services
-                </span>
-                <h2 class="section-heading">
-                    What We Can <span class="gradient-text">Build for You</span>
+                <span class="section-badge">What We Do</span>
+                <h2 class="section-title">
+                    Services built for <span class="serif">real</span> results.
                 </h2>
-                <p class="section-subtext">
-                    From business websites to custom web applications — every project is
-                    planned around your goals, your audience, and the outcome you need.
+                <p class="section-sub">
+                    From development to optimization — everything your business needs to
+                    establish and grow a strong online presence.
                 </p>
             </div>
 
             <div class="services-grid">
 
-                <!-- 01 -->
+                <!-- 01 Web Development -->
                 <article class="service-card">
-                    <div class="service-top">
-                        <span class="service-icon orange"><i class="fas fa-globe"></i></span>
-                        <span class="service-num">01</span>
+                    <div class="card-top">
+                        <span class="card-num">01</span>
+                        <div class="card-icon icon-orange">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="16 18 22 12 16 6" />
+                                <polyline points="8 6 2 12 8 18" />
+                            </svg>
+                        </div>
                     </div>
-                    <h3>Website Development</h3>
-                    <p>Professional, responsive websites for businesses, brands, and service providers.</p>
-                    <a href="#contact" class="service-link">
-                        Discuss this <i class="fas fa-arrow-right"></i>
+                    <h3>Web Development</h3>
+                    <p>Modern, responsive websites and custom web applications built to your exact business
+                        requirements.</p>
+                    <ul class="card-list">
+                        <li>Business & e-commerce sites</li>
+                        <li>Custom web applications</li>
+                        <li>Backend & API development</li>
+                    </ul>
+                    <a href="#contact" class="card-link">
+                        Learn more
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14M13 6l6 6-6 6" />
+                        </svg>
                     </a>
                 </article>
 
-                <!-- 02 -->
+                <!-- 02 SEO -->
                 <article class="service-card">
-                    <div class="service-top">
-                        <span class="service-icon pink"><i class="fas fa-bullseye"></i></span>
-                        <span class="service-num">02</span>
+                    <div class="card-top">
+                        <span class="card-num">02</span>
+                        <div class="card-icon icon-yellow">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="11" cy="11" r="8" />
+                                <path d="M21 21l-4.35-4.35" />
+                            </svg>
+                        </div>
                     </div>
-                    <h3>Landing Pages</h3>
-                    <p>Focused pages built to explain your offer and encourage enquiries, bookings, or sign-ups.</p>
-                    <a href="#contact" class="service-link">
-                        Discuss this <i class="fas fa-arrow-right"></i>
+                    <h3>Search Engine Optimization</h3>
+                    <p>Improve your visibility in search engines through technical improvements and content
+                        optimization.</p>
+                    <ul class="card-list">
+                        <li>Technical & on-page SEO</li>
+                        <li>Site structure optimization</li>
+                        <li>Local SEO support</li>
+                    </ul>
+                    <a href="#contact" class="card-link">
+                        Learn more
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14M13 6l6 6-6 6" />
+                        </svg>
                     </a>
                 </article>
 
-                <!-- 03 -->
+                <!-- 03 Speed -->
                 <article class="service-card">
-                    <div class="service-top">
-                        <span class="service-icon purple"><i class="fas fa-window-restore"></i></span>
-                        <span class="service-num">03</span>
+                    <div class="card-top">
+                        <span class="card-num">03</span>
+                        <div class="card-icon icon-orange">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                            </svg>
+                        </div>
                     </div>
-                    <h3>Custom Web Applications</h3>
-                    <p>Dashboards, portals, management systems, and tailored browser-based tools.</p>
-                    <a href="#contact" class="service-link">
-                        Discuss this <i class="fas fa-arrow-right"></i>
+                    <h3>Website Speed Optimization</h3>
+                    <p>Improve loading speed, responsiveness, and overall performance for better user experience.</p>
+                    <ul class="card-list">
+                        <li>Performance analysis</li>
+                        <li>Core Web Vitals fixes</li>
+                        <li>Server & query optimization</li>
+                    </ul>
+                    <a href="#contact" class="card-link">
+                        Learn more
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14M13 6l6 6-6 6" />
+                        </svg>
                     </a>
                 </article>
 
-                <!-- 04 -->
+                <!-- 04 Hosting -->
                 <article class="service-card">
-                    <div class="service-top">
-                        <span class="service-icon violet"><i class="fas fa-cart-shopping"></i></span>
-                        <span class="service-num">04</span>
+                    <div class="card-top">
+                        <span class="card-num">04</span>
+                        <div class="card-icon icon-green">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="8" rx="2" />
+                                <rect x="2" y="14" width="20" height="8" rx="2" />
+                                <line x1="6" y1="6" x2="6.01" y2="6" />
+                                <line x1="6" y1="18" x2="6.01" y2="18" />
+                            </svg>
+                        </div>
                     </div>
-                    <h3>E-commerce Websites</h3>
-                    <p>Online stores with product pages, shopping flows, and manageable content.</p>
-                    <a href="#contact" class="service-link">
-                        Discuss this <i class="fas fa-arrow-right"></i>
+                    <h3>Hosting & Server Solutions</h3>
+                    <p>Deploy and maintain your websites and applications with reliable hosting and server management.
+                    </p>
+                    <ul class="card-list">
+                        <li>VPS & server configuration</li>
+                        <li>Domain, DNS & SSL setup</li>
+                        <li>Migration & troubleshooting</li>
+                    </ul>
+                    <a href="#contact" class="card-link">
+                        Learn more
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14M13 6l6 6-6 6" />
+                        </svg>
                     </a>
                 </article>
 
-                <!-- 05 -->
+                <!-- 05 AI -->
                 <article class="service-card">
-                    <div class="service-top">
-                        <span class="service-icon orange"><i class="fas fa-screwdriver-wrench"></i></span>
-                        <span class="service-num">05</span>
+                    <div class="card-top">
+                        <span class="card-num">05</span>
+                        <div class="card-icon icon-yellow">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M12 2a4 4 0 0 1 4 4v2h2a4 4 0 0 1 0 8h-2v2a4 4 0 0 1-8 0v-2H6a4 4 0 0 1 0-8h2V6a4 4 0 0 1 4-4z" />
+                            </svg>
+                        </div>
                     </div>
-                    <h3>Website Redesign &amp; Maintenance</h3>
-                    <p>Improve an existing website, fix issues, update content, and keep it running.</p>
-                    <a href="#contact" class="service-link">
-                        Discuss this <i class="fas fa-arrow-right"></i>
+                    <h3>AI Development & Automation</h3>
+                    <p>Practical AI-powered features and automation systems to streamline your business workflows.</p>
+                    <ul class="card-list">
+                        <li>AI integrations & chatbots</li>
+                        <li>Workflow automation</li>
+                        <li>Custom AI web applications</li>
+                    </ul>
+                    <a href="#contact" class="card-link">
+                        Learn more
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14M13 6l6 6-6 6" />
+                        </svg>
                     </a>
                 </article>
 
-                <!-- 06 -->
+                <!-- 06 Maintenance -->
                 <article class="service-card">
-                    <div class="service-top">
-                        <span class="service-icon pink"><i class="fas fa-magnifying-glass-chart"></i></span>
-                        <span class="service-num">06</span>
+                    <div class="card-top">
+                        <span class="card-num">06</span>
+                        <div class="card-icon icon-orange">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+                            </svg>
+                        </div>
                     </div>
-                    <h3>SEO-Friendly Website Setup</h3>
-                    <p>Search-friendly structure, metadata, performance basics, and technical foundations.</p>
-                    <a href="#contact" class="service-link">
-                        Discuss this <i class="fas fa-arrow-right"></i>
+                    <h3>Website Maintenance</h3>
+                    <p>Ongoing technical support to keep your website functional, updated, and secure.</p>
+                    <ul class="card-list">
+                        <li>Bug fixes & updates</li>
+                        <li>Security & backups</li>
+                        <li>Database maintenance</li>
+                    </ul>
+                    <a href="#contact" class="card-link">
+                        Learn more
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14M13 6l6 6-6 6" />
+                        </svg>
                     </a>
                 </article>
 
             </div>
-        </div>
-    </section>
-    <!-- ============================================================
-       SECTION 5: WHY WEBGORK
-  ============================================================= -->
-    <section class="why" id="why">
-        <div class="why-bg" aria-hidden="true">
-            <div class="why-orb"></div>
-            <div class="why-grid"></div>
-        </div>
 
-        <div class="why-container">
-
-            <div class="why-content">
-                <span class="section-eyebrow">
-                    <span class="eyebrow-dot"></span>
-                    Why WebGork
-                </span>
-
-                <h2 class="section-heading">
-                    A Practical Partner for
-                    <span class="gradient-text">Your Online Growth</span>
-                </h2>
-
-                <p class="why-copy">
-                    We focus on what your business actually needs. You get direct
-                    communication, a clear project scope, responsive layouts,
-                    maintainable development, and support after launch.
-                </p>
-
-                <ul class="why-points">
-                    <li>
-                        <span class="why-check"><i class="fas fa-check"></i></span>
-                        Built around your goals
-                    </li>
-                    <li>
-                        <span class="why-check"><i class="fas fa-check"></i></span>
-                        Mobile-friendly by default
-                    </li>
-                    <li>
-                        <span class="why-check"><i class="fas fa-check"></i></span>
-                        Clear project communication
-                    </li>
-                    <li>
-                        <span class="why-check"><i class="fas fa-check"></i></span>
-                        Scalable foundations
-                    </li>
-                    <li>
-                        <span class="why-check"><i class="fas fa-check"></i></span>
-                        Support when you need it
-                    </li>
-                </ul>
-
-                <a href="#contact" class="btn-primary">
-                    Start a Conversation
-                    <i class="fas fa-arrow-right"></i>
+            <!-- Bottom CTA strip -->
+            <div class="services-cta">
+                <div>
+                    <h4>Not sure which service you need?</h4>
+                    <p>Let's talk about your project and find the right solution together.</p>
+                </div>
+                <a href="#contact" class="btn btn-dark-lg">
+                    Get in Touch
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 12h14M13 6l6 6-6 6" />
+                    </svg>
                 </a>
             </div>
 
-            <div class="why-visual">
-                <div class="why-card why-card-main">
-                    <div class="why-card-head">
-                        <span class="why-card-icon"><i class="fas fa-comments"></i></span>
-                        <div>
-                            <strong>Direct Communication</strong>
-                            <small>No middle layers — talk to the builder</small>
+        </div>
+    </section>
+    <!-- ================= ABOUT ================= -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+
+                <!-- Left: statement -->
+                <div class="about-left">
+                    <span class="section-badge">About WebGork</span>
+                    <h2 class="about-title">
+                        A digital partner focused on <span class="serif">substance</span>, not noise.
+                    </h2>
+                    <p class="about-text">
+                        WebGork is a digital services brand built to help businesses establish,
+                        improve, and grow their online presence — with practical, reliable, and
+                        maintainable solutions.
+                    </p>
+                    <p class="about-text">
+                        We don't chase trends or make unrealistic promises. We focus on what
+                        actually works: clean development, real performance, and long-term
+                        maintainability.
+                    </p>
+
+                    <div class="about-stats">
+                        <div class="a-stat">
+                            <strong>6+</strong>
+                            <span>Core Services</span>
+                        </div>
+                        <div class="a-stat">
+                            <strong>100%</strong>
+                            <span>Custom Builds</span>
+                        </div>
+                        <div class="a-stat">
+                            <strong>0</strong>
+                            <span>Fake Reviews</span>
                         </div>
                     </div>
-                    <div class="why-bar"><span style="width: 100%"></span></div>
                 </div>
 
-                <div class="why-card why-card-sub">
-                    <div class="why-card-head">
-                        <span class="why-card-icon pink"><i class="fas fa-list-check"></i></span>
+                <!-- Right: values cards -->
+                <div class="about-right">
+                    <div class="value-card">
+                        <div class="v-icon icon-orange">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                            </svg>
+                        </div>
                         <div>
-                            <strong>Clear Scope</strong>
-                            <small>Every project planned before we build</small>
+                            <h4>Reliability</h4>
+                            <p>Solutions that work consistently and don't break under real-world use.</p>
+                        </div>
+                    </div>
+
+                    <div class="value-card">
+                        <div class="v-icon icon-yellow">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Performance</h4>
+                            <p>Speed, efficiency, and optimization built in from the start — not added later.</p>
+                        </div>
+                    </div>
+
+                    <div class="value-card">
+                        <div class="v-icon icon-green">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M8 14s1.5 2 4 2 4-2 4-2" />
+                                <line x1="9" y1="9" x2="9.01" y2="9" />
+                                <line x1="15" y1="9" x2="15.01" y2="9" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Transparency</h4>
+                            <p>Clear scope, honest pricing, and no exaggerated marketing claims.</p>
+                        </div>
+                    </div>
+
+                    <div class="value-card">
+                        <div class="v-icon icon-orange">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 2v20M2 12h20" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Long-term Thinking</h4>
+                            <p>Maintainable code and systems that keep working long after launch.</p>
                         </div>
                     </div>
                 </div>
 
-                <div class="why-card why-card-sub">
-                    <div class="why-card-head">
-                        <span class="why-card-icon purple"><i class="fas fa-code-branch"></i></span>
-                        <div>
-                            <strong>Clean Development</strong>
-                            <small>Maintainable, scalable foundations</small>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="why-card why-card-sub">
-                    <div class="why-card-head">
-                        <span class="why-card-icon violet"><i class="fas fa-life-ring"></i></span>
-                        <div>
-                            <strong>Post-Launch Support</strong>
-                            <small>Help when you need it</small>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="why-ring" aria-hidden="true"></div>
             </div>
-
         </div>
     </section>
 
-
-    <!-- ============================================================
-       SECTION 6: HOW IT WORKS (PROCESS)
-  ============================================================= -->
+    <!-- ================= PROCESS ================= -->
     <section class="process" id="process">
-        <div class="process-container">
+        <div class="container">
 
-            <div class="section-head">
-                <span class="section-eyebrow">
-                    <span class="eyebrow-dot"></span>
-                    How It Works
-                </span>
-                <h2 class="section-heading">
-                    From Idea to <span class="gradient-text">Launch</span>
+            <div class="section-head process-head">
+                <span class="section-badge">How We Work</span>
+                <h2 class="section-title">
+                    A clear process, <span class="serif">every</span> time.
                 </h2>
-                <p class="section-subtext">
-                    A simple, transparent process — so you always know what's happening,
-                    what's next, and what we need from you.
+                <p class="section-sub">
+                    No guesswork, no hidden steps. Here's how we take your project from
+                    idea to launch — and keep it running.
                 </p>
             </div>
 
-            <div class="process-timeline">
+            <div class="process-track">
 
-                <div class="process-step">
+                <!-- Step 01 -->
+                <div class="step">
                     <div class="step-marker">
                         <span class="step-num">01</span>
+                        <div class="step-dot"></div>
                     </div>
-                    <div class="step-content">
+                    <div class="step-body">
                         <h3>Discover</h3>
-                        <p>We learn about your business, audience, goals, and required features.</p>
+                        <p>We understand your goals, requirements, and target audience before writing any code.</p>
                     </div>
                 </div>
 
-                <div class="process-step">
+                <!-- Step 02 -->
+                <div class="step">
                     <div class="step-marker">
                         <span class="step-num">02</span>
+                        <div class="step-dot"></div>
                     </div>
-                    <div class="step-content">
-                        <h3>Plan</h3>
-                        <p>We define the pages, functionality, timeline, and project scope.</p>
+                    <div class="step-body">
+                        <h3>Plan & Design</h3>
+                        <p>Clear scope, structure, and design direction — agreed before development begins.</p>
                     </div>
                 </div>
 
-                <div class="process-step">
+                <!-- Step 03 -->
+                <div class="step">
                     <div class="step-marker">
                         <span class="step-num">03</span>
+                        <div class="step-dot"></div>
                     </div>
-                    <div class="step-content">
-                        <h3>Design &amp; Build</h3>
-                        <p>We create the experience and develop the website or application.</p>
+                    <div class="step-body">
+                        <h3>Build & Optimize</h3>
+                        <p>Clean development with performance, security, and SEO built in from day one.</p>
                     </div>
                 </div>
 
-                <div class="process-step">
+                <!-- Step 04 -->
+                <div class="step">
                     <div class="step-marker">
                         <span class="step-num">04</span>
+                        <div class="step-dot"></div>
                     </div>
-                    <div class="step-content">
-                        <h3>Review &amp; Launch</h3>
-                        <p>You review the work, we refine it, and then prepare the launch.</p>
-                    </div>
-                </div>
-
-                <div class="process-step">
-                    <div class="step-marker">
-                        <span class="step-num">05</span>
-                    </div>
-                    <div class="step-content">
-                        <h3>Support</h3>
-                        <p>We can help with updates, maintenance, and future improvements.</p>
+                    <div class="step-body">
+                        <h3>Launch & Support</h3>
+                        <p>Deployment, testing, and ongoing maintenance to keep everything running smoothly.</p>
                     </div>
                 </div>
 
             </div>
-        </div>
-    </section>
-    <!-- ============================================================
-       SECTION 7: WORK / PORTFOLIO
-  ============================================================= -->
-    <section class="work" id="work">
-        <div class="work-bg" aria-hidden="true">
-            <div class="work-orb"></div>
-        </div>
-
-        <div class="work-container">
-
-            <div class="section-head">
-                <span class="section-eyebrow">
-                    <span class="eyebrow-dot"></span>
-                    Selected Work
-                </span>
-                <h2 class="section-heading">
-                    Work That <span class="gradient-text">Solves Real Problems</span>
-                </h2>
-                <p class="section-subtext">
-                    Explore selected websites, web applications, and digital projects
-                    created by WebGork.
-                </p>
-            </div>
-
-            <div class="work-grid">
-
-                <article class="work-card">
-                    <div class="work-thumb">
-                        <div class="work-thumb-inner">
-                            <span class="work-tag">Business Website</span>
-                            <div class="work-thumb-mock">
-                                <div class="wtm-bar"><span></span><span></span><span></span></div>
-                                <div class="wtm-hero"></div>
-                                <div class="wtm-line"></div>
-                                <div class="wtm-line short"></div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="work-body">
-                        <h3>Business Website</h3>
-                        <p>Professional website for a local service provider with clear service pages and easy contact
-                            flow.</p>
-                        <div class="work-meta">
-                            <span>Role: Design + Build</span>
-                            <a href="#contact" class="work-link">View project <i
-                                    class="fas fa-arrow-up-right-from-square"></i></a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="work-card">
-                    <div class="work-thumb">
-                        <div class="work-thumb-inner">
-                            <span class="work-tag">Landing Page</span>
-                            <div class="work-thumb-mock alt">
-                                <div class="wtm-bar"><span></span><span></span><span></span></div>
-                                <div class="wtm-hero tall"></div>
-                                <div class="wtm-line"></div>
-                                <div class="wtm-line short"></div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="work-body">
-                        <h3>Lead-Generation Landing Page</h3>
-                        <p>Focused landing page designed around a single call-to-action and clear enquiry flow.</p>
-                        <div class="work-meta">
-                            <span>Role: Design + Build</span>
-                            <a href="#contact" class="work-link">View project <i
-                                    class="fas fa-arrow-up-right-from-square"></i></a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="work-card">
-                    <div class="work-thumb">
-                        <div class="work-thumb-inner">
-                            <span class="work-tag">Web App</span>
-                            <div class="work-thumb-mock dark">
-                                <div class="wtm-bar"><span></span><span></span><span></span></div>
-                                <div class="wtm-app">
-                                    <div class="wtm-side"></div>
-                                    <div class="wtm-main">
-                                        <div class="wtm-line"></div>
-                                        <div class="wtm-line short"></div>
-                                        <div class="wtm-line"></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="work-body">
-                        <h3>Dashboard / Web Application</h3>
-                        <p>Custom dashboard for managing data, users, and internal workflows in one browser-based tool.
-                        </p>
-                        <div class="work-meta">
-                            <span>Role: Plan + Build</span>
-                            <a href="#contact" class="work-link">View project <i
-                                    class="fas fa-arrow-up-right-from-square"></i></a>
-                        </div>
-                    </div>
-                </article>
-
-            </div>
-
-            <div class="work-note">
-                <i class="fas fa-circle-info"></i>
-                Selected projects shown are representative demos. Real client work can be added once permission is
-                confirmed.
-            </div>
 
         </div>
     </section>
+    <!-- ================= CONTACT ================= -->
+    <section class="contact" id="contact">
+        <div class="contact-glow"></div>
 
+        <div class="container">
+            <div class="contact-grid">
 
-    <!-- ============================================================
-       SECTION 8: ABOUT
-  ============================================================= -->
-    <section class="about" id="about-section">
-        <div class="about-container">
-
-            <div class="about-visual">
-                <div class="about-card">
-                    <div class="about-card-head">
-                        <span class="about-icon"><i class="fas fa-code"></i></span>
-                        <div>
-                            <strong>WebGork</strong>
-                            <small>Website-first digital agency</small>
-                        </div>
-                    </div>
-                    <div class="about-divider"></div>
-                    <div class="about-rows">
-                        <div class="about-row">
-                            <span>Focus</span>
-                            <strong>Websites &amp; web apps</strong>
-                        </div>
-                        <div class="about-row">
-                            <span>Approach</span>
-                            <strong>Practical, business-first</strong>
-                        </div>
-                        <div class="about-row">
-                            <span>Delivery</span>
-                            <strong>Clear scope, real timelines</strong>
-                        </div>
-                        <div class="about-row">
-                            <span>Support</span>
-                            <strong>Available after launch</strong>
-                        </div>
-                    </div>
-                </div>
-                <div class="about-ring" aria-hidden="true"></div>
-            </div>
-
-            <div class="about-content">
-                <span class="section-eyebrow">
-                    <span class="eyebrow-dot"></span>
-                    About WebGork
-                </span>
-                <h2 class="section-heading">
-                    Technology With a
-                    <span class="gradient-text">Clear Purpose</span>
-                </h2>
-                <p class="about-copy">
-                    WebGork is a digital agency focused on building useful, dependable
-                    web experiences. We bring together development, practical
-                    problem-solving, and a business-first mindset to turn ideas into
-                    working digital products.
-                </p>
-                <p class="about-copy">
-                    Our work is centered on websites — because a well-built site is often
-                    the strongest foundation for everything else a business does online.
-                </p>
-
-                <div class="about-badges">
-                    <span class="about-badge"><i class="fas fa-globe"></i> Web Development</span>
-                    <span class="about-badge"><i class="fas fa-pen-ruler"></i> Design</span>
-                    <span class="about-badge"><i class="fas fa-magnifying-glass-chart"></i> SEO Foundations</span>
-                    <span class="about-badge"><i class="fas fa-screwdriver-wrench"></i> Maintenance</span>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-
-    <!-- ============================================================
-       SECTION 9: FAQ
-  ============================================================= -->
-    <section class="faq" id="faq">
-        <div class="faq-container">
-
-            <div class="section-head">
-                <span class="section-eyebrow">
-                    <span class="eyebrow-dot"></span>
-                    Frequently Asked Questions
-                </span>
-                <h2 class="section-heading">
-                    Answers to <span class="gradient-text">Common Questions</span>
-                </h2>
-            </div>
-
-            <div class="faq-list">
-
-                <details class="faq-item" open>
-                    <summary>
-                        <span>What kind of websites do you develop?</span>
-                        <i class="fas fa-plus"></i>
-                    </summary>
-                    <div class="faq-answer">
-                        We build business websites, landing pages, e-commerce websites,
-                        custom portals, dashboards, and web applications.
-                    </div>
-                </details>
-
-                <details class="faq-item">
-                    <summary>
-                        <span>Can you redesign my existing website?</span>
-                        <i class="fas fa-plus"></i>
-                    </summary>
-                    <div class="faq-answer">
-                        Yes. We can review your current website, identify improvements, and
-                        discuss a redesign or targeted fixes.
-                    </div>
-                </details>
-
-                <details class="faq-item">
-                    <summary>
-                        <span>Will my website work on mobile?</span>
-                        <i class="fas fa-plus"></i>
-                    </summary>
-                    <div class="faq-answer">
-                        Yes. Responsive behaviour across common screen sizes is part of the
-                        build process.
-                    </div>
-                </details>
-
-                <details class="faq-item">
-                    <summary>
-                        <span>Do you provide SEO?</span>
-                        <i class="fas fa-plus"></i>
-                    </summary>
-                    <div class="faq-answer">
-                        We can set up SEO foundations such as page titles, meta
-                        descriptions, heading structure, indexability checks, and
-                        performance basics. SEO outcomes depend on competition, content,
-                        and ongoing work.
-                    </div>
-                </details>
-
-                <details class="faq-item">
-                    <summary>
-                        <span>How much does a website cost?</span>
-                        <i class="fas fa-plus"></i>
-                    </summary>
-                    <div class="faq-answer">
-                        Pricing depends on the scope, number of pages, design requirements,
-                        integrations, and functionality. Contact us for a project estimate.
-                    </div>
-                </details>
-
-                <details class="faq-item">
-                    <summary>
-                        <span>Can you maintain the website after launch?</span>
-                        <i class="fas fa-plus"></i>
-                    </summary>
-                    <div class="faq-answer">
-                        Yes. Ongoing maintenance and improvement options can be discussed
-                        based on your needs.
-                    </div>
-                </details>
-
-            </div>
-        </div>
-    </section>
-
-
-    <!-- ============================================================
-       SECTION 10: FINAL CTA
-  ============================================================= -->
-    <section class="final-cta" id="contact">
-        <div class="final-cta-bg" aria-hidden="true">
-            <div class="final-orb final-orb-1"></div>
-            <div class="final-orb final-orb-2"></div>
-            <div class="final-grid"></div>
-        </div>
-
-        <div class="final-cta-container">
-            <span class="section-eyebrow">
-                <span class="eyebrow-dot"></span>
-                Let's Build Something
-            </span>
-            <h2 class="final-heading">
-                Have a Website Idea?
-                <span class="gradient-text">Let's Build It.</span>
-            </h2>
-            <p class="final-subtext">
-                Tell us what you want to launch, improve, or automate. We'll discuss the
-                right approach for your goals and budget.
-            </p>
-
-            <div class="final-ctas">
-                <a href="mailto:hello@webgork.online" class="btn-primary btn-lg">
-                    Start Your Project
-                    <i class="fas fa-arrow-right"></i>
-                </a>
-                <a href="https://wa.me/923107454676?text=Hi%20WebGork%2C%20I%27m%20interested%20in%20a%20website%2Fweb%20application%20project.%20I%27d%20like%20to%20discuss%20requirements%20and%20get%20a%20quote."
-                    class="btn-secondary btn-lg" target="_blank" rel="noopener">
-                    <i class="fab fa-whatsapp"></i>
-                    Chat on WhatsApp
-                </a>
-            </div>
-
-            <div class="final-contact-row">
-                <a href="mailto:hello@webgork.online" class="contact-pill">
-                    <i class="fas fa-envelope"></i> hello@webgork.online
-                </a>
-                <a href="https://wa.me/923107454676?text=Hi%20WebGork%2C%20I%27d%20like%20to%20know%20more%20about%20your%20services%20and%20pricing.%20Can%20you%20share%20details%3F"
-                    class="contact-pill" target="_blank" rel="noopener">
-                    <i class="fab fa-whatsapp"></i> WhatsApp
-                </a>
-            </div>
-        </div>
-    </section>
-    <!-- ============================================================
-       SECTION 11: FOOTER
-  ============================================================= -->
-    <footer class="footer">
-        <div class="footer-top">
-            <div class="footer-container">
-
-                <!-- Brand column -->
-                <div class="footer-brand">
-                    <a href="/" class="brand">
-                        <picture>
-                            <source srcset="logo-mobile.png" media="(max-width: 768px)">
-                            <img src="logo.png" height="40" alt="WebGork">
-                        </picture>
-                    </a>
-                    <p class="footer-tagline">
-                        Websites that work for your business. Plan, design, develop, and
-                        improve web experiences built around real goals.
+                <!-- Left: info -->
+                <div class="contact-info">
+                    <span class="section-badge badge-light">Get In Touch</span>
+                    <h2 class="contact-title">
+                        Let's build something that <span class="serif">works.</span>
+                    </h2>
+                    <p class="contact-sub">
+                        Have a project in mind? Tell us about it. We'll get back to you with
+                        a clear plan and honest pricing — no fluff.
                     </p>
-                    <div class="footer-socials">
-                        <a href="https://wa.me/923107454676?text=Hi%20WebGork%2C%20I%20came%20across%20your%20website%20and%20would%20like%20to%20discuss%20a%20project.%20Can%20we%20talk%3F"
-                            target="_blank" rel="noopener" aria-label="WhatsApp">
-                            <i class="fab fa-whatsapp"></i>
+
+                    <div class="contact-methods">
+                        <a href="tel:+923107454676" class="method">
+                            <div class="m-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <small>Phone</small>
+                                <strong>+92 310 7454676</strong>
+                            </div>
                         </a>
-                        <a href="mailto:hello@webgork.online" aria-label="Email">
-                            <i class="fas fa-envelope"></i>
+
+                        <a href="https://wa.me/923107454676" target="_blank" rel="noopener" class="method">
+                            <div class="m-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <small>WhatsApp</small>
+                                <strong>Chat with us</strong>
+                            </div>
                         </a>
-                        <a href="#" aria-label="LinkedIn">
-                            <i class="fab fa-linkedin-in"></i>
-                        </a>
-                        <a href="#" aria-label="GitHub">
-                            <i class="fab fa-github"></i>
+
+                        <a href="mailto:info@webgork.online" class="method">
+                            <div class="m-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                    <polyline points="22,6 12,13 2,6" />
+                                </svg>
+                            </div>
+                            <div>
+                                <small>Email</small>
+                                <strong>info@webgork.online</strong>
+                            </div>
                         </a>
                     </div>
                 </div>
 
-                <!-- Links: Company -->
-                <div class="footer-col">
-                    <h4>Company</h4>
-                    <ul>
-                        <li><a href="#home">Home</a></li>
-                        <li><a href="#about-section">About</a></li>
-                        <li><a href="#work">Work</a></li>
-                        <li><a href="#contact">Contact</a></li>
-                    </ul>
-                </div>
+                <!-- Right: form -->
+                <div class="contact-form-wrap">
+                    <form class="contact-form" onsubmit="event.preventDefault();">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" placeholder="John Doe" required />
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" placeholder="john@example.com" required />
+                            </div>
+                        </div>
 
-                <!-- Links: Services -->
-                <div class="footer-col">
-                    <h4>Services</h4>
-                    <ul>
-                        <li><a href="#services">Website Development</a></li>
-                        <li><a href="#services">Landing Pages</a></li>
-                        <li><a href="#services">Web Applications</a></li>
-                        <li><a href="#services">E-commerce</a></li>
-                        <li><a href="#services">Redesign &amp; Maintenance</a></li>
-                        <li><a href="#services">SEO-Friendly Setup</a></li>
-                    </ul>
-                </div>
+                        <div class="form-group">
+                            <label for="service">Service Needed</label>
+                            <select id="service">
+                                <option value="">Select a service</option>
+                                <option>Web Development</option>
+                                <option>Search Engine Optimization</option>
+                                <option>Website Speed Optimization</option>
+                                <option>Hosting & Server Solutions</option>
+                                <option>AI Development & Automation</option>
+                                <option>Website Maintenance</option>
+                                <option>Not sure yet</option>
+                            </select>
+                        </div>
 
-                <!-- Links: Resources -->
-                <div class="footer-col">
-                    <h4>Resources</h4>
-                    <ul>
-                        <li><a href="#process">How It Works</a></li>
-                        <li><a href="#faq">FAQ</a></li>
-                        <li><a href="#">Privacy Policy</a></li>
-                        <li><a href="#">Terms of Service</a></li>
-                    </ul>
-                </div>
+                        <div class="form-group">
+                            <label for="message">Project Details</label>
+                            <textarea id="message" rows="4" placeholder="Tell us a bit about your project..."
+                                required></textarea>
+                        </div>
 
-                <!-- Contact column -->
-                <div class="footer-col footer-contact">
-                    <h4>Get in Touch</h4>
-                    <ul>
-                        <li>
-                            <a href="mailto:hello@webgork.online">
-                                <i class="fas fa-envelope"></i> hello@webgork.online
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://wa.me/923107454676?text=Hi%20WebGork%2C%20I%27d%20like%20to%20know%20more%20about%20your%20services%20and%20pricing.%20Can%20you%20share%20details%3F"
-                                target="_blank" rel="noopener">
-                                <i class="fab fa-whatsapp"></i> WhatsApp
-                            </a>
-                        </li>
-                        <li>
-                            <span><i class="fas fa-globe"></i> webgork.online</span>
-                        </li>
-                    </ul>
-                    <a href="#contact" class="btn-primary footer-cta">
-                        Start a Project
-                        <i class="fas fa-arrow-right"></i>
-                    </a>
+                        <button type="submit" class="btn-submit">
+                            Send Message
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+                            </svg>
+                        </button>
+
+                        <p class="form-note">We'll respond within 24 hours on business days.</p>
+                    </form>
                 </div>
 
             </div>
         </div>
+    </section>
 
-        <div class="footer-bottom">
-            <div class="footer-bottom-inner">
-                <p>© <span id="year"></span> WebGork. All rights reserved.</p>
-                <p class="footer-bottom-meta">
-                    <span>webgork.online</span>
-                    <span class="dot">•</span>
-                    <span>Website-first digital agency</span>
-                </p>
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <span class="footer-mark">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M4 6l4 12 4-9 4 9 4-12" />
+                            </svg>
+                        </span>
+                        <span>Web<em>Gork</em></span>
+                    </a>
+                    <p>Digital services & web solutions — built for performance, reliability, and long-term growth.</p>
+                </div>
+
+                <div class="footer-links">
+                    <div>
+                        <h5>Services</h5>
+                        <ul>
+                            <li><a href="#services">Web Development</a></li>
+                            <li><a href="#services">SEO</a></li>
+                            <li><a href="#services">Speed Optimization</a></li>
+                            <li><a href="#services">Hosting</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5>Company</h5>
+                        <ul>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#process">Process</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5>Contact</h5>
+                        <ul>
+                            <li><a href="tel:+923107454676">+92 310 7454676</a></li>
+                            <li><a href="mailto:info@webgork.online">info@webgork.online</a></li>
+                            <li><a href="https://wa.me/923107454676" target="_blank" rel="noopener">WhatsApp</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2025 WebGork. All rights reserved.</p>
+                <p>webgork.online</p>
             </div>
         </div>
     </footer>
-
+    <!-- ================= FLOATING WHATSAPP ================= -->
+    <a href="https://wa.me/923107454676" target="_blank" rel="noopener" class="whatsapp-float"
+        aria-label="Chat on WhatsApp">
+        <span class="wa-pulse"></span>
+        <span class="wa-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+            </svg>
+        </span>
+    </a>
     <script src="script.js"></script>
 </body>
 

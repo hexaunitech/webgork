@@ -1,228 +1,284 @@
-/* ============================================================
-   WebGrok — Header + Hero interactions
-============================================================ */
+/* =========================================================
+   WebGork — Main JavaScript
+   ========================================================= */
 
 document.addEventListener('DOMContentLoaded', () => {
 
-  /* ---------- Mobile menu toggle ---------- */
+  /* -------------------------------------------------------
+     1. MOBILE MENU TOGGLE
+     ------------------------------------------------------- */
   const menuToggle = document.querySelector('.menu-toggle');
-  const mobileMenu = document.querySelector('.mobile-menu');
+  const navPill = document.querySelector('.nav-pill');
+  const navLinks = document.querySelector('.nav-links');
 
-  if (menuToggle && mobileMenu) {
-    menuToggle.addEventListener('click', () => {
-      const isOpen = mobileMenu.classList.toggle('open');
-      menuToggle.classList.toggle('active', isOpen);
-      menuToggle.setAttribute('aria-expanded', isOpen);
-    });
+  // Mobile menu overlay create karo (dynamically)
+  const mobileMenu = document.createElement('div');
+  mobileMenu.className = 'mobile-menu';
+  mobileMenu.innerHTML = `
+    <div class="mobile-menu-inner">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="mobile-cta">
+        Let's Talk
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 12h14M13 6l6 6-6 6"/>
+        </svg>
+      </a>
+      <div class="mobile-contact-info">
+        <a href="tel:+923107454676">+92 310 7454676</a>
+        <a href="mailto:info@webgork.online">info@webgork.online</a>
+      </div>
+    </div>
+  `;
+  document.body.appendChild(mobileMenu);
 
-    // Close mobile menu when a link is clicked
-    mobileMenu.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => {
-        mobileMenu.classList.remove('open');
-        menuToggle.classList.remove('active');
-        menuToggle.setAttribute('aria-expanded', 'false');
-      });
-    });
+  let menuOpen = false;
+
+  function toggleMenu() {
+    menuOpen = !menuOpen;
+    mobileMenu.classList.toggle('active', menuOpen);
+    document.body.classList.toggle('menu-open', menuOpen);
+
+    // Hamburger animation
+    if (menuOpen) {
+      menuToggle.innerHTML = `
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      `;
+    } else {
+      menuToggle.innerHTML = `
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      `;
+    }
   }
 
-  /* ---------- Sticky navbar shadow on scroll ---------- */
-  const navbar = document.querySelector('.navbar');
-
-  if (navbar) {
-    window.addEventListener('scroll', () => {
-      if (window.scrollY > 20) {
-        navbar.style.boxShadow = '0 10px 40px -15px rgba(0, 0, 0, 1)';
-        navbar.style.borderBottomColor = 'rgba(255, 255, 255, 0.12)';
-      } else {
-        navbar.style.boxShadow = '0 10px 40px -20px rgba(0, 0, 0, 0.9)';
-        navbar.style.borderBottomColor = '';
-      }
-    }, { passive: true });
+  if (menuToggle) {
+    menuToggle.addEventListener('click', toggleMenu);
   }
 
-  /* ---------- Smooth scroll for anchor links ---------- */
+  // Mobile menu ke links pe click karo to menu band ho jaye
+  mobileMenu.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      if (menuOpen) toggleMenu();
+    });
+  });
+
+  // Escape key se menu band
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && menuOpen) toggleMenu();
+  });
+
+  /* -------------------------------------------------------
+     2. STICKY HEADER ON SCROLL
+     ------------------------------------------------------- */
+  const header = document.querySelector('.site-header');
+
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 30) {
+      header.classList.add('scrolled');
+    } else {
+      header.classList.remove('scrolled');
+    }
+  }, { passive: true });
+
+  /* -------------------------------------------------------
+     3. SMOOTH SCROLL FOR NAV LINKS (with header offset)
+     ------------------------------------------------------- */
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
       const targetId = this.getAttribute('href');
-      if (targetId === '#' || targetId.length < 2) return;
+      if (targetId === '#' || targetId === '') return;
 
       const target = document.querySelector(targetId);
-      if (target) {
-        e.preventDefault();
-        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }
-    });
-  });
-
-  /* ---------- Button click micro-feedback ---------- */
-  document.querySelectorAll('.btn-primary, .btn-secondary').forEach(btn => {
-    btn.addEventListener('click', function () {
-      this.style.transform = 'scale(0.97)';
-      setTimeout(() => { this.style.transform = ''; }, 140);
-    });
-  });
-
-  /* ---------- Hero visual parallax (desktop only) ---------- */
-  const heroVisual = document.querySelector('.hero-visual');
-  const mockup = document.querySelector('.browser-mockup');
-  const float1 = document.querySelector('.float-card-1');
-  const float2 = document.querySelector('.float-card-2');
-
-  if (
-    heroVisual && mockup && float1 && float2 &&
-    window.matchMedia('(hover: hover) and (min-width: 960px)').matches
-  ) {
-    heroVisual.addEventListener('mousemove', (e) => {
-      const rect = heroVisual.getBoundingClientRect();
-      const x = (e.clientX - rect.left) / rect.width - 0.5;
-      const y = (e.clientY - rect.top) / rect.height - 0.5;
-
-      mockup.style.transform = `translate(${x * 14}px, ${y * 14}px) rotate(${x * 2}deg)`;
-      float1.style.transform = `translate(${x * -22}px, ${y * -22}px)`;
-      float2.style.transform = `translate(${x * 22}px, ${y * 22}px)`;
-    });
-
-    heroVisual.addEventListener('mouseleave', () => {
-      mockup.style.transform = '';
-      float1.style.transform = '';
-      float2.style.transform = '';
-    });
-  }
-
-  /* ---------- Active nav link based on scroll ---------- */
-  const sections = document.querySelectorAll('section[id]');
-  const navLinks = document.querySelectorAll('.nav-links a');
-
-  if (sections.length && navLinks.length) {
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const id = entry.target.getAttribute('id');
-          navLinks.forEach(link => {
-            link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
-          });
-        }
-      });
-    }, { threshold: 0.5 });
-
-    sections.forEach(section => observer.observe(section));
-  }
-
-});
-
-/* ============================================================
-   WEBGROK — SITE SCRIPT
-============================================================ */
-(function () {
-  'use strict';
-
-  /* ---------- Mobile menu toggle ---------- */
-  const menuToggle = document.querySelector('.menu-toggle');
-  const mobileMenu = document.querySelector('.mobile-menu');
-
-  if (menuToggle && mobileMenu) {
-    menuToggle.addEventListener('click', () => {
-      const isOpen = mobileMenu.classList.toggle('open');
-      menuToggle.classList.toggle('active', isOpen);
-      menuToggle.setAttribute('aria-expanded', String(isOpen));
-    });
-
-    // Close menu when a link is clicked
-    mobileMenu.querySelectorAll('a').forEach((link) => {
-      link.addEventListener('click', () => {
-        mobileMenu.classList.remove('open');
-        menuToggle.classList.remove('active');
-        menuToggle.setAttribute('aria-expanded', 'false');
-      });
-    });
-  }
-
-  /* ---------- Active nav link on scroll ---------- */
-  const navLinks = document.querySelectorAll('.nav-links a[href^="#"]');
-  const sections = [];
-
-  navLinks.forEach((link) => {
-    const id = link.getAttribute('href');
-    if (!id || id === '#') return;
-    const target = document.querySelector(id);
-    if (target) sections.push({ link, target });
-  });
-
-  if ('IntersectionObserver' in window && sections.length) {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            sections.forEach(({ link }) => link.classList.remove('active'));
-            const match = sections.find(({ target }) => target === entry.target);
-            if (match) match.link.classList.add('active');
-          }
-        });
-      },
-      { rootMargin: '-40% 0px -55% 0px', threshold: 0 }
-    );
-
-    sections.forEach(({ target }) => observer.observe(target));
-  }
-
-  /* ---------- Smooth scroll for internal links ---------- */
-  document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
-    anchor.addEventListener('click', (e) => {
-      const href = anchor.getAttribute('href');
-      if (!href || href === '#') return;
-      const target = document.querySelector(href);
       if (!target) return;
+
       e.preventDefault();
-      const headerOffset = 80;
-      const top = target.getBoundingClientRect().top + window.pageYOffset - headerOffset;
-      window.scrollTo({ top, behavior: 'smooth' });
+
+      const headerHeight = header ? header.offsetHeight : 0;
+      const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - headerHeight - 10;
+
+      window.scrollTo({
+        top: targetPosition,
+        behavior: 'smooth'
+      });
     });
   });
 
-  /* ---------- Close other FAQs when one opens (optional) ---------- */
-  const faqItems = document.querySelectorAll('.faq-item');
-  faqItems.forEach((item) => {
-    item.addEventListener('toggle', () => {
-      if (item.open) {
-        faqItems.forEach((other) => {
-          if (other !== item) other.open = false;
-        });
+  /* -------------------------------------------------------
+     4. ACTIVE NAV LINK ON SCROLL
+     ------------------------------------------------------- */
+  const sections = document.querySelectorAll('section[id]');
+  const navAnchors = document.querySelectorAll('.nav-links a');
+
+  function updateActiveLink() {
+    let current = '';
+    const scrollPos = window.scrollY + 120;
+
+    sections.forEach(section => {
+      const sectionTop = section.offsetTop;
+      const sectionHeight = section.offsetHeight;
+
+      if (scrollPos >= sectionTop && scrollPos < sectionTop + sectionHeight) {
+        current = section.getAttribute('id');
       }
+    });
+
+    navAnchors.forEach(a => {
+      a.classList.remove('active');
+      if (a.getAttribute('href') === '#' + current) {
+        a.classList.add('active');
+      }
+    });
+  }
+
+  window.addEventListener('scroll', updateActiveLink, { passive: true });
+  updateActiveLink();
+
+  /* -------------------------------------------------------
+     5. SCROLL REVEAL ANIMATIONS
+     ------------------------------------------------------- */
+  const revealSelectors = [
+    '.section-head',
+    '.service-card',
+    '.about-left',
+    '.about-right',
+    '.step',
+    '.services-cta',
+    '.contact-info',
+    '.contact-form-wrap',
+    '.footer-top'
+  ];
+
+  const revealElements = document.querySelectorAll(revealSelectors.join(','));
+
+  // Add base class
+  revealElements.forEach(el => el.classList.add('reveal'));
+
+  // Add stagger delay for grid items
+  const grids = document.querySelectorAll('.services-grid, .process-track, .about-right');
+  grids.forEach(grid => {
+    Array.from(grid.children).forEach((child, i) => {
+      child.style.transitionDelay = `${i * 0.1}s`;
     });
   });
 
-  /* ---------- Footer year ---------- */
-  const yearEl = document.getElementById('year');
-  if (yearEl) yearEl.textContent = new Date().getFullYear();
-
-  /* ---------- Navbar shadow on scroll ---------- */
-  const navbar = document.querySelector('.navbar');
-  if (navbar) {
-    const onScroll = () => {
-      if (window.scrollY > 30) {
-        navbar.style.background = 'rgba(13, 7, 20, 0.82)';
-        navbar.style.boxShadow = '0 10px 40px -20px rgba(0, 0, 0, 0.95)';
-      } else {
-        navbar.style.background = 'rgba(13, 7, 20, 0.55)';
-        navbar.style.boxShadow = '0 10px 40px -20px rgba(0, 0, 0, 0.9)';
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('reveal-visible');
+        revealObserver.unobserve(entry.target);
       }
-    };
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-  }
-})();
+    });
+  }, {
+    threshold: 0.12,
+    rootMargin: '0px 0px -40px 0px'
+  });
 
-/* Mobile menu toggle */
-document.addEventListener('DOMContentLoaded', function () {
-  var toggle = document.querySelector('.menu-toggle');
-  var menu = document.querySelector('.mobile-menu');
+  revealElements.forEach(el => revealObserver.observe(el));
 
-  if (toggle && menu) {
-    toggle.addEventListener('click', function () {
-      menu.classList.toggle('open');
-      toggle.classList.toggle('active');
-      var isOpen = menu.classList.contains('open');
-      toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  /* -------------------------------------------------------
+     6. FORM HANDLING (Demo — frontend only)
+     ------------------------------------------------------- */
+  const contactForm = document.querySelector('.contact-form');
+
+  if (contactForm) {
+    contactForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      const submitBtn = this.querySelector('.btn-submit');
+      const originalHTML = submitBtn.innerHTML;
+
+      // Get form values
+      const name = this.querySelector('#name').value.trim();
+      const email = this.querySelector('#email').value.trim();
+      const service = this.querySelector('#service').value;
+      const message = this.querySelector('#message').value.trim();
+
+      // Basic validation
+      if (!name || !email || !message) {
+        showToast('Please fill all required fields.', 'error');
+        return;
+      }
+
+      // Loading state
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = `
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" class="spinner">
+          <path d="M21 12a9 9 0 1 1-6.219-8.56"/>
+        </svg>
+        Sending...
+      `;
+
+      // Simulate network request
+      setTimeout(() => {
+        submitBtn.innerHTML = `
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/>
+          </svg>
+          Message Sent!
+        `;
+        submitBtn.style.background = '#22c55e';
+
+        showToast(`Thanks ${name}! We'll get back to you soon.`, 'success');
+
+        // Reset after 3 seconds
+        setTimeout(() => {
+          this.reset();
+          submitBtn.innerHTML = originalHTML;
+          submitBtn.style.background = '';
+          submitBtn.disabled = false;
+        }, 2500);
+
+      }, 1400);
     });
   }
+
+  /* -------------------------------------------------------
+     TOAST NOTIFICATION HELPER
+     ------------------------------------------------------- */
+  function showToast(message, type = 'success') {
+    const toast = document.createElement('div');
+    toast.className = `toast toast-${type}`;
+    toast.innerHTML = `
+      <div class="toast-icon">
+        ${type === 'success' 
+          ? `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>`
+          : `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>`
+        }
+      </div>
+      <span>${message}</span>
+    `;
+    document.body.appendChild(toast);
+
+    setTimeout(() => toast.classList.add('show'), 10);
+
+    setTimeout(() => {
+      toast.classList.remove('show');
+      setTimeout(() => toast.remove(), 400);
+    }, 4000);
+  }
+
+  /* -------------------------------------------------------
+     7. NAV SEARCH BUTTON (Demo — opens simple prompt)
+     ------------------------------------------------------- */
+  const searchBtn = document.querySelector('.nav-search');
+  if (searchBtn) {
+    searchBtn.addEventListener('click', () => {
+      // Yahan search modal ya redirect aa sakta hai
+      // Abhi ke liye simple search prompt
+      const query = prompt('Search WebGork:');
+      if (query && query.trim()) {
+        showToast(`Searching for "${query}"... (demo)`, 'success');
+      }
+    });
+  }
+
 });
