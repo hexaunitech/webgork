@@ -1,22 +1,22 @@
-[
-  {
-    "slug": "technical-seo-basics",
-    "title": "Technical SEO Basics: A Practical Website Checklist",
-    "metaTitle": "Technical SEO Basics: Website Checklist | WebGork",
-    "description": "Learn the technical SEO essentials that help search engines crawl, understand, and index your website.",
-    "keywords": ["technical SEO", "SEO checklist", "website indexing", "XML sitemap", "canonical URL"],
-    "image": "https://images.unsplash.com/photo-1618477388954-7852f32655ec?auto=format&fit=crop&w=1200&q=80",
-    "imageAlt": "Developer working at a laptop with code on screen",
-    "datePublished": "2026-12-05",
-    "dateModified": "2026-12-05"
-  },
-  {
-    "slug": "website-speed-optimization-guide",
-    "title": "Website Speed Optimization: A Practical Starter Guide",
-    "metaTitle": "Website Speed Optimization Guide | WebGork",
-    "description": "A practical guide to measuring website speed and improving image, code, and server performance.",
-    "keywords": ["website speed optimization", "page speed", "Core Web Vitals", "image optimization", "web performance"],
-    "datePublished": "2026-12-05",
-    "dateModified": "2026-12-05"
-  }
-]
+{
+  "slug": "technical-seo-checklist",
+  "title": "Technical SEO Checklist: 12 Steps to Improve Website Visibility",
+  "metaTitle": "Technical SEO Checklist: 12 Steps | WebGork",
+  "description": "Improve your website's technical SEO with 12 practical steps covering crawling, indexing, Core Web Vitals, website speed, XML sitemaps, canonical URLs, and more.",
+  "keywords": [
+    "technical SEO",
+    "technical SEO checklist",
+    "website SEO optimization",
+    "website indexing",
+    "website crawlability",
+    "Core Web Vitals",
+    "XML sitemap",
+    "canonical URL",
+    "website speed optimization",
+    "mobile SEO"
+  ],
+  "image": "https://images.unsplash.com/photo-1618477388954-7852f32655ec?auto=format&fit=crop&w=1200&q=80",
+  "imageAlt": "Web developer working on website code and technical optimization",
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06"
+}
