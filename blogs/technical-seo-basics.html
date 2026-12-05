@@ -1,24 +1,259 @@
-<p>Technical SEO helps search engines reach your pages, understand how they fit together, and choose the right version to show in search results. This checklist covers a few useful foundations for a new or existing website.</p>
 
-<h2>1. Make important pages crawlable</h2>
-<p>Check that your important pages return a successful response and are not blocked by your <code>robots.txt</code> file or a <code>noindex</code> directive. A page that you do not want indexed can use <code>noindex</code>; use it carefully, since removing it can take time to be reflected in search.</p>
+<p>A website can have excellent content and an attractive design, but that does not automatically mean it will perform well in search results. Search engines need to access your pages, understand their content, identify the preferred URLs, and process your website without unnecessary technical obstacles.</p>
 
-<h2>2. Use clear page titles and descriptions</h2>
-<p>Give every important page a unique title that describes its subject. Write a concise meta description that helps a person decide whether the page answers their question. Search engines may choose a different snippet, so make sure the visible page content is clear too.</p>
+<p>This is where technical SEO comes in. It focuses on the infrastructure and technical elements that help search engines crawl and index a website while making the browsing experience faster and more reliable for visitors.</p>
 
-<h2>3. Choose one canonical URL</h2>
-<p>When the same content is available at more than one URL, use a canonical link to identify the preferred version. Keep internal links and your sitemap pointed at that same URL, and use redirects when a page has permanently moved.</p>
+<p>Whether you manage a business website, an online store, or a growing blog, the following technical SEO checklist will help you identify important issues and build a stronger foundation for organic search visibility.</p>
 
-<h2>4. Create and maintain a sitemap</h2>
-<p>An XML sitemap can help search engines discover URLs, especially on a larger site. Include canonical pages that you want indexed, keep the sitemap current, and submit its location through the search engine webmaster tools you use.</p>
+<h2>1. Make Sure Search Engines Can Crawl Your Website</h2>
 
-<h2>5. Make pages usable on phones</h2>
-<p>Use a responsive layout, readable text, and controls that are easy to tap. Avoid content that only appears after an interaction a search crawler may not perform. Check pages at common phone widths as well as on desktop.</p>
+<p>Crawling is the process through which search engine bots discover pages and follow links across your website. If important pages cannot be accessed, search engines may struggle to discover their content.</p>
 
-<h2>6. Add useful internal links</h2>
-<p>Link related pages with descriptive anchor text. A sensible navigation structure helps visitors move through your site and gives crawlers paths to discover deeper pages.</p>
+<p>Start by checking your robots.txt file. It should allow access to the sections of your website that you want search engines to crawl. Avoid accidentally blocking important directories, product pages, blog posts, or other valuable content.</p>
 
-<h2>7. Check the results regularly</h2>
-<p>Use a crawler and search engine reporting tools to find broken links, redirect chains, duplicate titles, and indexing issues. Fix the issues that affect important pages first, then recheck after deployment.</p>
+<p>You should also review your website's HTTP response codes. Important pages should normally return a successful 200 status code. Broken pages returning 404 errors and server failures returning 5xx responses should be investigated.</p>
 
-<p>Technical SEO is an ongoing part of maintaining a website. A clear structure, accurate metadata, and accessible pages give your useful content a better chance to be discovered.</p>
+<p>Things to check:</p>
+
+<ul>
+<li>Important pages are accessible to search engine crawlers.</li>
+<li>Your robots.txt file does not block valuable content.</li>
+<li>Internal links do not lead to unnecessary error pages.</li>
+<li>Server errors are investigated and resolved.</li>
+<li>Important pages are reachable through normal website navigation.</li>
+</ul>
+
+<h2>2. Check Your Website Indexing Settings</h2>
+
+<p>Crawling and indexing are two different processes. Crawling allows search engines to access a page, while indexing determines whether that page can be stored and considered for search results.</p>
+
+<p>A common technical SEO mistake is accidentally applying a noindex directive to pages that should appear in Google. This can happen during website development when staging settings are carried over to a live website.</p>
+
+<p>Check the robots meta tag in your important pages and review any X-Robots-Tag HTTP headers configured on your server.</p>
+
+<p>For example, the following directive tells search engines not to index a page:</p>
+
+<pre><code>&lt;meta name="robots" content="noindex"&gt;</code></pre>
+
+<p>Use this directive only when you intentionally want to keep a page out of search results. Removing a noindex directive does not guarantee immediate indexing, so monitor the affected URLs after making changes.</p>
+
+<h2>3. Set the Correct Canonical URL</h2>
+
+<p>Sometimes the same page can be accessed through multiple URLs. For example, a website might respond to both www and non-www versions, or serve similar URLs with different query parameters.</p>
+
+<p>These variations can create confusion about which URL should be treated as the preferred version.</p>
+
+<p>A canonical link helps communicate your preferred URL to search engines:</p>
+
+<pre><code>&lt;link rel="canonical" href="https://example.com/services/"&gt;</code></pre>
+
+<p>Every important page should have an appropriate canonical URL. Make sure your internal links, XML sitemap, and permanent redirects support the same URL structure.</p>
+
+<p>For a consistent website setup:</p>
+
+<ul>
+<li>Choose either www or non-www as your preferred domain.</li>
+<li>Use HTTPS across your website.</li>
+<li>Redirect duplicate URL variations where appropriate.</li>
+<li>Use self-referencing canonical tags on indexable pages.</li>
+<li>Avoid pointing unrelated pages to the same canonical URL.</li>
+</ul>
+
+<h2>4. Create an Accurate XML Sitemap</h2>
+
+<p>An XML sitemap provides search engines with a list of URLs that you consider important on your website. It can be particularly helpful when a website contains many pages or has a complex structure.</p>
+
+<p>Your sitemap should contain canonical URLs that you want search engines to discover and consider for indexing.</p>
+
+<p>For example, a sitemap URL might look like this:</p>
+
+<pre><code>https://example.com/sitemap.xml</code></pre>
+
+<p>Check that your sitemap is accessible, uses valid XML, and does not contain broken, redirected, or noindex URLs.</p>
+
+<p>If your website publishes new content regularly, keep the sitemap updated automatically whenever possible. You can also submit its location through Google Search Console.</p>
+
+<p>Remember that submitting a sitemap does not guarantee that every listed URL will be indexed. It simply provides another way for search engines to discover your content.</p>
+
+<h2>5. Improve Website Loading Speed</h2>
+
+<p>Website speed affects how quickly visitors can access your content and interact with your pages. A slow website can create frustration, particularly for people browsing on mobile networks or devices with limited processing power.</p>
+
+<p>Start by identifying what is slowing your website down rather than making random performance changes.</p>
+
+<p>Common website speed improvements include:</p>
+
+<ul>
+<li>Compressing images and serving appropriately sized files.</li>
+<li>Using modern image formats such as WebP or AVIF where suitable.</li>
+<li>Reducing unnecessary JavaScript and CSS.</li>
+<li>Enabling browser caching and server-side caching.</li>
+<li>Reducing unnecessary HTTP requests.</li>
+<li>Using a reliable hosting environment.</li>
+<li>Optimizing database queries and backend operations.</li>
+</ul>
+
+<p>Google PageSpeed Insights can help identify performance problems and provide recommendations for improvement.</p>
+
+<p>Do not focus on achieving a perfect score alone. Real loading performance and the experience of actual visitors matter more than a single testing number.</p>
+
+<h2>6. Monitor Core Web Vitals</h2>
+
+<p>Core Web Vitals are performance metrics that help measure important aspects of the user experience. They focus on loading performance, responsiveness, and visual stability.</p>
+
+<p>Google currently uses three primary Core Web Vitals metrics:</p>
+
+<ul>
+<li><strong>Largest Contentful Paint (LCP):</strong> Measures when the largest visible content element has rendered. A good result is 2.5 seconds or less.</li>
+<li><strong>Interaction to Next Paint (INP):</strong> Measures responsiveness to user interactions. A good result is 200 milliseconds or less.</li>
+<li><strong>Cumulative Layout Shift (CLS):</strong> Measures unexpected layout movement. A good result is 0.1 or less.</li>
+</ul>
+
+<p>These metrics should be evaluated using real-user data where available. Tools such as PageSpeed Insights and Google Search Console can help you identify pages that need attention.</p>
+
+<p>Improving Core Web Vitals is not just about search performance. It also makes your website more comfortable to use.</p>
+
+<h2>7. Make Your Website Mobile-Friendly</h2>
+
+<p>Most modern websites receive a significant share of their visitors through mobile devices. A website that works perfectly on a desktop but becomes difficult to use on a phone can lose potential customers.</p>
+
+<p>Google primarily uses the mobile version of website content for indexing and ranking. This makes mobile usability an important part of technical website maintenance.</p>
+
+<p>Check the following elements:</p>
+
+<ul>
+<li>Content fits different screen sizes without horizontal scrolling.</li>
+<li>Text remains readable without zooming.</li>
+<li>Buttons and navigation links are easy to tap.</li>
+<li>Important content is available on mobile.</li>
+<li>Images resize correctly without breaking the layout.</li>
+<li>Forms work properly on smaller screens.</li>
+</ul>
+
+<p>Test important pages on actual mobile devices in addition to using browser responsive tools.</p>
+
+<h2>8. Build a Clear Internal Linking Structure</h2>
+
+<p>Internal links connect different pages within your website. They help visitors find related information and provide search engine crawlers with paths to discover additional content.</p>
+
+<p>A good internal linking structure should make important pages accessible without requiring visitors to navigate through unnecessary steps.</p>
+
+<p>For example, a web development article can naturally link to your web development service page, while a website performance guide can reference related speed optimization resources.</p>
+
+<p>Use descriptive anchor text that explains what visitors can expect after clicking a link.</p>
+
+<p>Avoid relying entirely on navigation menus. Contextual links within relevant content can also help visitors discover useful pages.</p>
+
+<h2>9. Fix Broken Links and Redirect Chains</h2>
+
+<p>Broken links create unnecessary obstacles for visitors and can make website maintenance more difficult. They may point to deleted pages, outdated URLs, or resources that no longer exist.</p>
+
+<p>Regularly scan your website for internal links that lead to 404 pages or other errors.</p>
+
+<p>When a page has permanently moved, use a 301 redirect to send visitors and search engines to the relevant replacement page.</p>
+
+<p>Also review redirect chains. If one URL redirects to another URL that redirects again, simplify the route whenever possible.</p>
+
+<p>Keep these practices in mind:</p>
+
+<ul>
+<li>Update internal links when page URLs change.</li>
+<li>Redirect permanently moved pages to relevant destinations.</li>
+<li>Avoid redirecting unrelated pages to your homepage.</li>
+<li>Remove links to pages that no longer provide useful content.</li>
+<li>Check important external links periodically.</li>
+</ul>
+
+<h2>10. Implement Structured Data Where Relevant</h2>
+
+<p>Structured data provides additional information about the content of a webpage in a format that search engines can understand.</p>
+
+<p>For example, a business website may use Organization or LocalBusiness structured data, while an article can use Article or BlogPosting structured data.</p>
+
+<p>JSON-LD is a commonly recommended format for implementing structured data.</p>
+
+<pre><code>&lt;script type="application/ld+json"&gt;
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Example Company",
+  "url": "https://example.com"
+}
+&lt;/script&gt;</code></pre>
+
+<p>Only add structured data that accurately describes the visible content of your website. Incorrect or misleading markup can create eligibility problems for search features.</p>
+
+<p>Validate your implementation with Google's Rich Results Test where applicable and the Schema Markup Validator.</p>
+
+<h2>11. Secure Your Website with HTTPS</h2>
+
+<p>Website security is another important part of maintaining a technically sound website. HTTPS encrypts the connection between a visitor's browser and your server.</p>
+
+<p>Install a valid SSL/TLS certificate and make sure all website pages load through HTTPS. Redirect HTTP versions to their HTTPS equivalents and update canonical links, internal resources, and sitemap URLs.</p>
+
+<p>Also check for mixed content issues. These occur when an HTTPS page attempts to load resources such as images, scripts, or stylesheets over an insecure HTTP connection.</p>
+
+<p>For websites handling customer information, payments, or account access, proper server configuration and ongoing security maintenance are especially important.</p>
+
+<h2>12. Monitor Your Website with SEO Tools</h2>
+
+<p>Technical SEO is not a one-time task. Website updates, new content, plugin changes, server configurations, and URL modifications can introduce problems over time.</p>
+
+<p>Use reliable tools to monitor your website and identify issues before they affect important pages.</p>
+
+<ul>
+<li><strong>Google Search Console:</strong> Monitor indexing, search visibility, sitemap processing, and reported page issues.</li>
+<li><strong>Google PageSpeed Insights:</strong> Evaluate loading performance and Core Web Vitals.</li>
+<li><strong>Screaming Frog SEO Spider:</strong> Crawl website URLs and identify broken links, duplicate titles, redirect chains, and technical issues.</li>
+<li><strong>Rich Results Test:</strong> Check whether supported structured data is eligible for rich search results.</li>
+<li><strong>Schema Markup Validator:</strong> Validate structured data against Schema.org specifications.</li>
+</ul>
+
+<p>Review your most important pages regularly, especially after website redesigns, migrations, or major development updates.</p>
+
+<h2>Common Technical SEO Mistakes to Avoid</h2>
+
+<p>Even well-maintained websites can develop technical problems. Some issues are easy to overlook but can affect crawling, indexing, or the overall visitor experience.</p>
+
+<ul>
+<li>Blocking important website pages through robots.txt.</li>
+<li>Leaving noindex directives on production pages.</li>
+<li>Using incorrect canonical URLs.</li>
+<li>Including redirected or broken URLs in XML sitemaps.</li>
+<li>Ignoring mobile performance and usability.</li>
+<li>Allowing unnecessary redirect chains to build up.</li>
+<li>Publishing duplicate pages without a clear URL strategy.</li>
+<li>Ignoring server errors and security warnings.</li>
+<li>Adding structured data that does not match visible page content.</li>
+<li>Making major website changes without checking their SEO impact.</li>
+</ul>
+
+<h2>Frequently Asked Questions About Technical SEO</h2>
+
+<h3>What is technical SEO?</h3>
+
+<p>Technical SEO is the process of improving a website's technical structure so search engines can crawl, understand, and potentially index its pages. It includes website speed, mobile usability, indexing settings, URL structure, redirects, security, and structured data.</p>
+
+<h3>Is technical SEO important for small business websites?</h3>
+
+<p>Yes. Small business websites also need accessible pages, accurate metadata, a clear URL structure, mobile-friendly layouts, and reliable performance. These foundations help search engines discover the website and provide visitors with a better experience.</p>
+
+<h3>How often should I perform a technical SEO audit?</h3>
+
+<p>A basic technical review should be performed regularly, with a more detailed audit after major website changes, redesigns, migrations, or server updates. High-traffic websites may benefit from more frequent monitoring.</p>
+
+<h3>Does website speed directly affect SEO?</h3>
+
+<p>Page experience, including Core Web Vitals, is considered by Google's ranking systems. However, good performance alone does not guarantee higher rankings. Relevant content, search intent, competition, and other factors also matter.</p>
+
+<h3>Can I fix technical SEO issues without rebuilding my website?</h3>
+
+<p>In many cases, yes. Problems such as incorrect redirects, missing canonical tags, slow images, indexing directives, and sitemap errors can often be resolved without rebuilding the entire website. The required changes depend on the underlying technology and website architecture.</p>
+
+<h2>Final Thoughts</h2>
+
+<p>A technically sound website gives your content a better foundation for search visibility. Proper crawling, accurate indexing settings, consistent URLs, fast loading pages, mobile usability, and a clear internal linking structure all contribute to a website that is easier to maintain and use.</p>
+
+<p>Do not try to fix everything at once. Start with issues affecting your most important pages, verify each change, and monitor the results through reliable SEO tools.</p>
+
+<p>At WebGork, we focus on building and maintaining websites with performance, technical SEO, and long-term reliability in mind. If your website has indexing problems, slow loading times, or technical issues that need attention, <a href="/#contact">get in touch with WebGork</a> to discuss your project.</p>
