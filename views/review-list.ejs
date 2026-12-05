@@ -1,0 +1,21 @@
+<main class="reviews-main">
+  <section class="reviews-hero"><p class="blog-eyebrow">Client feedback</p><h1>Reviews &amp; experiences</h1><p>Hear directly from clients about working with WebGork.</p></section>
+  <% if (reviews.length) { %>
+    <section class="reviews-grid" aria-label="Client reviews">
+      <% reviews.forEach(review => { %>
+        <article class="review-card">
+          <div class="review-author">
+            <% if (review.image) { %><img class="review-avatar" src="<%= review.image %>" alt="<%= review.imageAlt || review.name %>" loading="lazy"><% } else { %><span class="review-avatar review-initials" aria-hidden="true"><%= review.name.trim().split(/\s+/).slice(0, 2).map(part => part[0]).join('').toUpperCase() %></span><% } %>
+            <div><h2><a href="/reviews/<%= encodeURIComponent(review.slug) %>"><%= review.name %></a></h2><p><%= [review.role, review.company].filter(Boolean).join(' · ') || review.service %></p></div>
+          </div>
+          <p class="review-stars" role="img" aria-label="<%= review.stars %> out of 5 stars"><% for (let star = 1; star <= 5; star++) { %><i class="<%= star <= review.stars ? 'fa-solid' : 'fa-regular' %> fa-star" aria-hidden="true"></i><% } %></p>
+          <p class="review-excerpt"><i class="fa-solid fa-quote-left" aria-hidden="true"></i><%= review.content %></p>
+          <p class="review-service"><i class="fa-solid fa-circle-check" aria-hidden="true"></i><%= review.service %></p>
+          <a class="review-open" href="/reviews/<%= encodeURIComponent(review.slug) %>">Read full review <span aria-hidden="true">→</span></a>
+        </article>
+      <% }) %>
+    </section>
+  <% } else { %>
+    <section class="reviews-empty"><span class="reviews-empty-icon" aria-hidden="true"><i class="fa-regular fa-comments"></i></span><p class="reviews-empty-kicker">Your feedback matters</p><h2>Client reviews are coming soon</h2><p>We’re preparing this space for genuine client experiences. Check back soon to read about projects delivered with WebGork.</p><a href="/#contact" class="reviews-empty-link">Talk to our team <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></section>
+  <% } %>
+</main>

@@ -1,0 +1,15 @@
+<main class="blog-main">
+  <section class="blog-hero"><p class="blog-eyebrow">Ideas, guides &amp; updates</p><h1>WebGork <span>Blog</span></h1><p>Practical advice on websites, SEO and growing your business online.</p></section>
+  <section class="blog-grid" aria-label="Articles">
+    <% if (blogs.length) { %>
+      <% blogs.forEach(blog => { %>
+        <article class="blog-card">
+          <% if (blog.image) { %><a class="blog-card-image" href="/blogs/<%= encodeURIComponent(blog.slug) %>"><img src="<%= blog.image %>" alt="<%= blog.imageAlt || blog.title %>" loading="lazy"></a><% } %>
+          <div class="blog-card-body"><% if (blog.datePublished) { %><p class="blog-date"><time datetime="<%= blog.datePublished %>"><%= blog.datePublished %></time></p><% } %><h2><a href="/blogs/<%= encodeURIComponent(blog.slug) %>"><%= blog.title %></a></h2>
+            <p><%= blog.description %></p><a class="blog-read-more" href="/blogs/<%= encodeURIComponent(blog.slug) %>">Read article <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      <% }) %>
+    <% } else { %><p class="blog-empty">New articles are on the way. Please check back soon.</p><% } %>
+  </section>
+</main>

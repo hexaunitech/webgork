@@ -1,0 +1,14 @@
+<main class="service-page">
+  <nav class="service-breadcrumb"><a href="/#services">Services</a><span aria-hidden="true"> / </span><%= service.title %></nav>
+  <article>
+    <section class="service-hero">
+      <div class="service-hero-copy"><p class="service-eyebrow">WebGork services</p><h1><%= service.title %></h1><p class="service-intro"><%= service.intro %></p><a class="service-cta" href="/#contact">Discuss your project <span aria-hidden="true">→</span></a></div>
+      <img class="service-hero-image" src="<%= service.image %>" alt="<%= service.imageAlt %>" fetchpriority="high">
+    </section>
+    <section class="service-details" aria-label="About this service">
+      <% service.sections.forEach(section => { %><div class="service-detail"><h2><%= section.heading %></h2><p><%= section.body %></p></div><% }) %>
+    </section>
+    <section class="service-features"><h2>How we can help</h2><ul><% service.features.forEach(feature => { %><li><%= feature %></li><% }) %></ul></section>
+    <section class="service-bottom-cta"><h2>Have a project in mind?</h2><p>Tell us what you need and we can talk through the next steps.</p><a class="service-cta" href="/#contact">Let's talk <span aria-hidden="true">→</span></a></section>
+  </article>
+</main>
