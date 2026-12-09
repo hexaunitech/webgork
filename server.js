@@ -54,14 +54,67 @@ function renderPage(res, page, data, status = 200) {
     '@context': 'https://schema.org', '@type': 'BlogPosting', headline: data.blog.title, description: data.description,
     datePublished: data.published, dateModified: data.updated || data.published, url: data.canonical,
     mainEntityOfPage: data.canonical, image: data.image ? new URL(data.image, SITE_URL).href : undefined,
-    author: { '@type': 'Organization', name: 'WebGork', url: SITE_URL }, publisher: { '@type': 'Organization', name: 'WebGork', url: SITE_URL }
+    author: { '@id': `${SITE_URL}/#organization` }, publisher: { '@id': `${SITE_URL}/#organization` }
   }) : '',
     serviceSchema: data.type === 'service' ? JSON.stringify({
       '@context': 'https://schema.org', '@type': 'Service', name: data.service.title,
       description: data.description, url: data.canonical, image: data.image,
-      provider: { '@type': 'Organization', name: 'WebGork', url: SITE_URL }
+      provider: { '@id': `${SITE_URL}/#organization` }
     }) : '',
-    websiteSchema: JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebSite', name: 'WebGork', url: SITE_URL })
+    websiteSchema: JSON.stringify({
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'Organization',
+          '@id': `${SITE_URL}/#organization`,
+          name: 'WebGork',
+          url: `${SITE_URL}/`,
+          logo: { '@type': 'ImageObject', url: `${SITE_URL}/logo.png` },
+          email: 'info@webgork.online',
+          telephone: '+923107454676',
+          description: 'WebGork provides web development, SEO, website speed optimization, hosting, server management and digital solutions.',
+          contactPoint: {
+            '@type': 'ContactPoint',
+            telephone: '+923107454676',
+            contactType: 'customer support',
+            availableLanguage: ['English', 'Urdu']
+          },
+          sameAs: ['https://wa.me/923107454676']
+        },
+        {
+          '@type': 'WebSite',
+          '@id': `${SITE_URL}/#website`,
+          url: `${SITE_URL}/`,
+          name: 'WebGork',
+          publisher: { '@id': `${SITE_URL}/#organization` },
+          inLanguage: 'en'
+        },
+        {
+          '@type': 'WebPage',
+          '@id': `${data.canonical}#webpage`,
+          url: data.canonical,
+          name: data.title,
+          description: data.description,
+          isPartOf: { '@id': `${SITE_URL}/#website` },
+          about: { '@id': `${SITE_URL}/#organization` },
+          inLanguage: 'en'
+        },
+        ...(new URL(data.canonical).pathname.split('/').filter(Boolean).length > 1 ? [{
+          '@type': 'BreadcrumbList',
+          itemListElement: (() => {
+            const parts = new URL(data.canonical).pathname.split('/').filter(Boolean);
+            const section = parts[0];
+            const sectionLabel = section === 'blogs' ? 'Blog' : section === 'reviews' ? 'Reviews' : section === 'services' ? 'Services' : section;
+            const sectionUrl = section === 'services' ? `${SITE_URL}/#services` : `${SITE_URL}/${section}`;
+            return [
+              { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+              { '@type': 'ListItem', position: 2, name: sectionLabel, item: sectionUrl },
+              { '@type': 'ListItem', position: 3, name: data.title, item: data.canonical }
+            ];
+          })()
+        }] : [])
+      ]
+    })
   });
 }
 
