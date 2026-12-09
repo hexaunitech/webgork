@@ -1,66 +1,149 @@
 [
   {
     "slug": "web-development",
-    "title": "Web Development",
-    "metaTitle": "Web Development Services | WebGork",
-    "description": "WebGork builds responsive business websites and custom web applications with clean code, accessible interfaces, and a strong technical foundation.",
-    "keywords": ["web development", "business website development", "custom web application", "web development Pakistan"],
+    "title": "Custom Web Development",
+    "metaTitle": "Custom Web Development Services | WebGork",
+    "description": "WebGork provides custom website development and website design and development for businesses, including responsive business websites, ecommerce stores, custom web applications, dashboards, and backend integrations.",
+    "keywords": [
+      "custom web development",
+      "custom website development",
+      "custom website design and development",
+      "business website development",
+      "custom web applications",
+      "responsive website development",
+      "ecommerce website development",
+      "backend and API development"
+    ],
     "image": "https://images.unsplash.com/photo-1618477388954-7852f32655ec?auto=format&fit=crop&w=1600&q=80",
     "imageAlt": "Developer working at a laptop with code on screen",
-    "intro": "Your website should make it easy for customers to understand what you offer and take the next step. WebGork creates responsive websites and custom web applications shaped around your business and the people who use them.",
+    "intro": "Build a website around the way your business works. WebGork delivers custom web development, from professional business websites and ecommerce stores to tailored web applications, dashboards, and backend integrations. Every project is planned for usability, responsive performance, and a maintainable technical foundation.",
     "sections": [
-      { "heading": "Websites built around your goals", "body": "We plan the page structure, content flow, and visual hierarchy around the actions that matter to your business. The result is a clear experience across phones, tablets, and desktop screens." },
-      { "heading": "From front end to backend", "body": "From business and ecommerce websites to custom dashboards, APIs, and integrations, we can build the parts your project needs and connect them into a maintainable system." },
-      { "heading": "Built to keep improving", "body": "We pay attention to accessible markup, sensible performance, and a technical foundation that can grow with your content and features. After launch, the site remains ready for updates and ongoing optimization." }
+      {
+        "heading": "Custom websites designed for your business",
+        "body": "We shape each website around your goals, customers, and brand. From page structure and clear calls to action to responsive layouts, we create a professional experience that works across phones, tablets, and desktop screens."
+      },
+      {
+        "heading": "Website design and development, front end to back end",
+        "body": "Our custom website design and development work can include business and ecommerce websites, custom dashboards, APIs, database-backed features, and third-party integrations. We connect the pieces into a practical solution rather than forcing your requirements into a generic template."
+      },
+      {
+        "heading": "Performance, accessibility, and room to grow",
+        "body": "We use semantic markup, accessible interface patterns, and performance-conscious implementation. The result is a maintainable website foundation that can support new content, features, and ongoing technical SEO improvements."
+      }
     ],
-    "features": ["Responsive business and ecommerce websites", "Custom web applications and dashboards", "Backend and API development", "Accessible, maintainable implementation"]
+    "features": [
+      "Custom business website design and development",
+      "Responsive ecommerce websites and storefronts",
+      "Custom web applications, portals, and dashboards",
+      "Backend, database, API, and third-party integrations",
+      "Accessible, maintainable, performance-conscious code"
+    ]
   },
   {
     "slug": "seo",
     "title": "Search Engine Optimization (SEO)",
     "metaTitle": "SEO Services | Technical and On-Page SEO | WebGork",
     "description": "Improve your website's search visibility with technical SEO, on-page improvements, structured content, and a practical measurement plan.",
-    "keywords": ["SEO services", "technical SEO", "on-page SEO", "local SEO", "search optimization"],
+    "keywords": [
+      "SEO services",
+      "technical SEO",
+      "on-page SEO",
+      "local SEO",
+      "search optimization"
+    ],
     "image": "https://images.unsplash.com/photo-1709281847780-2b34c28853c0?auto=format&fit=crop&w=1600&q=80",
     "imageAlt": "Professional reviewing an SEO focused laptop workspace",
     "intro": "Search optimization helps the right people find useful pages on your site. We focus on the technical and on-page foundations that make your content easier to crawl, understand, and use.",
     "sections": [
-      { "heading": "Technical SEO foundations", "body": "We review crawlability, indexing signals, canonical URLs, redirects, internal links, and page structure. Fixing these foundations helps search engines reach the pages you want discovered." },
-      { "heading": "Useful on-page improvements", "body": "Clear page titles, descriptive headings, helpful content, and relevant internal links make pages easier to understand for both visitors and search systems. We align improvements with what each page is meant to answer." },
-      { "heading": "Measure and refine", "body": "SEO takes ongoing attention. We use available search and analytics data to identify opportunities, monitor changes, and prioritize work that supports your business goals." }
+      {
+        "heading": "Technical SEO foundations",
+        "body": "We review crawlability, indexing signals, canonical URLs, redirects, internal links, and page structure. Fixing these foundations helps search engines reach the pages you want discovered."
+      },
+      {
+        "heading": "Useful on-page improvements",
+        "body": "Clear page titles, descriptive headings, helpful content, and relevant internal links make pages easier to understand for both visitors and search systems. We align improvements with what each page is meant to answer."
+      },
+      {
+        "heading": "Measure and refine",
+        "body": "SEO takes ongoing attention. We use available search and analytics data to identify opportunities, monitor changes, and prioritize work that supports your business goals."
+      }
     ],
-    "features": ["Technical SEO review and fixes", "On-page titles, headings, and content structure", "Internal linking and site architecture", "Search visibility measurement and recommendations"]
+    "features": [
+      "Technical SEO review and fixes",
+      "On-page titles, headings, and content structure",
+      "Internal linking and site architecture",
+      "Search visibility measurement and recommendations"
+    ]
   },
   {
     "slug": "speed-optimization",
     "title": "Website Speed Optimization",
     "metaTitle": "Website Speed Optimization | WebGork",
     "description": "Improve website loading and responsiveness through performance audits, image optimization, code improvements, and Core Web Vitals guidance.",
-    "keywords": ["website speed optimization", "website performance", "Core Web Vitals", "page speed optimization"],
+    "keywords": [
+      "website speed optimization",
+      "website performance",
+      "Core Web Vitals",
+      "page speed optimization"
+    ],
     "image": "https://images.unsplash.com/photo-1686061593213-98dad7c599b9?auto=format&fit=crop&w=1600&q=80",
     "imageAlt": "Website analytics and performance data displayed on a screen",
     "intro": "A slow page can make it harder for visitors to read, browse, and complete a task. We identify the largest performance bottlenecks and make practical improvements that fit your site and hosting setup.",
     "sections": [
-      { "heading": "Find the bottlenecks first", "body": "We review important pages and look at loading behavior, large resources, layout shifts, script work, and server response. Measurements help us focus on the issues visitors are most likely to feel." },
-      { "heading": "Improve what the browser loads", "body": "Image sizing and compression, efficient CSS and JavaScript, caching, and deferred loading can reduce unnecessary work. We prioritize changes that improve the initial experience without breaking site features." },
-      { "heading": "Keep performance healthy", "body": "Performance can change as new pages, media, and integrations are added. We can provide a practical set of follow-up checks so your team can spot regressions and keep key pages responsive." }
+      {
+        "heading": "Find the bottlenecks first",
+        "body": "We review important pages and look at loading behavior, large resources, layout shifts, script work, and server response. Measurements help us focus on the issues visitors are most likely to feel."
+      },
+      {
+        "heading": "Improve what the browser loads",
+        "body": "Image sizing and compression, efficient CSS and JavaScript, caching, and deferred loading can reduce unnecessary work. We prioritize changes that improve the initial experience without breaking site features."
+      },
+      {
+        "heading": "Keep performance healthy",
+        "body": "Performance can change as new pages, media, and integrations are added. We can provide a practical set of follow-up checks so your team can spot regressions and keep key pages responsive."
+      }
     ],
-    "features": ["Performance checks for key pages", "Image and asset optimization", "Core Web Vitals focused improvements", "Caching and server response recommendations"]
+    "features": [
+      "Performance checks for key pages",
+      "Image and asset optimization",
+      "Core Web Vitals focused improvements",
+      "Caching and server response recommendations"
+    ]
   },
   {
     "slug": "hosting",
     "title": "Hosting & Server Solutions",
     "metaTitle": "Web Hosting and Server Management | WebGork",
     "description": "Deploy and maintain websites with server setup, hosting configuration, DNS and SSL support, migrations, and practical troubleshooting.",
-    "keywords": ["web hosting", "server management", "VPS setup", "website migration", "DNS and SSL"],
+    "keywords": [
+      "web hosting",
+      "server management",
+      "VPS setup",
+      "website migration",
+      "DNS and SSL"
+    ],
     "image": "https://images.unsplash.com/photo-1695668548342-c0c1ad479aee?auto=format&fit=crop&w=1600&q=80",
     "imageAlt": "Rows of servers in a data center",
     "intro": "A dependable hosting setup gives your website a stable place to run. WebGork helps configure and maintain the server and domain pieces behind your site, with clear support for deployment and common technical issues.",
     "sections": [
-      { "heading": "A setup that fits the project", "body": "We help select and configure a suitable hosting environment for your website and expected workload. That can include VPS setup, web server configuration, runtime installation, and deployment preparation." },
-      { "heading": "Domains, DNS, and SSL", "body": "We can help connect domains, configure DNS records, enable HTTPS certificates, and check that redirects and site URLs resolve as expected." },
-      { "heading": "Migration and maintenance", "body": "Moving a site involves more than copying files. We plan the move, check configuration and data, and help troubleshoot issues so the deployed site is ready for visitors." }
+      {
+        "heading": "A setup that fits the project",
+        "body": "We help select and configure a suitable hosting environment for your website and expected workload. That can include VPS setup, web server configuration, runtime installation, and deployment preparation."
+      },
+      {
+        "heading": "Domains, DNS, and SSL",
+        "body": "We can help connect domains, configure DNS records, enable HTTPS certificates, and check that redirects and site URLs resolve as expected."
+      },
+      {
+        "heading": "Migration and maintenance",
+        "body": "Moving a site involves more than copying files. We plan the move, check configuration and data, and help troubleshoot issues so the deployed site is ready for visitors."
+      }
     ],
-    "features": ["VPS and web server configuration", "Domain, DNS, and SSL setup", "Website deployment and migration", "Server troubleshooting and maintenance"]
+    "features": [
+      "VPS and web server configuration",
+      "Domain, DNS, and SSL setup",
+      "Website deployment and migration",
+      "Server troubleshooting and maintenance"
+    ]
   }
 ]
