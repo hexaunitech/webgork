@@ -745,21 +745,25 @@
 
                 <!-- Right: form -->
                 <div class="contact-form-wrap">
-                    <form class="contact-form" onsubmit="event.preventDefault();">
+                    <form class="contact-form" action="https://formsubmit.co/ajax/info@webgork.online" method="POST">
+                        <input type="hidden" name="_subject" value="New project enquiry — WebGork">
+                        <input type="hidden" name="_template" value="table">
+                        <input type="hidden" name="_url" value="https://webgork.online/">
+                        <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
                         <div class="form-row">
                             <div class="form-group">
                                 <label for="name">Your Name</label>
-                                <input type="text" id="name" placeholder="John Doe" required />
+                                <input type="text" id="name" name="name" placeholder="John Doe" autocomplete="name" required />
                             </div>
                             <div class="form-group">
                                 <label for="email">Email Address</label>
-                                <input type="email" id="email" placeholder="john@example.com" required />
+                                <input type="email" id="email" name="email" placeholder="john@example.com" autocomplete="email" required />
                             </div>
                         </div>
 
                         <div class="form-group">
                             <label for="service">Service Needed</label>
-                            <select id="service">
+                            <select id="service" name="service">
                                 <option value="">Select a service</option>
                                 <option>Web Development</option>
                                 <option>Search Engine Optimization</option>
@@ -773,7 +777,7 @@
 
                         <div class="form-group">
                             <label for="message">Project Details</label>
-                            <textarea id="message" rows="4" placeholder="Tell us a bit about your project..."
+                            <textarea id="message" name="message" rows="4" placeholder="Tell us a bit about your project..."
                                 required></textarea>
                         </div>
 
