@@ -187,59 +187,67 @@ document.addEventListener('DOMContentLoaded', () => {
   revealElements.forEach(el => revealObserver.observe(el));
 
   /* -------------------------------------------------------
-     6. FORM HANDLING (Demo — frontend only)
+     6. CONTACT FORM (FormSubmit AJAX — no page redirect)
      ------------------------------------------------------- */
   const contactForm = document.querySelector('.contact-form');
 
   if (contactForm) {
-    contactForm.addEventListener('submit', function (e) {
+    contactForm.addEventListener('submit', async function (e) {
       e.preventDefault();
 
-      const submitBtn = this.querySelector('.btn-submit');
+      const form = this;
+      const submitBtn = form.querySelector('.btn-submit');
+      if (!submitBtn || submitBtn.disabled) return;
+
       const originalHTML = submitBtn.innerHTML;
+      const name = form.querySelector('#name').value.trim();
 
-      // Get form values
-      const name = this.querySelector('#name').value.trim();
-      const email = this.querySelector('#email').value.trim();
-      const service = this.querySelector('#service').value;
-      const message = this.querySelector('#message').value.trim();
-
-      // Basic validation
-      if (!name || !email || !message) {
-        showToast('Please fill all required fields.', 'error');
+      if (!form.checkValidity()) {
+        form.reportValidity();
         return;
       }
 
-      // Loading state
       submitBtn.disabled = true;
-      submitBtn.innerHTML = `
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" class="spinner">
-          <path d="M21 12a9 9 0 1 1-6.219-8.56"/>
-        </svg>
-        Sending...
-      `;
+      submitBtn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" class="spinner"><path d="M21 12a9 9 0 1 1-6.219-8.56"/></svg> Sending...';
 
-      // Simulate network request
-      setTimeout(() => {
-        submitBtn.innerHTML = `
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/>
-          </svg>
-          Message Sent!
-        `;
+      try {
+        const formData = Object.fromEntries(new FormData(form).entries());
+        const response = await fetch(form.action, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify(formData)
+        });
+
+        let result = {};
+        try {
+          result = await response.json();
+        } catch (_) {
+          throw new Error('The form service returned an unexpected response. Please try again.');
+        }
+
+        if (!response.ok || !result.success) {
+          throw new Error(result.message || 'Your message could not be sent. Please try again.');
+        }
+
+        submitBtn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg> Message Sent!';
         submitBtn.style.background = '#22c55e';
+        showToast('Thanks ' + name + '! Your message has been sent. We will get back to you soon.', 'success');
+        form.reset();
 
-        showToast(`Thanks ${name}! We'll get back to you soon.`, 'success');
-
-        // Reset after 3 seconds
         setTimeout(() => {
-          this.reset();
           submitBtn.innerHTML = originalHTML;
           submitBtn.style.background = '';
           submitBtn.disabled = false;
         }, 2500);
-
-      }, 1400);
+      } catch (error) {
+        console.error('Contact form submission failed:', error);
+        showToast(error.message || 'Something went wrong. Please try again.', 'error');
+        submitBtn.innerHTML = originalHTML;
+        submitBtn.disabled = false;
+      }
     });
   }
 
@@ -248,16 +256,12 @@ document.addEventListener('DOMContentLoaded', () => {
      ------------------------------------------------------- */
   function showToast(message, type = 'success') {
     const toast = document.createElement('div');
-    toast.className = `toast toast-${type}`;
-    toast.innerHTML = `
-      <div class="toast-icon">
-        ${type === 'success' 
-          ? `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>`
-          : `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>`
-        }
-      </div>
-      <span>${message}</span>
-    `;
+    toast.className = 'toast toast-' + type;
+    const icon = type === 'success'
+      ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>'
+      : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>';
+    toast.innerHTML = '<div class="toast-icon">' + icon + '</div><span></span>';
+    toast.querySelector('span').textContent = message;
     document.body.appendChild(toast);
 
     setTimeout(() => toast.classList.add('show'), 10);
