@@ -72,6 +72,14 @@ function renderPage(res, page, data, status = 200) {
           logo: { '@type': 'ImageObject', url: `${SITE_URL}/logo.png` },
           email: 'info@webgork.online',
           telephone: '+923107454676',
+          address: {
+            '@type': 'PostalAddress',
+            streetAddress: 'Allama Shabbir Ahmed Usmani Rd, Block 2, Gulshan-e-Iqbal',
+            addressLocality: 'Karachi',
+            postalCode: '75300',
+            addressRegion: 'Sindh',
+            addressCountry: 'PK'
+          },
           description: 'WebGork provides web development, SEO, website speed optimization, hosting, server management and digital solutions.',
           contactPoint: {
             '@type': 'ContactPoint',
