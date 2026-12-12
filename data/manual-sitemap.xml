@@ -2,9 +2,10 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>{{SITE_URL}}/</loc></url>
   <url><loc>{{SITE_URL}}/blogs</loc></url>
-  <url><loc>{{SITE_URL}}/reviews</loc></url>
   <url><loc>{{SITE_URL}}/services/web-development</loc></url>
   <url><loc>{{SITE_URL}}/services/seo</loc></url>
   <url><loc>{{SITE_URL}}/services/speed-optimization</loc></url>
   <url><loc>{{SITE_URL}}/services/hosting</loc></url>
+  <url><loc>{{SITE_URL}}/services/ai-development</loc></url>
+  <url><loc>{{SITE_URL}}/services/website-maintenance</loc></url>
 </urlset>
