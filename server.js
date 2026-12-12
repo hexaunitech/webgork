@@ -31,7 +31,7 @@ function isPublishedBlog(blog) {
 function getBlogSearchText(blog) {
   const file = path.join(BLOGS_DIR, String(blog.slug) + '.html');
   const html = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';
-  const plainText = html.replace(/<(script|style)\\b[^>]*>[\\s\\S]*?<\\/\\1>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/gi, ' ').replace(/&amp;/gi, '&').replace(/&#39;|&apos;/gi, "'").replace(/&quot;/gi, '"');
+  const plainText = html.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/gi, ' ').replace(/&amp;/gi, '&').replace(/&#39;|&apos;/gi, "'").replace(/&quot;/gi, '"');
   return [blog.title, blog.description, ...(blog.keywords || []), plainText].join(' ').toLowerCase();
 }
 
