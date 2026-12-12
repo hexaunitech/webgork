@@ -6,7 +6,7 @@
   <title><%= title %></title>
   <meta name="description" content="<%= description %>">
   <meta name="keywords" content="<%= (keywords || []).join(', ') %>">
-  <meta name="robots" content="<%= noindex ? 'noindex,follow' : 'index,follow,max-image-preview:large' %>">
+  <meta name="robots" content="<%= typeof noindex !== 'undefined' && noindex ? 'noindex,follow' : 'index,follow,max-image-preview:large' %>">
   <link rel="canonical" href="<%= canonical %>">
   <meta property="og:type" content="<%= type %>">
   <meta property="og:site_name" content="WebGork">
