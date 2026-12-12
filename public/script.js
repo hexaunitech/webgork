@@ -22,7 +22,6 @@ document.addEventListener('DOMContentLoaded', () => {
         <li><a href="#about">About</a></li>
         <li><a href="#process">Process</a></li>
         <li><a href="/blogs">Blog</a></li>
-        <li><a href="/reviews">Reviews</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
       <a href="#contact" class="mobile-cta">
@@ -270,21 +269,6 @@ document.addEventListener('DOMContentLoaded', () => {
       toast.classList.remove('show');
       setTimeout(() => toast.remove(), 400);
     }, 4000);
-  }
-
-  /* -------------------------------------------------------
-     7. NAV SEARCH BUTTON (Demo — opens simple prompt)
-     ------------------------------------------------------- */
-  const searchBtn = document.querySelector('.nav-search');
-  if (searchBtn) {
-    searchBtn.addEventListener('click', () => {
-      // Yahan search modal ya redirect aa sakta hai
-      // Abhi ke liye simple search prompt
-      const query = prompt('Search WebGork:');
-      if (query && query.trim()) {
-        showToast(`Searching for "${query}"... (demo)`, 'success');
-      }
-    });
   }
 
 });
