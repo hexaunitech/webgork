@@ -145,5 +145,83 @@
       "Website deployment and migration",
       "Server troubleshooting and maintenance"
     ]
+  },
+  {
+    "slug": "ai-development",
+    "title": "AI Development & Automation",
+    "metaTitle": "AI Development & Automation Services | WebGork",
+    "description": "Build practical AI-powered tools, chatbots and workflow automations with WebGork. Integrate AI into websites and business systems with a clear, secure approach.",
+    "keywords": [
+      "AI development services Pakistan",
+      "AI chatbot development",
+      "AI integration",
+      "business process automation",
+      "custom AI applications",
+      "AI workflow automation"
+    ],
+    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1600&q=80",
+    "imageAlt": "Abstract artificial intelligence neural network visualization",
+    "intro": "Turn repetitive tasks and disconnected information into useful digital workflows. WebGork plans and builds AI-powered features that fit your website, product or internal process. We focus on practical use cases, clear user controls, and integrations that can be maintained over time.",
+    "sections": [
+      {
+        "heading": "AI features built around a real use case",
+        "body": "We start by understanding the task you want to improve, the people who will use the solution, and the information it needs. Depending on the project, this can include an AI assistant, guided support experience, document question-answering, content workflows, or intelligent features inside a web application."
+      },
+      {
+        "heading": "Chatbots, APIs and business integrations",
+        "body": "AI tools are most useful when they connect to the systems a team already uses. We can develop chatbot interfaces, connect approved AI APIs, integrate forms and business data, and build the backend logic needed to pass information safely between services."
+      },
+      {
+        "heading": "Responsible implementation and ongoing refinement",
+        "body": "AI outputs can be incorrect, so we design workflows with sensible boundaries, clear user expectations, and human review where appropriate. We consider data handling, access permissions, error states, usage costs, and monitoring before a solution goes live."
+      }
+    ],
+    "features": [
+      "AI chatbot and virtual assistant development",
+      "AI API integration in websites and web applications",
+      "Workflow automation for repetitive business tasks",
+      "Document and knowledge-base search experiences",
+      "Custom AI-powered dashboards and internal tools",
+      "Testing, deployment and improvement planning"
+    ]
+  },
+  {
+    "slug": "website-maintenance",
+    "title": "Website Maintenance & Support",
+    "metaTitle": "Website Maintenance Services | WebGork",
+    "description": "Keep your website secure, updated and dependable with WebGork website maintenance. Get practical help with backups, bug fixes, updates, monitoring and performance checks.",
+    "keywords": [
+      "website maintenance services Pakistan",
+      "website support and maintenance",
+      "website security updates",
+      "website backup service",
+      "website bug fixes",
+      "WordPress website maintenance"
+    ],
+    "image": "https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1600&q=80",
+    "imageAlt": "Technician reviewing a computer system during maintenance",
+    "intro": "A website needs attention after launch. WebGork helps keep business websites healthy through planned updates, backups, troubleshooting and practical technical support. Maintenance work is scoped around your platform, current condition and the level of support your team needs.",
+    "sections": [
+      {
+        "heading": "Updates, fixes and compatibility checks",
+        "body": "We help review and apply relevant platform, dependency and plugin updates, test important site functions, and investigate issues that appear after changes. Work is planned carefully to reduce avoidable disruption."
+      },
+      {
+        "heading": "Backups, security and availability",
+        "body": "A maintenance routine can include backup checks, security configuration reviews, SSL and domain checks, uptime monitoring recommendations, and guidance for restoring a site if something goes wrong. No website can be promised to be completely risk-free, so preparation matters."
+      },
+      {
+        "heading": "Performance and content support",
+        "body": "As a site grows, images, scripts, content and integrations can affect performance. We can help resolve layout or functionality bugs, improve slow pages, and make agreed content or technical updates so the website remains useful."
+      }
+    ],
+    "features": [
+      "Routine software and dependency updates",
+      "Website backups and restore-readiness checks",
+      "Bug fixes and troubleshooting",
+      "Security, SSL and domain configuration reviews",
+      "Uptime and performance checks",
+      "Content, layout and small feature updates"
+    ]
   }
 ]
