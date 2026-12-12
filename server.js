@@ -21,24 +21,24 @@ function getBlogs() {
   return blogs.filter(blog => blog && typeof blog.slug === 'string' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(blog.slug));
 }
 
+function isPublishedBlog(blog) {
+  if (!blog || typeof blog.slug !== 'string') return false;
+  if (!blog.datePublished) return true;
+  const date = new Date(String(blog.datePublished) + 'T00:00:00Z');
+  return !Number.isNaN(date.getTime()) && date <= new Date(new Date().toISOString().slice(0, 10) + 'T23:59:59Z');
+}
+
+function getBlogSearchText(blog) {
+  const file = path.join(BLOGS_DIR, String(blog.slug) + '.html');
+  const html = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';
+  const plainText = html.replace(/<(script|style)\\b[^>]*>[\\s\\S]*?<\\/\\1>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/gi, ' ').replace(/&amp;/gi, '&').replace(/&#39;|&apos;/gi, "'").replace(/&quot;/gi, '"');
+  return [blog.title, blog.description, ...(blog.keywords || []), plainText].join(' ').toLowerCase();
+}
+
 function getServices() {
   const services = JSON.parse(fs.readFileSync(path.join(ROOT, 'services.json'), 'utf8'));
   if (!Array.isArray(services)) throw new Error('services.json must contain an array');
   return services.filter(service => service && typeof service.slug === 'string' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(service.slug));
-}
-
-function getReviews() {
-  const reviews = JSON.parse(fs.readFileSync(path.join(ROOT, 'reviews.json'), 'utf8'));
-  if (!Array.isArray(reviews)) throw new Error('reviews.json must contain an array');
-  return reviews.filter(review => review && typeof review.slug === 'string' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(review.slug));
-}
-
-function isPublishableReview(review) {
-  return review.status === 'published' && review.consent === true &&
-    typeof review.name === 'string' && review.name.trim() &&
-    typeof review.content === 'string' && review.content.trim() &&
-    typeof review.service === 'string' && review.service.trim() &&
-    Number.isInteger(review.stars) && review.stars >= 1 && review.stars <= 5;
 }
 
 function escapeXml(value = '') {
@@ -54,7 +54,7 @@ function renderPage(res, page, data, status = 200) {
     '@context': 'https://schema.org', '@type': 'BlogPosting', headline: data.blog.title, description: data.description,
     datePublished: data.published, dateModified: data.updated || data.published, url: data.canonical,
     mainEntityOfPage: data.canonical, image: data.image ? new URL(data.image, SITE_URL).href : undefined,
-    author: { '@id': `${SITE_URL}/#organization` }, publisher: { '@id': `${SITE_URL}/#organization` }
+    author: { '@type': 'Organization', name: 'WebGork Team', '@id': `${SITE_URL}/#organization` }, publisher: { '@id': `${SITE_URL}/#organization` }
   }) : '',
     serviceSchema: data.type === 'service' ? JSON.stringify({
       '@context': 'https://schema.org', '@type': 'Service', name: data.service.title,
@@ -80,7 +80,7 @@ function renderPage(res, page, data, status = 200) {
             addressRegion: 'Sindh',
             addressCountry: 'PK'
           },
-          description: 'WebGork provides web development, SEO, website speed optimization, hosting, server management and digital solutions.',
+          description: 'WebGork provides custom web development, SEO, AI development and automation, website maintenance, speed optimization, hosting and server solutions.',
           contactPoint: {
             '@type': 'ContactPoint',
             telephone: '+923107454676',
@@ -142,46 +142,36 @@ app.get('/services/:slug', (req, res, next) => {
   } catch (error) { next(error); }
 });
 
-app.get('/reviews', (req, res, next) => {
-  try {
-    const reviews = getReviews().filter(isPublishableReview)
-      .sort((a, b) => String(b.datePublished || '').localeCompare(String(a.datePublished || '')));
-    renderPage(res, 'review-list', {
-      title: 'Client Reviews | WebGork',
-      description: 'Read client feedback about WebGork web development, SEO, performance, and hosting services.',
-      keywords: ['WebGork reviews', 'client reviews', 'web development reviews', 'SEO services reviews'],
-      canonical: `${SITE_URL}/reviews`, reviews, type: 'website', fontAwesome: true
-    });
-  } catch (error) { next(error); }
+app.get('/reviews', (req, res) => {
+  res.set('X-Robots-Tag', 'noindex, nofollow');
+  res.status(410).type('text/plain').send('This page has been removed.');
 });
 
-app.get('/reviews/:slug', (req, res, next) => {
-  try {
-    const review = getReviews().find(item => item.slug === req.params.slug && isPublishableReview(item));
-    if (!review) return renderPage(res, 'not-found', {
-      title: 'Review not found | WebGork', description: 'The requested client review could not be found.',
-      canonical: `${SITE_URL}/reviews/${encodeURIComponent(req.params.slug)}`, type: 'website'
-    }, 404);
-    const description = review.description || `${review.stars}-star client review of WebGork ${review.service} services.`;
-    renderPage(res, 'review-detail', {
-      title: review.metaTitle || `${review.name} on ${review.service} | WebGork Reviews`,
-      description, keywords: review.keywords || ['WebGork client review', review.service],
-      canonical: `${SITE_URL}/reviews/${encodeURIComponent(review.slug)}`,
-      review, type: 'website', fontAwesome: true
-    });
-  } catch (error) { next(error); }
+app.get('/reviews/:slug', (req, res) => {
+  res.set('X-Robots-Tag', 'noindex, nofollow');
+  res.status(410).type('text/plain').send('This page has been removed.');
 });
 
 app.get('/blogs', (req, res, next) => {
   try {
-    const blogs = getBlogs().sort((a, b) => String(b.datePublished || '').localeCompare(String(a.datePublished || '')));
-    renderPage(res, 'blog-index', { title: 'Blog | WebGork', description: 'Guides and practical advice from WebGork on web development, SEO, performance and digital growth.', keywords: ['WebGork blog', 'web development', 'SEO'], canonical: `${SITE_URL}/blogs`, blogs, type: 'website' });
+    const query = String(req.query.q || '').trim().slice(0, 120);
+    let blogs = getBlogs().filter(isPublishedBlog).sort((a, b) => String(b.datePublished || '').localeCompare(String(a.datePublished || '')));
+    if (query) {
+      const terms = query.toLowerCase().split(/\\s+/).filter(Boolean);
+      blogs = blogs.filter(blog => terms.every(term => getBlogSearchText(blog).includes(term)));
+    }
+    renderPage(res, 'blog-index', {
+      title: query ? 'Search results for "' + query + '" | WebGork Blog' : 'Blog | WebGork',
+      description: query ? 'Blog search results for ' + query + ' on WebGork.' : 'Practical guides and insights from WebGork on custom web development, SEO, AI, website performance and digital growth.',
+      keywords: ['WebGork blog', 'web development', 'SEO', 'AI development'],
+      canonical: SITE_URL + '/blogs', blogs, query, noindex: Boolean(query), type: 'website'
+    });
   } catch (error) { next(error); }
 });
 
 app.get('/blogs/:slug', (req, res, next) => {
   try {
-    const blog = getBlogs().find(item => item.slug === req.params.slug);
+    const blog = getBlogs().find(item => item.slug === req.params.slug && isPublishedBlog(item));
     if (!blog) return renderPage(res, 'not-found', { title: 'Article not found | WebGork', description: 'The requested article could not be found.', canonical: `${SITE_URL}/blogs/${encodeURIComponent(req.params.slug)}`, type: 'website' }, 404);
     const file = path.join(BLOGS_DIR, `${blog.slug}.html`);
     if (!fs.existsSync(file)) return res.status(404).send('Article content file not found');
@@ -195,11 +185,8 @@ app.get('/sitemap.xml', (req, res, next) => {
     const manualSitemap = fs.readFileSync(path.join(ROOT, 'data', 'manual-sitemap.xml'), 'utf8')
       .replaceAll('{{SITE_URL}}', escapeXml(SITE_URL));
     const blogEntries = getBlogs()
-      .filter(blog => fs.existsSync(path.join(BLOGS_DIR, `${blog.slug}.html`)))
-      .map(blog => `<url><loc>${escapeXml(SITE_URL)}/blogs/${encodeURIComponent(blog.slug)}</loc>${blog.dateModified || blog.datePublished ? `<lastmod>${escapeXml(blog.dateModified || blog.datePublished)}</lastmod>` : ''}</url>`)
-      .join('');
-    const reviewEntries = getReviews().filter(isPublishableReview)
-      .map(review => `<url><loc>${escapeXml(SITE_URL)}/reviews/${encodeURIComponent(review.slug)}</loc>${review.datePublished ? `<lastmod>${escapeXml(review.datePublished)}</lastmod>` : ''}</url>`)
+      .filter(blog => isPublishedBlog(blog) && fs.existsSync(path.join(BLOGS_DIR, String(blog.slug) + '.html')))
+      .map(blog => '<url><loc>' + escapeXml(SITE_URL) + '/blogs/' + encodeURIComponent(blog.slug) + '</loc>' + (blog.dateModified || blog.datePublished ? '<lastmod>' + escapeXml(blog.dateModified || blog.datePublished) + '</lastmod>' : '') + '</url>')
       .join('');
     res.type('application/xml').send(manualSitemap.replace('</urlset>', `${blogEntries}${reviewEntries}</urlset>`));
   } catch (error) { next(error); }
