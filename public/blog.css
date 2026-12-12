@@ -106,3 +106,17 @@
 .review-source a { color: #d74417; }
 @media (max-width: 850px) { .reviews-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .reviews-main { width: min(100% - 28px, 720px); } .reviews-hero { padding: 70px 0 38px; } .reviews-grid { grid-template-columns: 1fr; gap: 15px; padding-bottom: 68px; } .review-card { padding: 23px; } .reviews-empty { margin-bottom: 68px; } }
+
+
+/* Blog search and article attribution */
+.blog-search { display: flex; width: min(620px, 100%); gap: 10px; margin: 28px auto 0; }
+.blog-search input { min-width: 0; flex: 1; padding: 14px 17px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--ink); font: inherit; }
+.blog-search input:focus { outline: 3px solid #ff5c2828; border-color: var(--orange); }
+.blog-search button { padding: 0 22px; border: 0; border-radius: 999px; background: var(--ink); color: #fff; font: inherit; font-weight: 800; cursor: pointer; }
+.blog-search button:hover { background: var(--orange); }
+.blog-search-status { margin-top: 16px; color: var(--ink-soft); font-size: .9rem; }
+.blog-search-status a { color: #d74417; font-weight: 700; }
+.article-author { margin-top: 13px; color: var(--ink-soft); font-size: .9rem; }
+.article-author span { color: var(--ink); font-weight: 800; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+@media (max-width: 520px) { .blog-search { flex-direction: column; } .blog-search button { min-height: 46px; } }
