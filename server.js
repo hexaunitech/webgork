@@ -54,7 +54,7 @@ function renderPage(res, page, data, status = 200) {
     '@context': 'https://schema.org', '@type': 'BlogPosting', headline: data.blog.title, description: data.description,
     datePublished: data.published, dateModified: data.updated || data.published, url: data.canonical,
     mainEntityOfPage: data.canonical, image: data.image ? new URL(data.image, SITE_URL).href : undefined,
-    author: { '@type': 'Organization', name: 'WebGork Team', '@id': `${SITE_URL}/#organization` }, publisher: { '@id': `${SITE_URL}/#organization` }
+    author: { '@type': 'Organization', name: 'WebGork Team' }, publisher: { '@id': `${SITE_URL}/#organization` }
   }) : '',
     serviceSchema: data.type === 'service' ? JSON.stringify({
       '@context': 'https://schema.org', '@type': 'Service', name: data.service.title,
@@ -157,7 +157,7 @@ app.get('/blogs', (req, res, next) => {
     const query = String(req.query.q || '').trim().slice(0, 120);
     let blogs = getBlogs().filter(isPublishedBlog).sort((a, b) => String(b.datePublished || '').localeCompare(String(a.datePublished || '')));
     if (query) {
-      const terms = query.toLowerCase().split(/\\s+/).filter(Boolean);
+      const terms = query.toLowerCase().split(/\s+/).filter(Boolean);
       blogs = blogs.filter(blog => terms.every(term => getBlogSearchText(blog).includes(term)));
     }
     renderPage(res, 'blog-index', {
@@ -188,7 +188,7 @@ app.get('/sitemap.xml', (req, res, next) => {
       .filter(blog => isPublishedBlog(blog) && fs.existsSync(path.join(BLOGS_DIR, String(blog.slug) + '.html')))
       .map(blog => '<url><loc>' + escapeXml(SITE_URL) + '/blogs/' + encodeURIComponent(blog.slug) + '</loc>' + (blog.dateModified || blog.datePublished ? '<lastmod>' + escapeXml(blog.dateModified || blog.datePublished) + '</lastmod>' : '') + '</url>')
       .join('');
-    res.type('application/xml').send(manualSitemap.replace('</urlset>', `${blogEntries}${reviewEntries}</urlset>`));
+    res.type('application/xml').send(manualSitemap.replace('</urlset>', blogEntries + '</urlset>'));
   } catch (error) { next(error); }
 });
 
