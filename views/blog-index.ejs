@@ -1,5 +1,7 @@
 <main class="blog-main">
-  <section class="blog-hero"><p class="blog-eyebrow">Ideas, guides &amp; updates</p><h1>WebGork <span>Blog</span></h1><p>Practical advice on websites, SEO and growing your business online.</p></section>
+  <section class="blog-hero"><p class="blog-eyebrow">Ideas, guides &amp; updates</p><h1>WebGork <span>Blog</span></h1><p>Practical advice on websites, SEO and growing your business online.</p>
+<form class="blog-search" id="blog-search" action="/blogs" method="get" role="search"><label class="visually-hidden" for="blog-search-input">Search WebGork articles</label><input id="blog-search-input" type="search" name="q" value="<%= query || '' %>" placeholder="Search articles..." maxlength="120" autocomplete="off"><button type="submit">Search blog</button></form>
+<% if (query) { %><p class="blog-search-status" aria-live="polite"><%= blogs.length %> result<%= blogs.length === 1 ? '' : 's' %> for “<%= query %>” · <a href="/blogs">Clear search</a></p><% } %></section>
   <section class="blog-grid" aria-label="Articles">
     <% if (blogs.length) { %>
       <% blogs.forEach(blog => { %>
@@ -10,6 +12,6 @@
           </div>
         </article>
       <% }) %>
-    <% } else { %><p class="blog-empty">New articles are on the way. Please check back soon.</p><% } %>
+    <% } else { %><p class="blog-empty"><%= query ? 'No articles matched your search. Try different keywords.' : 'New articles are on the way. Please check back soon.' %></p><% } %>
   </section>
 </main>
