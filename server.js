@@ -21,12 +21,6 @@ function getBlogs() {
   return blogs.filter(blog => blog && typeof blog.slug === 'string' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(blog.slug));
 }
 
-function isPublishedBlog(blog) {
-  if (!blog || typeof blog.slug !== 'string') return false;
-  if (!blog.datePublished) return true;
-  const date = new Date(String(blog.datePublished) + 'T00:00:00Z');
-  return !Number.isNaN(date.getTime()) && date <= new Date(new Date().toISOString().slice(0, 10) + 'T23:59:59Z');
-}
 
 function getBlogSearchText(blog) {
   const file = path.join(BLOGS_DIR, String(blog.slug) + '.html');
@@ -155,7 +149,7 @@ app.get('/reviews/:slug', (req, res) => {
 app.get('/blogs', (req, res, next) => {
   try {
     const query = String(req.query.q || '').trim().slice(0, 120);
-    let blogs = getBlogs().filter(isPublishedBlog).sort((a, b) => String(b.datePublished || '').localeCompare(String(a.datePublished || '')));
+    let blogs = getBlogs().sort((a, b) => String(b.datePublished || '').localeCompare(String(a.datePublished || '')));
     if (query) {
       const terms = query.toLowerCase().split(/\s+/).filter(Boolean);
       blogs = blogs.filter(blog => terms.every(term => getBlogSearchText(blog).includes(term)));
@@ -171,7 +165,7 @@ app.get('/blogs', (req, res, next) => {
 
 app.get('/blogs/:slug', (req, res, next) => {
   try {
-    const blog = getBlogs().find(item => item.slug === req.params.slug && isPublishedBlog(item));
+    const blog = getBlogs().find(item => item.slug === req.params.slug);
     if (!blog) return renderPage(res, 'not-found', { title: 'Article not found | WebGork', description: 'The requested article could not be found.', canonical: `${SITE_URL}/blogs/${encodeURIComponent(req.params.slug)}`, type: 'website' }, 404);
     const file = path.join(BLOGS_DIR, `${blog.slug}.html`);
     if (!fs.existsSync(file)) return res.status(404).send('Article content file not found');
@@ -185,7 +179,7 @@ app.get('/sitemap.xml', (req, res, next) => {
     const manualSitemap = fs.readFileSync(path.join(ROOT, 'data', 'manual-sitemap.xml'), 'utf8')
       .replaceAll('{{SITE_URL}}', escapeXml(SITE_URL));
     const blogEntries = getBlogs()
-      .filter(blog => isPublishedBlog(blog) && fs.existsSync(path.join(BLOGS_DIR, String(blog.slug) + '.html')))
+       .filter(blog => fs.existsSync(path.join(BLOGS_DIR, String(blog.slug) + '.html')))
       .map(blog => '<url><loc>' + escapeXml(SITE_URL) + '/blogs/' + encodeURIComponent(blog.slug) + '</loc>' + (blog.dateModified || blog.datePublished ? '<lastmod>' + escapeXml(blog.dateModified || blog.datePublished) + '</lastmod>' : '') + '</url>')
       .join('');
     res.type('application/xml').send(manualSitemap.replace('</urlset>', blogEntries + '</urlset>'));
