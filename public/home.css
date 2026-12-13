@@ -2205,3 +2205,13 @@ img {
         transition-duration: 0.01ms !important;
     }
 }
+
+
+/* Contact form feedback state */
+.contact .btn-submit.is-success {
+    background: #16a34a;
+}
+.contact .btn-submit:disabled {
+    cursor: wait;
+    opacity: 0.85;
+}
