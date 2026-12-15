@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "slug": "evee-electric",
+    "name": "EVEE Electric",
+    "title": "EVEE Electric — Electric Mobility Website Concept",
+    "category": "Automotive",
+    "description": "A premium electric mobility website concept featuring an eight-model scooter lineup, model comparisons, range and savings tools, booking interactions, and an EV journal.",
+    "screenshot": "/showcase-images/evee-electric.webp",
+    "screenshotAlt": "EVEE Electric website concept preview designed by WebGork",
+    "demoPath": "/demos/evee-electric/",
+    "features": [
+      "8-model lineup",
+      "Model comparison",
+      "Savings & EMI calculator",
+      "Test-ride booking",
+      "WhatsApp enquiries"
+    ],
+    "technologies": [
+      "HTML",
+      "Tailwind CSS",
+      "JavaScript"
+    ]
+  }
+]
