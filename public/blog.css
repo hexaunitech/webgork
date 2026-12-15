@@ -128,3 +128,39 @@
 .service-resources ul { display: flex; flex-wrap: wrap; gap: 10px 22px; padding: 0; list-style: none; }
 .service-resources a { color: var(--ink); font-weight: 700; text-decoration: underline; text-decoration-color: var(--orange); text-underline-offset: 4px; }
 .service-resources a:hover { color: var(--orange); }
+
+
+/* WebGork demo portfolio */
+.showcase-main { width:min(1180px,calc(100% - 40px)); min-height:65vh; margin:0 auto; }
+.showcase-hero { position:relative; padding:clamp(76px,10vw,126px) 0 54px; text-align:center; }
+.showcase-hero::before { position:absolute; z-index:-1; top:30px; left:50%; width:min(600px,90vw); height:300px; border-radius:50%; background:radial-gradient(ellipse,#ff5c2817,transparent 70%); content:""; transform:translateX(-50%); }
+.showcase-hero h1 { margin:14px 0; font-size:clamp(2.7rem,7vw,5.4rem); line-height:1.03; letter-spacing:-.065em; }
+.showcase-hero h1 span { color:var(--orange); font-family:'Instrument Serif',serif; font-style:italic; font-weight:400; }
+.showcase-hero>p:last-child { max-width:680px; margin:0 auto; color:var(--ink-soft); font-size:1.06rem; line-height:1.8; }
+.showcase-filters { display:flex; flex-wrap:wrap; justify-content:center; gap:9px; padding:0 0 32px; }
+.showcase-filter { padding:9px 16px; border:1px solid var(--line); border-radius:999px; background:#fff; color:var(--ink); font:inherit; font-size:.86rem; font-weight:700; cursor:pointer; }
+.showcase-filter[aria-pressed="true"],.showcase-filter:hover { border-color:var(--ink); background:var(--ink); color:#fff; }
+.showcase-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:26px; padding-bottom:80px; }
+.showcase-card { min-width:0; overflow:hidden; border:1px solid var(--line); border-radius:20px; background:#fff; transition:transform .22s ease,box-shadow .22s ease; }
+.showcase-card:hover { transform:translateY(-4px); box-shadow:0 18px 44px #11111012; }
+.showcase-preview { display:block; aspect-ratio:16/10; overflow:hidden; background:#f1f0ec; }
+.showcase-preview img { display:block; width:100%; height:100%; object-fit:cover; transition:transform .35s ease; }
+.showcase-card:hover .showcase-preview img { transform:scale(1.025); }
+.showcase-card-content { padding:25px; }
+.showcase-category { margin:0 0 9px; color:var(--orange); font-size:.75rem; font-weight:800; letter-spacing:.1em; text-transform:uppercase; }
+.showcase-card h2 { margin:0 0 10px; font-size:1.45rem; line-height:1.25; letter-spacing:-.035em; }
+.showcase-card-content>p:not(.showcase-category) { color:var(--ink-soft); line-height:1.7; }
+.showcase-tags { display:flex; flex-wrap:wrap; gap:7px; margin:18px 0 22px; padding:0; list-style:none; }
+.showcase-tags li { padding:6px 10px; border-radius:999px; background:#f4f3f0; color:#55554f; font-size:.76rem; font-weight:700; }
+.showcase-actions { display:flex; flex-wrap:wrap; align-items:center; gap:12px; }
+.showcase-link { display:inline-flex; align-items:center; justify-content:center; gap:9px; min-height:43px; padding:10px 16px; border:1px solid var(--ink); border-radius:999px; color:var(--ink); font-size:.86rem; font-weight:800; text-decoration:none; }
+.showcase-link-primary { background:var(--ink); color:#fff; }
+.showcase-link:hover { border-color:var(--orange); background:var(--orange); color:#fff; }
+.showcase-note { margin:-30px auto 76px; color:var(--ink-soft); font-size:.86rem; text-align:center; }
+.showcase-empty { grid-column:1/-1; padding:48px 20px; color:var(--ink-soft); text-align:center; }
+.showcase-cta { margin:0 0 90px; padding:clamp(30px,5vw,56px); border-radius:22px; background:#f2f0ec; text-align:center; }
+.showcase-cta h2 { margin:0 0 10px; font-size:clamp(1.7rem,4vw,2.5rem); letter-spacing:-.04em; }
+.showcase-cta p { max-width:600px; margin:0 auto; color:var(--ink-soft); line-height:1.75; }
+.showcase-cta a { display:inline-flex; margin-top:20px; padding:13px 19px; border-radius:999px; background:var(--ink); color:#fff; font-weight:800; text-decoration:none; }
+.showcase-cta a:hover { background:var(--orange); }
+@media(max-width:700px){.showcase-grid{grid-template-columns:1fr;gap:18px}.showcase-main{width:min(100% - 28px,720px)}.showcase-hero{padding:70px 0 38px}.showcase-card-content{padding:21px}.showcase-cta{margin-bottom:64px}}
