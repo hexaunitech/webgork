@@ -2620,3 +2620,25 @@ img {
 .contact .form-group select:focus,
 .contact .form-group textarea:focus { background: #fff; }
 .contact .form-note { color: #777; }
+
+/* =========================================
+   RESPONSIVE HERO — COMPACT MOBILE HEIGHT
+   The mobile header is stacked above the hero, so the hero
+   must not reserve a full viewport or add oversized top padding.
+========================================= */
+@media (max-width: 768px) {
+    .hero {
+        min-height: auto;
+        padding: 3.5rem 0 4rem;
+    }
+
+    .hero .hero-inner {
+        padding: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        padding: 2.75rem 0 3.25rem;
+    }
+}
