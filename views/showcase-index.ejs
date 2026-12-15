@@ -1,0 +1,54 @@
+<main class="showcase-main">
+  <section class="showcase-hero">
+    <p class="blog-eyebrow">Selected concepts &amp; website demos</p>
+    <h1>Websites built for <span>business growth.</span></h1>
+    <p>Explore interactive website concepts designed around the needs of different industries. Open a demo, explore its features, and see what your business website could look like.</p>
+  </section>
+
+  <% const categories = [...new Set(projects.map(project => project.category).filter(Boolean))]; %>
+  <% if (projects.length) { %>
+    <nav class="showcase-filters" aria-label="Filter demo projects">
+      <button class="showcase-filter" type="button" data-filter="all" aria-pressed="true">All projects</button>
+      <% categories.forEach(category => { %><button class="showcase-filter" type="button" data-filter="<%= category.toLowerCase() %>" aria-pressed="false"><%= category %></button><% }) %>
+    </nav>
+    <section class="showcase-grid" aria-label="Website demo projects">
+      <% projects.forEach(project => { %>
+        <article class="showcase-card" data-category="<%= (project.category || '').toLowerCase() %>">
+          <a class="showcase-preview" href="<%= project.demoPath || '/demos/' + encodeURIComponent(project.slug) + '/' %>" target="_blank" rel="noopener noreferrer" aria-label="Open <%= project.name %> website demo">
+            <img src="<%= project.screenshot %>" alt="<%= project.screenshotAlt || (project.name + ' website design preview') %>" loading="lazy">
+          </a>
+          <div class="showcase-card-content">
+            <p class="showcase-category"><%= project.category || 'Website concept' %></p>
+            <h2><%= project.title || project.name %></h2>
+            <p><%= project.description %></p>
+            <% if (project.features && project.features.length) { %><ul class="showcase-tags"><% project.features.slice(0,5).forEach(feature => { %><li><%= feature %></li><% }) %></ul><% } %>
+            <div class="showcase-actions">
+              <a class="showcase-link showcase-link-primary" href="<%= project.demoPath || '/demos/' + encodeURIComponent(project.slug) + '/' %>" target="_blank" rel="noopener noreferrer">View live demo <span aria-hidden="true">↗</span></a>
+              <a class="showcase-link" href="/#contact">Build a similar site</a>
+            </div>
+          </div>
+        </article>
+      <% }) %>
+    </section>
+    <p class="showcase-note">These are demonstration concepts created by WebGork, not claimed client projects.</p>
+  <% } else { %>
+    <section class="showcase-grid"><p class="showcase-empty">Our first website demos are being prepared. Check back soon.</p></section>
+  <% } %>
+
+  <section class="showcase-cta">
+    <h2>Have a business website in mind?</h2>
+    <p>Tell us about your business and the features you need. WebGork can design and develop a website tailored to your goals.</p>
+    <a href="/#contact">Discuss your website project <span aria-hidden="true">→</span></a>
+  </section>
+</main>
+<script>
+  (() => {
+    const buttons = document.querySelectorAll('.showcase-filter');
+    const cards = document.querySelectorAll('.showcase-card');
+    buttons.forEach(button => button.addEventListener('click', () => {
+      const selected = button.dataset.filter;
+      buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+      cards.forEach(card => { card.hidden = selected !== 'all' && card.dataset.category !== selected; });
+    }));
+  })();
+</script>
