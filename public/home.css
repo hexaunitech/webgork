@@ -2546,3 +2546,62 @@ img {
     .home-showcase__preview img,
     .home-showcase__link { transition: none; }
 }
+
+
+/* =========================================
+   HOMEPAGE PORTFOLIO — LIGHT THEME
+========================================= */
+.home-showcase {
+    background-color: #faf8f5;
+    background-image:
+        linear-gradient(rgba(0,0,0,.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,0,0,.035) 1px, transparent 1px);
+    border-top: 1px solid rgba(0,0,0,.06);
+    border-bottom: 1px solid rgba(0,0,0,.06);
+}
+.home-showcase__header h2,
+.home-showcase__details h3 { color: #1a1a1a; }
+.home-showcase__header p,
+.home-showcase__details > p { color: #666; }
+.home-showcase__eyebrow { color: #b9470b; }
+.home-showcase__meta { color: #b9470b; }
+.home-showcase__concept {
+    border-color: rgba(0,0,0,.12);
+    color: #666;
+}
+.home-showcase__card {
+    border-color: rgba(0,0,0,.09);
+    background: rgba(255,255,255,.82);
+    box-shadow: 0 20px 55px rgba(32,24,18,.09);
+}
+.home-showcase__preview {
+    border-color: rgba(0,0,0,.1);
+    background: #eee9e3;
+}
+.home-showcase__features li {
+    border-color: rgba(0,0,0,.1);
+    color: #555;
+}
+.home-showcase__link { color: #b9470b; }
+.home-showcase__link:hover { color: #873407; }
+.home-showcase__note { color: #777; }
+
+/* =========================================
+   HOMEPAGE FOOTER — DARK THEME
+========================================= */
+.footer {
+    background-color: #0a0a0a;
+    background-image:
+        linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
+    border-top-color: rgba(255,255,255,.08);
+}
+.footer .footer-logo span,
+.footer .footer-links h4,
+.footer .footer-bottom .footer-domain { color: #fff; }
+.footer .footer-brand p,
+.footer .footer-links ul li a,
+.footer .footer-bottom p { color: rgba(255,255,255,.65); }
+.footer .footer-bottom { border-top-color: rgba(255,255,255,.12); }
+.footer .footer-links ul li a:hover,
+.footer .footer-bottom .footer-domain:hover { color: #ff9a68; }
