@@ -146,6 +146,27 @@ app.get('/reviews/:slug', (req, res) => {
   res.status(410).type('text/plain').send('This page has been removed.');
 });
 
+
+function getShowcase() {
+  const projects = JSON.parse(fs.readFileSync(path.join(ROOT, 'showcase.json'), 'utf8'));
+  if (!Array.isArray(projects)) throw new Error('showcase.json must contain an array');
+  return projects.filter(project => project && typeof project.slug === 'string' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(project.slug));
+}
+
+app.get('/portfolio', (req, res, next) => {
+  try {
+    const projects = getShowcase();
+    renderPage(res, 'showcase-index', {
+      title: 'Website Design Portfolio & Demo Projects | WebGork',
+      description: 'Explore website design and development concepts by WebGork for restaurants, clinics, real estate, and other businesses. View live demos and request a similar website.',
+      keywords: ['WebGork portfolio', 'website design portfolio', 'website development examples', 'business website demos', 'web design Pakistan'],
+      canonical: SITE_URL + '/portfolio',
+      projects,
+      type: 'website'
+    });
+  } catch (error) { next(error); }
+});
+
 app.get('/blogs', (req, res, next) => {
   try {
     const query = String(req.query.q || '').trim().slice(0, 120);
