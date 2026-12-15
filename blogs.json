@@ -145,46 +145,44 @@
   },
   {
     "slug": "technical-seo-checklist",
-    "title": "Technical SEO Checklist: 12 Steps to Improve Website Visibility",
-    "metaTitle": "Technical SEO Checklist: 12 Steps | WebGork",
-    "description": "Improve your website's technical SEO with 12 practical steps covering crawling, indexing, Core Web Vitals, website speed, XML sitemaps, canonical URLs, and more.",
+    "title": "Technical SEO Checklist: 12 Essential Checks for Better Website Visibility",
+    "metaTitle": "Technical SEO Checklist: 12 Essential Checks | WebGork",
+    "description": "Use this technical SEO checklist to review crawling, indexing, canonical URLs, XML sitemaps, Core Web Vitals, mobile usability, internal links, and structured data.",
     "keywords": [
-      "technical SEO",
       "technical SEO checklist",
-      "website SEO optimization",
-      "website indexing",
-      "website crawlability",
-      "Core Web Vitals",
-      "XML sitemap",
-      "canonical URL",
-      "website speed optimization",
-      "mobile SEO"
+      "technical SEO audit",
+      "website crawling and indexing",
+      "canonical URL best practices",
+      "XML sitemap SEO",
+      "Core Web Vitals checklist",
+      "website technical optimization",
+      "internal linking SEO",
+      "structured data validation"
     ],
     "image": "https://images.unsplash.com/photo-1618477388954-7852f32655ec?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Web developer working on website code and technical optimization",
     "datePublished": "2026-12-06",
-    "dateModified": "2026-12-13"
+    "dateModified": "2026-12-16"
   },
   {
     "slug": "custom-website-development-guide",
-    "title": "Custom Website Development: Benefits, Features, and Business Value",
-    "metaTitle": "Custom Website Development Guide for Businesses | WebGork",
-    "description": "Discover how custom website development helps businesses build professional, scalable, secure, and high-performance websites tailored to their needs.",
+    "title": "Custom Website Development: Features, Process, and Business Benefits",
+    "metaTitle": "Custom Website Development Guide: Features & Process | WebGork",
+    "description": "Understand custom website development, compare tailored websites with templates, explore essential features and technologies, and learn how to plan a project for your business.",
     "keywords": [
       "custom website development",
-      "website development services",
-      "business website development",
-      "professional website development",
+      "custom web development",
+      "custom website development process",
+      "custom website features",
       "custom web applications",
-      "web development company",
-      "scalable website development",
-      "PHP web development",
-      "Node.js development",
-      "responsive website design"
+      "business website development",
+      "custom website vs template",
+      "website development technologies",
+      "website development planning"
     ],
     "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80",
     "imageAlt": "Business website development and analytics displayed on a computer screen",
     "datePublished": "2026-12-06",
-    "dateModified": "2026-12-13"
+    "dateModified": "2026-12-16"
   }
 ]
