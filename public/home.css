@@ -2549,44 +2549,6 @@ img {
 
 
 /* =========================================
-   HOMEPAGE PORTFOLIO — LIGHT THEME
-========================================= */
-.home-showcase {
-    background-color: #faf8f5;
-    background-image:
-        linear-gradient(rgba(0,0,0,.035) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(0,0,0,.035) 1px, transparent 1px);
-    border-top: 1px solid rgba(0,0,0,.06);
-    border-bottom: 1px solid rgba(0,0,0,.06);
-}
-.home-showcase__header h2,
-.home-showcase__details h3 { color: #1a1a1a; }
-.home-showcase__header p,
-.home-showcase__details > p { color: #666; }
-.home-showcase__eyebrow { color: #b9470b; }
-.home-showcase__meta { color: #b9470b; }
-.home-showcase__concept {
-    border-color: rgba(0,0,0,.12);
-    color: #666;
-}
-.home-showcase__card {
-    border-color: rgba(0,0,0,.09);
-    background: rgba(255,255,255,.82);
-    box-shadow: 0 20px 55px rgba(32,24,18,.09);
-}
-.home-showcase__preview {
-    border-color: rgba(0,0,0,.1);
-    background: #eee9e3;
-}
-.home-showcase__features li {
-    border-color: rgba(0,0,0,.1);
-    color: #555;
-}
-.home-showcase__link { color: #b9470b; }
-.home-showcase__link:hover { color: #873407; }
-.home-showcase__note { color: #777; }
-
-/* =========================================
    HOMEPAGE FOOTER — DARK THEME
 ========================================= */
 .footer {
@@ -2605,3 +2567,55 @@ img {
 .footer .footer-bottom { border-top-color: rgba(255,255,255,.12); }
 .footer .footer-links ul li a:hover,
 .footer .footer-bottom .footer-domain:hover { color: #ff9a68; }
+
+
+/* =========================================
+   HOMEPAGE CONTACT — LIGHT THEME
+   Scoped overrides: preserve existing layout and responsive rules.
+========================================= */
+.contact {
+    background-color: #faf8f5;
+    background-image:
+        linear-gradient(rgba(0,0,0,.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,0,0,.035) 1px, transparent 1px);
+    border-top-color: rgba(0,0,0,.07);
+}
+.contact .contact-glow { opacity: .08; }
+.contact .contact-info,
+.contact .contact-title { color: #1a1a1a; }
+.contact .contact-eyebrow {
+    color: #b9470b;
+    background: rgba(254,83,2,.07);
+    border-color: rgba(185,71,11,.18);
+}
+.contact .contact-sub { color: #626262; }
+.contact .method { color: #242424; }
+.contact .method small { color: #777; }
+.contact .method strong { color: #242424; }
+.contact .m-icon {
+    background: rgba(254,83,2,.07);
+    border-color: rgba(254,83,2,.16);
+}
+.contact .contact-form-wrap {
+    background: rgba(255,255,255,.88);
+    border-color: rgba(0,0,0,.09);
+    box-shadow: 0 20px 55px rgba(32,24,18,.08);
+}
+.contact .form-group label { color: #3d3d3d; }
+.contact .form-group input,
+.contact .form-group select,
+.contact .form-group textarea {
+    color: #242424;
+    background-color: #fff;
+    border-color: rgba(0,0,0,.14);
+}
+.contact .form-group select {
+    background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23555555%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E");
+}
+.contact .form-group select option { color: #242424; background: #fff; }
+.contact .form-group input::placeholder,
+.contact .form-group textarea::placeholder { color: #929292; }
+.contact .form-group input:focus,
+.contact .form-group select:focus,
+.contact .form-group textarea:focus { background: #fff; }
+.contact .form-note { color: #777; }
