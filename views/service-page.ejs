@@ -9,6 +9,12 @@
       <% service.sections.forEach(section => { %><div class="service-detail"><h2><%= section.heading %></h2><p><%= section.body %></p></div><% }) %>
     </section>
     <section class="service-features"><h2>How we can help</h2><ul><% service.features.forEach(feature => { %><li><%= feature %></li><% }) %></ul></section>
+    <% if (Array.isArray(service.relatedResources) && service.relatedResources.length) { %>
+    <section class="service-resources" aria-labelledby="service-resources-title">
+      <h2 id="service-resources-title">Related guides and resources</h2>
+      <ul><% service.relatedResources.forEach(resource => { %><li><a href="<%= resource.url %>"><%= resource.title %></a></li><% }) %></ul>
+    </section>
+    <% } %>
     <section class="service-bottom-cta"><h2>Have a project in mind?</h2><p>Tell us what you need and we can talk through the next steps.</p><a class="service-cta" href="/#contact">Let's talk <span aria-hidden="true">→</span></a></section>
   </article>
 </main>
