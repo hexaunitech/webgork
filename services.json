@@ -1,45 +1,72 @@
 [
   {
     "slug": "web-development",
-    "title": "Custom Web Development",
+    "title": "Custom Website Development",
     "metaTitle": "Custom Website Development in Pakistan | WebGork",
-    "description": "Get custom website development in Pakistan from WebGork. We build responsive business websites, ecommerce stores and tailored web applications designed around your goals.",
+    "description": "Need a business website or custom web application? WebGork provides custom website development in Karachi, Pakistan, from responsive company sites to ecommerce and tailored web solutions.",
     "keywords": [
-      "custom web development",
+      "custom website development Pakistan",
       "custom website development",
-      "custom website design and development",
+      "custom web development",
+      "website design and development Pakistan",
       "business website development",
+      "web development company Karachi",
+      "ecommerce website development Pakistan",
       "custom web applications",
       "responsive website development",
-      "ecommerce website development",
-      "backend and API development",
-      "custom website development Pakistan",
-      "web development company Karachi",
-      "website developers Pakistan"
+      "backend and API development"
     ],
     "image": "https://images.unsplash.com/photo-1618477388954-7852f32655ec?auto=format&fit=crop&w=1600&q=80",
     "imageAlt": "Developer working at a laptop with code on screen",
-    "intro": "Build a website around the way your business works. WebGork delivers custom web development, from professional business websites and ecommerce stores to tailored web applications, dashboards, and backend integrations. Every project is planned for usability, responsive performance, and a maintainable technical foundation.",
+    "intro": "WebGork provides custom website development for businesses in Karachi and across Pakistan. We plan and build responsive business websites, ecommerce stores, and tailored web applications around your goals, customers, and day-to-day workflows. Each project starts with a clear scope and considers usability, technical SEO foundations, performance, and long-term maintenance.",
     "sections": [
       {
-        "heading": "Custom websites designed for your business",
-        "body": "We shape each website around your goals, customers, and brand. From page structure and clear calls to action to responsive layouts, we create a professional experience that works across phones, tablets, and desktop screens."
+        "heading": "Business websites built around your goals",
+        "body": "A business website should make it easy for visitors to understand what you offer and take the next step. We plan clear page structures, service information, contact journeys, and responsive layouts around your audience and business objectives."
       },
       {
-        "heading": "Website design and development, front end to back end",
-        "body": "Our custom website design and development work can include business and ecommerce websites, custom dashboards, APIs, database-backed features, and third-party integrations. We connect the pieces into a practical solution rather than forcing your requirements into a generic template."
+        "heading": "Custom web applications and integrations",
+        "body": "When a standard website is not enough, a tailored application can support workflows such as customer portals, booking, dashboards, product catalogues, and business-specific tools. Depending on the agreed scope, development can include frontend interfaces, backend logic, databases, APIs, and third-party integrations."
       },
       {
-        "heading": "Performance, accessibility, and room to grow",
-        "body": "We use semantic markup, accessible interface patterns, and performance-conscious implementation. The result is a maintainable website foundation that can support new content, features, and ongoing technical SEO improvements."
+        "heading": "Ecommerce website development",
+        "body": "An online store needs more than product pages. Its catalogue, cart, checkout, order management, payment options, and delivery workflow should work together. We plan the required customer and admin journeys before choosing an implementation that fits the store's size and operations."
+      },
+      {
+        "heading": "Responsive, accessible, and search-friendly foundations",
+        "body": "We use semantic page structure, descriptive content, accessible interface patterns, and responsive layouts. Technical foundations can include crawlable navigation, page metadata, canonical URLs, structured data where relevant, and performance-conscious assets. These practices support discoverability but do not guarantee search rankings."
+      },
+      {
+        "heading": "A clear process from scope to launch",
+        "body": "Projects move through requirements, planning, design and development, testing, deployment, and agreed post-launch support. The scope, integrations, content responsibilities, and maintenance needs are clarified before work begins so expectations remain practical."
       }
     ],
     "features": [
       "Custom business website design and development",
-      "Responsive ecommerce websites and storefronts",
+      "Responsive company websites and service pages",
+      "Ecommerce catalogues, carts, and checkout workflows",
       "Custom web applications, portals, and dashboards",
       "Backend, database, API, and third-party integrations",
-      "Accessible, maintainable, performance-conscious code"
+      "Semantic structure and technical SEO foundations",
+      "Testing, deployment, and maintenance planning"
+    ],
+    "relatedResources": [
+      {
+        "title": "How to Build a Website for a Small Business",
+        "url": "/blogs/how-to-build-website-small-business-2026"
+      },
+      {
+        "title": "E-commerce Website Development in Pakistan",
+        "url": "/blogs/ecommerce-website-development-pakistan-guide"
+      },
+      {
+        "title": "Website Development Cost in Pakistan",
+        "url": "/blogs/website-cost-in-pakistan-2026"
+      },
+      {
+        "title": "How to Choose a Website Development Company in Pakistan",
+        "url": "/blogs/choose-website-development-company-pakistan"
+      }
     ]
   },
   {
@@ -76,6 +103,16 @@
       "On-page titles, headings, and content structure",
       "Internal linking and site architecture",
       "Search visibility measurement and recommendations"
+    ],
+    "relatedResources": [
+      {
+        "title": "Technical SEO Checklist: 12 Essential Checks",
+        "url": "/blogs/technical-seo-checklist"
+      },
+      {
+        "title": "Custom Website Development Guide",
+        "url": "/blogs/custom-website-development-guide"
+      }
     ]
   },
   {
