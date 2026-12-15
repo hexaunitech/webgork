@@ -1,0 +1,1445 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta name="robots" content="noindex, nofollow">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EVEE ELECTRIC — Next-Gen Electric Mobility | Sab Ki Apni Ride!</title>
+    <meta name="description" content="Explore Evee electric scooters in Pakistan. Experience eco-friendly, stylish, and high-performance rides with #B4D657 precision.">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Pro Automotive Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+
+    <!-- Phosphor Icons & FontAwesome -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['Syne', 'sans-serif'],
+                        sans: ['Space Grotesk', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        evee: {
+                            void: '#0B0F0C',
+                            lightBg: '#F8FAF4',
+                            card: '#FFFFFF',
+                            elevated: '#F1F5E8',
+                            lime: '#B4D657',
+                            limeBright: '#C9EB6B',
+                            limeDim: '#8BA838',
+                        }
+                    },
+                    boxShadow: {
+                        'neonLime': '0 14px 36px -8px rgba(139, 168, 56, 0.45)',
+                        'neonLimeSm': '0 8px 20px -4px rgba(139, 168, 56, 0.35)',
+                        'glass': '0 16px 44px rgba(11, 15, 12, 0.08)',
+                    },
+                    boxShadow: {
+                        'neonLime': '0 0 35px -5px rgba(180, 214, 87, 0.45)',
+                        'neonLimeSm': '0 0 18px -2px rgba(180, 214, 87, 0.35)',
+                        'glass': '0 24px 64px rgba(0, 0, 0, 0.65)',
+                    },
+                    animation: {
+                        'floatSlow': 'floatSlow 6.5s ease-in-out infinite',
+                        'pulseAura': 'pulseAura 5s ease-in-out infinite',
+                        'marquee': 'marquee 26s linear infinite',
+                    },
+                    keyframes: {
+                        floatSlow: {
+                            '0%, 100%': { transform: 'translateY(0px) scale(1)' },
+                            '50%': { transform: 'translateY(-14px) scale(1.015)' },
+                        },
+                        pulseAura: {
+                            '0%, 100%': { opacity: '0.45', transform: 'scale(0.96)' },
+                            '50%': { opacity: '0.85', transform: 'scale(1.06)' },
+                        },
+                        marquee: {
+                            '0%': { transform: 'translateX(0%)' },
+                            '100%': { transform: 'translateX(-50%)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #F8FAF4;
+            color: #0B0F0C;
+        }
+
+        /* Crisp light showroom radial glow & micro-grid */
+        .cyber-backdrop {
+            background-image:
+                radial-gradient(circle at 78% 18%, rgba(180, 214, 87, 0.28), transparent 44%),
+                radial-gradient(circle at 14% 78%, rgba(180, 214, 87, 0.16), transparent 40%),
+                linear-gradient(to right, rgba(11, 15, 12, 0.045) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(11, 15, 12, 0.045) 1px, transparent 1px);
+            background-size: 100% 100%, 100% 100%, 56px 56px, 56px 56px;
+        }
+
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.86);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid rgba(11, 15, 12, 0.09);
+        }
+
+        .lime-gradient-text {
+            background: linear-gradient(115deg, #0B0F0C 20%, #4D6608 68%, #779B18 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Smooth reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Neon Lime Range Slider */
+        input[type="range"] {
+            -webkit-appearance: none;
+            height: 6px;
+            border-radius: 999px;
+            background: rgba(11, 15, 12, 0.14);
+        }
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            background: #B4D657;
+            border: 3px solid #0B0F0C;
+            cursor: pointer;
+            box-shadow: 0 0 14px rgba(139, 168, 56, 0.7);
+            transition: transform 0.15s ease;
+        }
+        input[type="range"]::-webkit-slider-thumb:hover {
+            transform: scale(1.18);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #F8FAF4; }
+        ::-webkit-scrollbar-thumb { background: #B4D657; border-radius: 999px; }
+    </style>
+</head>
+<body class="cyber-backdrop antialiased selection:bg-[#B4D657] selection:text-evee-void overflow-x-hidden">
+
+    <!-- Top Progress Bar -->
+    <div id="scroll-line" class="fixed top-0 left-0 h-[3px] bg-gradient-to-r from-[#8BA838] via-[#B4D657] to-[#779B18] z-[80] shadow-neonLimeSm" style="width: 0%;"></div>
+
+    <!-- Floating Glass Pill Header (Light Mode) -->
+    <div class="sticky top-4 z-50 px-4 sm:px-8">
+        <header id="site-header" class="max-w-[1320px] mx-auto glass-panel rounded-full px-4 sm:px-6 h-16 sm:h-[70px] flex items-center justify-between shadow-glass transition-all duration-300">
+            <!-- Brand -->
+            <a href="#hero" class="flex items-center gap-2.5 group shrink-0">
+                <div class="h-10 sm:h-11 px-3.5 rounded-full bg-[#B4D657] border border-[#8BA838]/50 flex items-center justify-center shadow-neonLimeSm group-hover:scale-105 transition">
+                    <img src="https://evee.pk/wp-content/uploads/2024/02/EVEE-Logo-Final.png"
+                         onerror="this.onerror=null; this.src='https://placehold.co/110x32/B4D657/0B0F0C?text=EVEE';"
+                         alt="Evee Electric Logo"
+                         class="h-6 sm:h-7 w-auto object-contain">
+                </div>
+                <span class="hidden md:inline-block font-mono text-[10px] uppercase tracking-widest px-2.5 py-0.5 rounded-full bg-[#B4D657]/35 text-evee-void font-bold border border-[#8BA838]/40">
+                    Sab Ki Apni Ride!
+                </span>
+            </a>
+
+            <!-- Center Pill Nav -->
+            <nav class="hidden lg:flex items-center gap-1 bg-black/[0.04] p-1 rounded-full border border-black/10 text-xs font-semibold text-neutral-700">
+                <a href="#models" class="px-4 py-2 rounded-full hover:bg-[#B4D657] hover:text-evee-void font-bold transition flex items-center gap-1.5">
+                    <span>Models</span>
+                    <span class="font-mono text-[10px] px-1.5 py-0.2 rounded-full bg-evee-void text-[#B4D657]">08</span>
+                </a>
+                <a href="#compare" class="px-4 py-2 rounded-full hover:text-evee-void transition">Compare</a>
+                <a href="#calculator" class="px-4 py-2 rounded-full hover:text-evee-void transition">Savings & EMI</a>
+                <a href="#engineering" class="px-4 py-2 rounded-full hover:text-evee-void transition">Engineering</a>
+                <a href="#journal" class="px-4 py-2 rounded-full hover:text-evee-void transition">Journal</a>
+            </nav>
+
+            <!-- Right Actions -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <a href="tel:+924232300720" class="hidden xl:inline-flex items-center gap-1.5 font-mono text-xs text-neutral-700 hover:text-evee-void font-semibold transition px-2">
+                    <i class="ph-fill ph-phone-call text-[#779B18]"></i> +92 42 32300720
+                </a>
+                <button onclick="openBookingModal('Priority Reservation')" class="inline-flex items-center gap-2 bg-[#B4D657] hover:bg-[#C9EB6B] text-evee-void font-display font-extrabold text-xs sm:text-sm px-4 sm:px-5 py-2.5 sm:py-3 rounded-full shadow-neonLimeSm transition-all active:scale-95">
+                    <span>Book Now</span>
+                    <i class="ph-bold ph-arrow-up-right text-sm sm:text-base"></i>
+                </button>
+                <button id="mobile-toggle" aria-label="Toggle Menu" class="lg:hidden w-9 h-9 rounded-full bg-black/10 hover:bg-black/15 flex items-center justify-center text-evee-void transition">
+                    <i class="ph ph-list text-lg"></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- Floating Mobile Dropdown -->
+        <div id="mobile-drawer" class="hidden lg:hidden max-w-[1320px] mx-auto mt-2 glass-panel rounded-3xl p-5 space-y-2 shadow-glass">
+            <a href="#models" class="mobile-nav-link flex items-center justify-between py-2.5 px-3 rounded-xl hover:bg-black/5 font-display font-bold text-evee-void">
+                <span>All 8 Models</span>
+                <span class="font-mono text-xs px-2 py-0.5 rounded-full bg-[#B4D657] text-evee-void">08</span>
+            </a>
+            <a href="#compare" class="mobile-nav-link block py-2.5 px-3 rounded-xl hover:bg-black/5 font-display font-bold text-evee-void">Side-by-Side Compare</a>
+            <a href="#calculator" class="mobile-nav-link block py-2.5 px-3 rounded-xl hover:bg-black/5 font-display font-bold text-evee-void">Savings & Installment EMI</a>
+            <a href="#engineering" class="mobile-nav-link block py-2.5 px-3 rounded-xl hover:bg-black/5 font-display font-bold text-evee-void">Engineering & Why Evee</a>
+            <a href="#journal" class="mobile-nav-link block py-2.5 px-3 rounded-xl hover:bg-black/5 font-display font-bold text-evee-void">EV Journal</a>
+            <div class="pt-3 mt-2 border-t border-black/10 flex items-center justify-between font-mono text-xs text-neutral-600">
+                <span>Sales: +92 325 2292290</span>
+                <a href="tel:+924232300720" class="text-evee-void font-extrabold underline decoration-[#B4D657] decoration-2">Call Helpline</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Full-Bleed Light Automotive Hero -->
+    <section id="hero" class="relative pt-10 pb-16 lg:pt-14 lg:pb-24 overflow-hidden">
+        <!-- Giant Ghost Watermark Typography -->
+        <div class="pointer-events-none select-none absolute inset-x-0 top-12 flex justify-center overflow-hidden opacity-[0.06]">
+            <span class="font-display font-extrabold text-[120px] sm:text-[190px] xl:text-[260px] tracking-tighter leading-none text-evee-void">
+                EVEE
+            </span>
+        </div>
+
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+                <!-- Left Display Column -->
+                <div class="lg:col-span-6 space-y-6">
+                    <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white border border-[#8BA838]/40 text-evee-void font-mono text-[11px] font-bold uppercase tracking-widest shadow-xs">
+                        <span class="w-2 h-2 rounded-full bg-[#8BA838] animate-ping"></span>
+                        <span>Electric Two & Three Wheelers • Pakistan</span>
+                    </div>
+
+                    <h1 class="font-display text-4xl sm:text-6xl xl:text-[68px] font-extrabold tracking-[-0.03em] leading-[1.02]">
+                        <span class="lime-gradient-text">Silence</span> the road.<br>
+                        <span class="text-evee-void">Command</span> every<br>
+                        <span class="inline-block bg-[#B4D657] text-evee-void px-3.5 py-0.5 rounded-2xl mt-1">kilometre.</span>
+                    </h1>
+
+                    <p class="text-neutral-700 text-base sm:text-lg max-w-xl leading-relaxed">
+                        Built for modern Pakistani riders with <span class="text-evee-void font-bold">Graphene, Sodium-ion & Lithium</span> battery options, up to <span class="text-evee-void font-mono font-extrabold bg-[#B4D657]/50 px-1.5 py-0.5 rounded-md">120 KM</span> range, and a <span class="text-evee-void font-bold">24-month warranty</span> starting at <span class="text-evee-void font-mono font-extrabold">Rs. 99,000</span>.
+                    </p>
+
+                    <div class="flex flex-wrap items-center gap-4 pt-2">
+                        <a href="#models" class="inline-flex items-center gap-2.5 bg-[#B4D657] hover:bg-[#C9EB6B] text-evee-void font-display font-extrabold text-sm sm:text-base px-7 py-4 rounded-full shadow-neonLime transition-all hover:-translate-y-0.5">
+                            <span>Explore 8 Models</span>
+                            <i class="ph-bold ph-arrow-right text-lg"></i>
+                        </a>
+                        <a href="#compare" class="inline-flex items-center gap-2.5 glass-panel hover:border-[#8BA838] text-evee-void font-display font-bold text-sm sm:text-base px-7 py-4 rounded-full transition">
+                            <i class="ph-bold ph-scales text-[#779B18]"></i>
+                            <span>Compare Specs</span>
+                        </a>
+                    </div>
+
+                    <!-- Telemetry KPI Row -->
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-6">
+                        <div class="glass-panel rounded-2xl p-3.5">
+                            <span class="font-mono text-[10px] uppercase tracking-wider text-neutral-500 block">Starting From</span>
+                            <span class="font-mono text-lg sm:text-xl font-extrabold text-evee-void mt-0.5 block">Rs. 99,000</span>
+                        </div>
+                        <div class="glass-panel rounded-2xl p-3.5 border-[#8BA838]/50 bg-[#B4D657]/20">
+                            <span class="font-mono text-[10px] uppercase tracking-wider text-neutral-700 font-bold block">Peak Range</span>
+                            <span class="font-mono text-lg sm:text-xl font-extrabold text-evee-void mt-0.5 block">120 KM</span>
+                        </div>
+                        <div class="glass-panel rounded-2xl p-3.5">
+                            <span class="font-mono text-[10px] uppercase tracking-wider text-neutral-500 block">Warranty</span>
+                            <span class="font-mono text-lg sm:text-xl font-extrabold text-evee-void mt-0.5 block">24 Months</span>
+                        </div>
+                        <div class="glass-panel rounded-2xl p-3.5">
+                            <span class="font-mono text-[10px] uppercase tracking-wider text-neutral-500 block">Lineup</span>
+                            <span class="font-mono text-lg sm:text-xl font-extrabold text-evee-void mt-0.5 block">8 Models</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Interactive Pod -->
+                <div class="lg:col-span-6">
+                    <div class="glass-panel rounded-[34px] p-6 sm:p-8 relative overflow-hidden shadow-glass">
+                        <!-- Lime Glow Orb Behind Scooter -->
+                        <div class="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-72 h-72 rounded-full bg-[#B4D657]/40 blur-3xl animate-pulseAura"></div>
+
+                        <!-- Top Selector Bar -->
+                        <div class="relative z-10 flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-black/10">
+                            <div class="flex items-center gap-2">
+                                <span class="w-2.5 h-2.5 rounded-full bg-[#8BA838]"></span>
+                                <span id="hero-pod-label" class="font-mono text-xs font-extrabold uppercase tracking-wider text-evee-void">Evee S1 Air • 2200W</span>
+                            </div>
+
+                            <div class="flex items-center gap-1 bg-black/[0.05] p-1 rounded-full border border-black/10">
+                                <button onclick="switchHeroPod('air')" id="pod-btn-air" class="px-3 py-1 rounded-full font-mono text-xs font-bold bg-[#B4D657] text-evee-void transition">S1 Air</button>
+                                <button onclick="switchHeroPod('lx')" id="pod-btn-lx" class="px-3 py-1 rounded-full font-mono text-xs font-bold text-neutral-600 hover:text-evee-void transition">LX</button>
+                                <button onclick="switchHeroPod('s1')" id="pod-btn-s1" class="px-3 py-1 rounded-full font-mono text-xs font-bold text-neutral-600 hover:text-evee-void transition">S1</button>
+                            </div>
+                        </div>
+
+                        <!-- Scooter Visual -->
+                        <div class="relative z-10 my-6 h-56 sm:h-72 flex items-center justify-center">
+                            <img id="hero-pod-img"
+                                 src="https://evee.pk/wp-content/uploads/2025/06/Untitled-2-4-jpeg.webp"
+                                 onerror="this.onerror=null; this.src='https://placehold.co/560x400/FFFFFF/0B0F0C?text=EVEE+S1+AIR';"
+                                 alt="Evee S1 Air"
+                                 class="max-h-full w-auto object-contain animate-floatSlow drop-shadow-[0_20px_28px_rgba(11,15,12,0.18)]">
+                        </div>
+
+                        <!-- Telemetry Strip -->
+                        <div class="relative z-10 grid grid-cols-3 gap-3 bg-white/80 rounded-2xl p-4 border border-black/10 mb-5">
+                            <div>
+                                <span class="font-mono text-[10px] uppercase text-neutral-500 block">Top Speed</span>
+                                <span id="hero-pod-speed" class="font-mono text-base sm:text-lg font-extrabold text-evee-void">65 KM/hr</span>
+                            </div>
+                            <div class="border-x border-black/10 px-3">
+                                <span class="font-mono text-[10px] uppercase text-neutral-500 block">Range</span>
+                                <span id="hero-pod-range" class="font-mono text-base sm:text-lg font-extrabold text-[#6B8A12] bg-[#B4D657]/35 px-1.5 rounded">90 KM</span>
+                            </div>
+                            <div class="pl-1">
+                                <span class="font-mono text-[10px] uppercase text-neutral-500 block">Charge</span>
+                                <span id="hero-pod-charge" class="font-mono text-base sm:text-lg font-extrabold text-evee-void">5 Hours</span>
+                            </div>
+                        </div>
+
+                        <!-- Price + Action -->
+                        <div class="relative z-10 flex items-center justify-between gap-4">
+                            <div>
+                                <span class="font-mono text-[10px] uppercase tracking-wider text-neutral-500 block">Starting Price</span>
+                                <span id="hero-pod-price" class="font-mono text-2xl sm:text-3xl font-extrabold text-evee-void">Rs. 275,000</span>
+                            </div>
+                            <button id="hero-pod-cta" onclick="openBookingModal('Evee S1 Air')" class="bg-[#B4D657] hover:bg-[#C9EB6B] text-evee-void font-display font-extrabold text-xs sm:text-sm px-6 py-3.5 rounded-full shadow-neonLimeSm transition flex items-center gap-2">
+                                <span>Reserve Ride</span>
+                                <i class="ph-bold ph-lightning-fill"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Neon Lime Telemetry Ticker -->
+    <div class="bg-[#B4D657] text-evee-void py-3 border-y border-[#8BA838]/40 overflow-hidden select-none">
+        <div class="flex whitespace-nowrap animate-marquee font-mono text-xs font-bold uppercase tracking-widest">
+            <div class="flex items-center gap-8 px-4">
+                <span>⚡ EVEE S1 • 50 KM/HR • 80 KM • 1500W</span>
+                <span>⚡ EVEE S1 AIR • 65 KM/HR • 90 KM • 2200W</span>
+                <span>⚡ EVEE LX • UP TO 120 KM RANGE • 2000W</span>
+                <span>⚡ EVEE S1 3W • 3-WHEEL STABILITY</span>
+                <span>⚡ 24-MONTH OFFICIAL WARRANTY</span>
+                <span>⚡ GRAPHENE • SODIUM-ION • LITHIUM</span>
+            </div>
+            <div class="flex items-center gap-8 px-4" aria-hidden="true">
+                <span>⚡ EVEE S1 • 50 KM/HR • 80 KM • 1500W</span>
+                <span>⚡ EVEE S1 AIR • 65 KM/HR • 90 KM • 2200W</span>
+                <span>⚡ EVEE LX • UP TO 120 KM RANGE • 2000W</span>
+                <span>⚡ EVEE S1 3W • 3-WHEEL STABILITY</span>
+                <span>⚡ 24-MONTH OFFICIAL WARRANTY</span>
+                <span>⚡ GRAPHENE • SODIUM-ION • LITHIUM</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- All 8 Electric Scooter Models Section -->
+    <section id="models" class="py-20 lg:py-28 max-w-[1320px] mx-auto px-4 sm:px-8 reveal">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+            <div>
+                <span class="font-mono text-xs font-extrabold uppercase tracking-widest text-[#6B8A12] bg-[#B4D657]/35 px-2.5 py-1 rounded-full inline-block mb-2">
+                    01 / Electric Fleet
+                </span>
+                <h2 class="font-display text-3xl sm:text-5xl font-extrabold tracking-[-0.02em] text-evee-void">
+                    All 8 Electric Models
+                </h2>
+            </div>
+
+            <!-- Category Filter Pills -->
+            <div class="flex flex-wrap gap-2 bg-white p-1.5 rounded-2xl border border-black/10 shadow-2xs" id="filter-bar">
+                <button data-filter="all" class="filter-pill px-4 py-2 rounded-xl font-mono text-xs font-bold bg-[#B4D657] text-evee-void transition">
+                    All (8)
+                </button>
+                <button data-filter="flagship" class="filter-pill px-4 py-2 rounded-xl font-mono text-xs font-bold text-neutral-600 hover:text-evee-void transition">
+                    S1 Series
+                </button>
+                <button data-filter="youth" class="filter-pill px-4 py-2 rounded-xl font-mono text-xs font-bold text-neutral-600 hover:text-evee-void transition">
+                    GEN-Z & Urban
+                </button>
+                <button data-filter="special" class="filter-pill px-4 py-2 rounded-xl font-mono text-xs font-bold text-neutral-600 hover:text-evee-void transition">
+                    3-Wheeler & Sport
+                </button>
+            </div>
+        </div>
+
+        <div id="fleet-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Populated via JS with interactive tilt -->
+        </div>
+    </section>
+
+    <!-- Side-by-Side Comparison Section -->
+    <section id="compare" class="py-20 lg:py-28 border-t border-black/10 bg-white/60 reveal">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+                <div>
+                    <span class="font-mono text-xs font-extrabold uppercase tracking-widest text-[#6B8A12] bg-[#B4D657]/35 px-2.5 py-1 rounded-full inline-block mb-2">
+                        02 / Telemetry Duel
+                    </span>
+                    <h2 class="font-display text-3xl sm:text-5xl font-extrabold tracking-[-0.02em] text-evee-void">
+                        Side-by-Side Comparison
+                    </h2>
+                </div>
+                <p class="text-neutral-600 text-sm sm:text-base max-w-md">
+                    Defaults to <strong class="text-evee-void">Evee S1</strong> vs. <strong class="text-evee-void bg-[#B4D657]/45 px-1 rounded">Evee S1 Air</strong>—switch any model to inspect speed, range, motor, warranty, and variant pricing.
+                </p>
+            </div>
+
+            <!-- Selectors -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-10 max-w-4xl">
+                <div class="glass-panel p-4 rounded-2xl">
+                    <label for="cmp-select-1" class="block font-mono text-[10px] font-bold uppercase tracking-widest text-[#6B8A12] mb-1.5">
+                        Model Slot A
+                    </label>
+                    <select id="cmp-select-1" class="w-full bg-white border border-black/15 rounded-xl px-4 py-3 font-display font-bold text-evee-void focus:outline-none focus:border-[#8BA838]">
+                    </select>
+                </div>
+                <div class="glass-panel p-4 rounded-2xl">
+                    <label for="cmp-select-2" class="block font-mono text-[10px] font-bold uppercase tracking-widest text-[#6B8A12] mb-1.5">
+                        Model Slot B
+                    </label>
+                    <select id="cmp-select-2" class="w-full bg-white border border-black/15 rounded-xl px-4 py-3 font-display font-bold text-evee-void focus:outline-none focus:border-[#8BA838]">
+                    </select>
+                </div>
+            </div>
+
+            <div id="cmp-cards" class="grid grid-cols-1 lg:grid-cols-2 gap-8"></div>
+        </div>
+    </section>
+
+    <!-- Savings & Monthly Installment (EMI) Planner -->
+    <section id="calculator" class="py-20 lg:py-28 max-w-[1320px] mx-auto px-4 sm:px-8 reveal">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-5 space-y-5">
+                <span class="font-mono text-xs font-extrabold uppercase tracking-widest text-[#6B8A12] bg-[#B4D657]/35 px-2.5 py-1 rounded-full inline-block">
+                    03 / Smart Economics
+                </span>
+                <h2 class="font-display text-3xl sm:text-5xl font-extrabold tracking-[-0.02em] text-evee-void leading-tight">
+                    Cut petrol spend. Plan monthly EMI.
+                </h2>
+                <p class="text-neutral-600 text-sm sm:text-base leading-relaxed">
+                    Every kilometre on Evee costs a fraction of petrol while keeping maintenance minimal. Slide your commute or switch to the installment planner.
+                </p>
+                <div class="pt-2 space-y-2.5 text-xs font-mono text-neutral-700 font-medium">
+                    <div class="flex items-center gap-2.5">
+                        <i class="ph-fill ph-check-circle text-[#779B18] text-base"></i>
+                        <span>Plug into standard 220V home socket</span>
+                    </div>
+                    <div class="flex items-center gap-2.5">
+                        <i class="ph-fill ph-check-circle text-[#779B18] text-base"></i>
+                        <span>Zero engine oil, spark plug, or filter costs</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-7">
+                <div class="glass-panel rounded-[32px] p-6 sm:p-9 shadow-glass">
+                    <!-- Mode Switcher -->
+                    <div class="flex gap-2 p-1.5 bg-black/[0.05] rounded-2xl border border-black/10 mb-7">
+                        <button id="tab-savings" onclick="setCalcMode('savings')" class="flex-1 py-2.5 px-4 rounded-xl font-display font-bold text-xs sm:text-sm bg-[#B4D657] text-evee-void transition">
+                            Petrol vs. EV Savings
+                        </button>
+                        <button id="tab-installment" onclick="setCalcMode('installment')" class="flex-1 py-2.5 px-4 rounded-xl font-display font-bold text-xs sm:text-sm text-neutral-600 hover:text-evee-void transition">
+                            Installment (EMI) Planner
+                        </button>
+                    </div>
+
+                    <!-- Savings Mode -->
+                    <div id="mode-savings">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-7">
+                            <div class="bg-white p-4 rounded-2xl border border-black/10">
+                                <div class="flex justify-between items-center mb-3">
+                                    <label for="km-slider" class="font-mono text-[11px] font-bold uppercase text-neutral-500">Daily Commute</label>
+                                    <span id="km-readout" class="font-mono text-lg font-extrabold text-[#5E7C0B]">40 KM</span>
+                                </div>
+                                <input type="range" id="km-slider" min="10" max="120" value="40" step="5" class="w-full">
+                            </div>
+
+                            <div class="bg-white p-4 rounded-2xl border border-black/10">
+                                <div class="flex justify-between items-center mb-3">
+                                    <label for="petrol-slider" class="font-mono text-[11px] font-bold uppercase text-neutral-500">Petrol / Litre</label>
+                                    <span id="petrol-readout" class="font-mono text-lg font-extrabold text-evee-void">Rs. 265</span>
+                                </div>
+                                <input type="range" id="petrol-slider" min="200" max="350" value="265" step="5" class="w-full">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
+                            <div class="p-4 rounded-2xl bg-white border border-black/10">
+                                <span class="text-xs text-neutral-500 block">Monthly Petrol</span>
+                                <span id="out-monthly-petrol" class="font-mono text-xl font-extrabold text-evee-void mt-1 block">Rs. 7,067</span>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-white border border-black/10">
+                                <span class="text-xs text-neutral-500 block">Monthly Evee</span>
+                                <span id="out-monthly-ev" class="font-mono text-xl font-extrabold text-evee-void mt-1 block">Rs. 1,320</span>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-[#B4D657] text-evee-void shadow-neonLimeSm border border-[#8BA838]/40">
+                                <span class="text-[11px] font-mono font-extrabold uppercase block">Yearly Savings</span>
+                                <span id="out-yearly-save" class="font-mono text-2xl font-extrabold mt-1 block">Rs. 68,960</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- EMI Mode -->
+                    <div id="mode-installment" class="hidden">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-7">
+                            <div class="bg-white p-4 rounded-2xl border border-black/10">
+                                <label for="emi-vehicle" class="block font-mono text-[11px] font-bold uppercase text-neutral-500 mb-2">Select Model</label>
+                                <select id="emi-vehicle" class="w-full bg-white border border-black/15 rounded-xl px-3.5 py-2.5 font-display font-bold text-sm text-evee-void">
+                                    <option value="209000">Evee S1 Graphene (Rs. 209,000)</option>
+                                    <option value="275000">Evee S1 Air Graphene (Rs. 275,000)</option>
+                                    <option value="319900">Evee S1 Air Lithium (Rs. 319,900)</option>
+                                    <option value="179000">Evee GEN-Z (Rs. 179,000)</option>
+                                    <option value="215000">Evee GEN-Z Pro (Rs. 215,000)</option>
+                                    <option value="259000">Evee LX (Rs. 259,000)</option>
+                                </select>
+                            </div>
+
+                            <div class="bg-white p-4 rounded-2xl border border-black/10">
+                                <div class="flex justify-between items-center mb-2">
+                                    <label for="emi-tenure" class="font-mono text-[11px] font-bold uppercase text-neutral-500">Tenure</label>
+                                    <span id="emi-tenure-label" class="font-mono text-base font-extrabold text-[#5E7C0B]">12 Months</span>
+                                </div>
+                                <input type="range" id="emi-tenure" min="6" max="24" value="12" step="6" class="w-full">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
+                            <div class="p-4 rounded-2xl bg-white border border-black/10">
+                                <span class="text-xs text-neutral-500 block">Down Payment (30%)</span>
+                                <span id="emi-out-down" class="font-mono text-lg font-extrabold text-evee-void mt-1 block">Rs. 62,700</span>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-white border border-black/10">
+                                <span class="text-xs text-neutral-500 block">Remaining Balance</span>
+                                <span id="emi-out-bal" class="font-mono text-lg font-extrabold text-evee-void mt-1 block">Rs. 146,300</span>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-[#B4D657] text-evee-void shadow-neonLimeSm border border-[#8BA838]/40">
+                                <span class="text-[11px] font-mono font-extrabold uppercase block">Est. Monthly</span>
+                                <span id="emi-out-monthly" class="font-mono text-2xl font-extrabold mt-1 block">Rs. 12,192</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4 border-t border-black/10">
+                        <span class="text-xs text-neutral-500">Estimates for planning. Contact sales for exact plan terms.</span>
+                        <button onclick="openBookingModal('Savings / EMI Quote')" class="w-full sm:w-auto bg-[#B4D657] hover:bg-[#C9EB6B] text-evee-void font-display font-extrabold text-xs sm:text-sm px-6 py-3 rounded-full transition">
+                            Request Quote
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Engineering & Why Evee Section -->
+    <section id="engineering" class="py-20 lg:py-28 border-t border-black/10 bg-white/60 reveal">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-8">
+            <div class="mb-12">
+                <span class="font-mono text-xs font-extrabold uppercase tracking-widest text-[#6B8A12] bg-[#B4D657]/35 px-2.5 py-1 rounded-full inline-block mb-2">
+                    04 / Core Architecture
+                </span>
+                <h2 class="font-display text-3xl sm:text-5xl font-extrabold tracking-[-0.02em] text-evee-void">
+                    Engineering & Why Evee
+                </h2>
+            </div>
+
+            <!-- Hardware Showcase -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+                <div class="group relative h-80 sm:h-[370px] rounded-[28px] overflow-hidden glass-panel">
+                    <img src="https://evee.pk/wp-content/uploads/2024/02/Chasis.jpg"
+                         onerror="this.onerror=null; this.src='https://placehold.co/800x555/FFFFFF/0B0F0C?text=Durable+Chassis';"
+                         alt="Durable Chassis"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-evee-void/90 via-evee-void/30 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-7 sm:p-8">
+                        <span class="inline-block px-3 py-1 rounded-full bg-[#B4D657] text-evee-void font-mono text-[10px] font-extrabold uppercase mb-3">
+                            Frame Integrity
+                        </span>
+                        <h3 class="font-display text-2xl sm:text-3xl font-extrabold text-white">Durable Chassis</h3>
+                        <p class="text-neutral-200 text-sm mt-1.5 max-w-md">Reinforced chassis built for stability, rider confidence, and rough urban roads.</p>
+                    </div>
+                </div>
+
+                <div class="group relative h-80 sm:h-[370px] rounded-[28px] overflow-hidden glass-panel">
+                    <img src="https://evee.pk/wp-content/uploads/2024/02/Motor.jpg"
+                         onerror="this.onerror=null; this.src='https://placehold.co/800x555/FFFFFF/0B0F0C?text=Powerful+Electric+Motor';"
+                         alt="Powerful Electric Motor"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-evee-void/90 via-evee-void/30 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-7 sm:p-8">
+                        <span class="inline-block px-3 py-1 rounded-full bg-[#B4D657] text-evee-void font-mono text-[10px] font-extrabold uppercase mb-3">
+                            Electric Drive
+                        </span>
+                        <h3 class="font-display text-2xl sm:text-3xl font-extrabold text-white">Powerful Electric Motor</h3>
+                        <p class="text-neutral-200 text-sm mt-1.5 max-w-md">High-efficiency hub motors up to 2200W for smooth acceleration and quiet rides.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3 Pillars + Round Emblem -->
+            <div class="glass-panel rounded-[32px] p-7 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-8 space-y-6">
+                    <p class="text-neutral-700 text-base sm:text-lg leading-relaxed">
+                        Our high-quality, affordable rides empower you to cut daily fuel expenses and reduce emissions while riding in comfort.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        <div class="p-5 rounded-2xl bg-white border border-black/10 hover:border-[#8BA838] transition">
+                            <i class="ph-duotone ph-medal text-3xl text-[#779B18] mb-3 block"></i>
+                            <h4 class="font-display font-extrabold text-lg text-evee-void">Quality</h4>
+                            <p class="text-xs text-neutral-600 mt-1">Reliable build quality engineered for daily commuting.</p>
+                        </div>
+                        <div class="p-5 rounded-2xl bg-white border border-black/10 hover:border-[#8BA838] transition">
+                            <i class="ph-duotone ph-shield-check text-3xl text-[#779B18] mb-3 block"></i>
+                            <h4 class="font-display font-extrabold text-lg text-evee-void">Warranty</h4>
+                            <p class="text-xs text-neutral-600 mt-1">Up to 24 months peace-of-mind coverage.</p>
+                        </div>
+                        <div class="p-5 rounded-2xl bg-white border border-black/10 hover:border-[#8BA838] transition">
+                            <i class="ph-duotone ph-wrench text-3xl text-[#779B18] mb-3 block"></i>
+                            <h4 class="font-display font-extrabold text-lg text-evee-void">Service</h4>
+                            <p class="text-xs text-neutral-600 mt-1">Door-to-door support and nationwide dealerships.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-4 flex justify-center">
+                    <div class="w-52 h-52 sm:w-60 sm:h-60 rounded-full bg-white border border-[#8BA838]/40 flex items-center justify-center p-6 shadow-neonLimeSm">
+                        <img src="https://evee.pk/wp-content/uploads/2024/02/evee-logo_round-500x494.png"
+                             onerror="this.onerror=null; this.src='https://placehold.co/220x220/FFFFFF/0B0F0C?text=EVEE';"
+                             alt="Evee Logo" class="w-full h-full object-contain">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EV Journal Section -->
+    <section id="journal" class="py-20 lg:py-28 max-w-[1320px] mx-auto px-4 sm:px-8 reveal">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
+            <div>
+                <span class="font-mono text-xs font-extrabold uppercase tracking-widest text-[#6B8A12] bg-[#B4D657]/35 px-2.5 py-1 rounded-full inline-block mb-2">
+                    05 / Editorial Feed
+                </span>
+                <h2 class="font-display text-3xl sm:text-5xl font-extrabold tracking-[-0.02em] text-evee-void">
+                    EV Journal & Guides
+                </h2>
+            </div>
+            <a href="https://evee.pk/why-electric-scooters-in-pakistan-are-not-a-trend-but-a-necessity/" target="_blank" class="font-mono text-xs font-extrabold uppercase tracking-wider text-evee-void underline decoration-[#B4D657] decoration-2 hover:opacity-75 inline-flex items-center gap-1">
+                <span>View Source</span>
+                <i class="ph-bold ph-arrow-up-right"></i>
+            </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <article class="glass-panel rounded-[26px] overflow-hidden flex flex-col justify-between group">
+                <div>
+                    <div class="h-52 overflow-hidden bg-white">
+                        <img src="https://evee.pk/wp-content/uploads/2026/01/Inside-960x750.png"
+                             onerror="this.onerror=null; this.src='https://placehold.co/600x450/FFFFFF/0B0F0C?text=EVEE+Journal';"
+                             alt="Why Electric Scooters in Pakistan Are Not a Trend, But a Necessity"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="font-mono text-[11px] text-neutral-500 uppercase mb-2">
+                            Jan 13, 2026 • By Ali • <span class="text-[#5E7C0B] font-bold">97 Likes</span>
+                        </div>
+                        <h3 class="font-display font-extrabold text-xl text-evee-void mb-2">
+                            Why Electric Scooters in Pakistan Are Not a Trend, But a Necessity
+                        </h3>
+                        <p class="text-sm text-neutral-600 line-clamp-3">
+                            Rising fuel prices and urban air quality make electric two-wheelers an essential daily solution across Pakistan.
+                        </p>
+                    </div>
+                </div>
+                <div class="px-6 pb-6">
+                    <button onclick="openGuideModal()" class="font-mono text-xs font-extrabold uppercase tracking-wider text-evee-void underline decoration-[#B4D657] decoration-2 inline-flex items-center gap-1.5">
+                        Read Article <i class="ph-bold ph-arrow-right"></i>
+                    </button>
+                </div>
+            </article>
+
+            <article class="glass-panel rounded-[26px] p-6 flex flex-col justify-between">
+                <div>
+                    <span class="inline-block px-3 py-1 rounded-full bg-[#B4D657]/45 border border-[#8BA838]/40 text-evee-void font-mono text-[10px] font-extrabold uppercase mb-5">
+                        Battery Tech
+                    </span>
+                    <h3 class="font-display font-extrabold text-xl text-evee-void mb-3">
+                        Graphene, Sodium-Ion & Lithium Guide
+                    </h3>
+                    <p class="text-sm text-neutral-600 leading-relaxed">
+                        Compare battery options across the Evee lineup to match your range target, charging habits, and budget.
+                    </p>
+                </div>
+                <div class="pt-6 mt-6 border-t border-black/10">
+                    <a href="#compare" class="font-mono text-xs font-extrabold uppercase tracking-wider text-evee-void underline decoration-[#B4D657] decoration-2 inline-flex items-center gap-1.5">
+                        Compare Models <i class="ph-bold ph-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+            <article class="glass-panel rounded-[26px] p-6 flex flex-col justify-between">
+                <div>
+                    <span class="inline-block px-3 py-1 rounded-full bg-black/10 text-evee-void font-mono text-[10px] font-extrabold uppercase mb-5">
+                        Nationwide Network
+                    </span>
+                    <h3 class="font-display font-extrabold text-xl text-evee-void mb-3">
+                        Showrooms & Service Centers
+                    </h3>
+                    <p class="text-sm text-neutral-600 leading-relaxed">
+                        Schedule test rides, maintenance, and warranty support at authorized Evee locations across Pakistan.
+                    </p>
+                </div>
+                <div class="pt-6 mt-6 border-t border-black/10">
+                    <a href="https://evee.pk/store-locator/" target="_blank" class="font-mono text-xs font-extrabold uppercase tracking-wider text-evee-void underline decoration-[#B4D657] decoration-2 inline-flex items-center gap-1.5">
+                        Find a Store <i class="ph-bold ph-arrow-up-right"></i>
+                    </a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- High-Impact #B4D657 Callout Banner -->
+    <section class="py-12 max-w-[1320px] mx-auto px-4 sm:px-8 reveal">
+        <div class="rounded-[34px] bg-gradient-to-br from-[#B4D657] via-[#C1E264] to-[#98B93D] text-evee-void p-8 sm:p-12 lg:p-14 shadow-neonLime border border-[#8BA838]/40 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-6 space-y-5">
+                <span class="font-mono text-xs font-extrabold uppercase tracking-widest block">
+                    Sab Ki Apni Ride!
+                </span>
+                <h2 class="font-display text-3xl sm:text-5xl font-extrabold tracking-[-0.02em] leading-tight">
+                    Ride into the future.
+                </h2>
+                <p class="text-evee-void/85 text-sm sm:text-base max-w-lg font-medium">
+                    Modern styling, waterproof brushless hub motors, and up to 24 months warranty built for daily Pakistan roads.
+                </p>
+                <div class="pt-1">
+                    <button onclick="openBookingModal('Ride Into The Future')" class="bg-evee-void hover:bg-neutral-900 text-white font-display font-extrabold text-sm px-7 py-4 rounded-full transition inline-flex items-center gap-2 shadow-xl">
+                        <span>Book Your Evee</span>
+                        <i class="ph-bold ph-arrow-right text-[#B4D657]"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="lg:col-span-6 flex justify-center">
+                <img src="https://evee.pk/wp-content/uploads/2025/01/Footer-png.webp"
+                     onerror="this.onerror=null; this.src='https://evee.pk/wp-content/uploads/2026/06/Evee-LX-jpeg.webp';"
+                     alt="Evee Electric Lineup" class="w-full max-w-lg h-auto object-contain drop-shadow-2xl">
+            </div>
+        </div>
+    </section>
+
+    <!-- Light Footer -->
+    <footer class="bg-white/90 border-t border-black/10 pt-16 pb-10 mt-12">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-black/10">
+                <div class="lg:col-span-4 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <img src="https://evee.pk/wp-content/uploads/2024/02/evee-logo_round-500x494.png"
+                             onerror="this.onerror=null; this.src='https://placehold.co/52x52/B4D657/0B0F0C?text=E';"
+                             alt="Evee Logo" class="w-11 h-11 object-contain">
+                        <div>
+                            <span class="font-display font-extrabold text-lg text-evee-void block">EVEE ELECTRIC</span>
+                            <span class="font-mono text-xs font-bold text-[#6B8A12]">Sab Ki Apni Ride!</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-neutral-600 leading-relaxed">
+                        Pakistan electric two-wheeler and three-wheeler manufacturer delivering eco-friendly, economical mobility.
+                    </p>
+                    <div class="flex items-center gap-2.5 pt-1">
+                        <a href="https://www.facebook.com/eveeelectric" target="_blank" aria-label="Facebook" class="w-9 h-9 rounded-full bg-black/[0.06] text-evee-void hover:bg-[#B4D657] flex items-center justify-center transition text-sm">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/evee_electric" target="_blank" aria-label="Instagram" class="w-9 h-9 rounded-full bg-black/[0.06] text-evee-void hover:bg-[#B4D657] flex items-center justify-center transition text-sm">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@evee_electric_official" target="_blank" aria-label="TikTok" class="w-9 h-9 rounded-full bg-black/[0.06] text-evee-void hover:bg-[#B4D657] flex items-center justify-center transition text-sm">
+                            <i class="fa-brands fa-tiktok"></i>
+                        </a>
+                        <a href="https://www.youtube.com/@Evee.electric" target="_blank" aria-label="YouTube" class="w-9 h-9 rounded-full bg-black/[0.06] text-evee-void hover:bg-[#B4D657] flex items-center justify-center transition text-sm">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/company/eveeelectric/" target="_blank" aria-label="LinkedIn" class="w-9 h-9 rounded-full bg-black/[0.06] text-evee-void hover:bg-[#B4D657] flex items-center justify-center transition text-sm">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-2 space-y-3">
+                    <h4 class="font-mono text-xs font-extrabold uppercase tracking-widest text-[#6B8A12]">Links</h4>
+                    <ul class="space-y-2.5 text-sm text-neutral-700 font-medium">
+                        <li><a href="#models" class="hover:text-evee-void transition">All 8 Models</a></li>
+                        <li><a href="#compare" class="hover:text-evee-void transition">Compare</a></li>
+                        <li><a href="#calculator" class="hover:text-evee-void transition">Savings & EMI</a></li>
+                        <li><a href="https://evee.pk/service-centers/" target="_blank" class="hover:text-evee-void transition">Service Centers</a></li>
+                        <li><a href="https://evee.pk/store-locator/" target="_blank" class="hover:text-evee-void transition">Store Locator</a></li>
+                    </ul>
+                </div>
+
+                <div class="lg:col-span-3 space-y-3">
+                    <h4 class="font-mono text-xs font-extrabold uppercase tracking-widest text-[#6B8A12]">Contact</h4>
+                    <ul class="space-y-3 text-sm text-neutral-700">
+                        <li>
+                            <span class="font-mono text-[10px] text-neutral-400 block">Email</span>
+                            <a href="mailto:sales@evee.pk" class="font-semibold hover:text-evee-void transition">sales@evee.pk</a>
+                        </li>
+                        <li>
+                            <span class="font-mono text-[10px] text-neutral-400 block">Sales Inquiry</span>
+                            <a href="tel:+923252292290" class="font-mono font-extrabold text-evee-void transition">+92 325 2292290</a>
+                        </li>
+                        <li>
+                            <span class="font-mono text-[10px] text-neutral-400 block">Helpline (Mon–Sat, 9 AM–8 PM)</span>
+                            <a href="tel:+924232300720" class="font-mono font-extrabold text-evee-void transition">+92 42 32300720</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="lg:col-span-3 space-y-3">
+                    <h4 class="font-mono text-xs font-extrabold uppercase tracking-widest text-[#6B8A12]">Manufacturing Unit</h4>
+                    <p class="text-sm text-neutral-700 leading-relaxed">
+                        19-KM, Baghdadi Street, Off Multan Road, Lahore, Punjab, Pakistan
+                    </p>
+                    <a href="https://evee.pk/contact/" target="_blank" class="inline-flex items-center gap-1 font-mono text-xs font-extrabold text-evee-void underline decoration-[#B4D657] decoration-2">
+                        Contact Page <i class="ph-bold ph-arrow-up-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-xs text-neutral-500">
+                <p>© 2026 Evee Electric Pakistan • Revolutionizing Transport.</p>
+                <a href="#hero" class="text-evee-void font-bold hover:underline">Back to Top ↑</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.link/hyc5fh" target="_blank" aria-label="WhatsApp" class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-[#B4D657] hover:bg-[#C9EB6B] text-evee-void shadow-neonLime flex items-center justify-center text-2xl transition-transform hover:scale-110">
+        <i class="ph-fill ph-whatsapp-logo"></i>
+    </a>
+
+    <!-- Reservation Modal -->
+    <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/50 backdrop-blur-xs">
+        <div class="glass-panel rounded-[28px] max-w-lg w-full p-6 sm:p-8 relative shadow-glass">
+            <button onclick="closeBookingModal()" aria-label="Close" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-black/10 hover:bg-black/15 flex items-center justify-center text-evee-void">
+                <i class="ph-bold ph-x"></i>
+            </button>
+
+            <span class="inline-block px-3 py-1 rounded-full bg-[#B4D657] text-evee-void font-mono text-[10px] font-extrabold uppercase mb-2">
+                Instant Booking
+            </span>
+            <h3 class="font-display text-2xl font-extrabold text-evee-void">Book Your Evee Ride</h3>
+            <p class="text-sm text-neutral-600 mt-1 mb-5">Request a test ride or booking inquiry (+92 325 2292290).</p>
+
+            <form id="booking-form" class="space-y-4">
+                <div>
+                    <label class="block font-mono text-[10px] font-bold uppercase text-neutral-500 mb-1">Model</label>
+                    <select id="booking-model-select" class="w-full bg-white border border-black/15 rounded-xl px-4 py-3 font-display font-bold text-evee-void">
+                    </select>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block font-mono text-[10px] font-bold uppercase text-neutral-500 mb-1">Full Name *</label>
+                        <input type="text" id="booking-name" required placeholder="e.g. Bilal Ahmed" class="w-full bg-white border border-black/15 rounded-xl px-4 py-3 text-sm text-evee-void">
+                    </div>
+                    <div>
+                        <label class="block font-mono text-[10px] font-bold uppercase text-neutral-500 mb-1">Phone / WhatsApp *</label>
+                        <input type="tel" id="booking-phone" required placeholder="03XX-XXXXXXX" class="w-full bg-white border border-black/15 rounded-xl px-4 py-3 text-sm text-evee-void">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block font-mono text-[10px] font-bold uppercase text-neutral-500 mb-1">City *</label>
+                    <select id="booking-city" class="w-full bg-white border border-black/15 rounded-xl px-4 py-3 text-sm font-semibold text-evee-void">
+                        <option value="Karachi">Karachi</option>
+                        <option value="Lahore">Lahore</option>
+                        <option value="Islamabad / Rawalpindi">Islamabad / Rawalpindi</option>
+                        <option value="Faisalabad">Faisalabad</option>
+                        <option value="Multan">Multan</option>
+                        <option value="Peshawar">Peshawar</option>
+                        <option value="Sialkot / Gujranwala">Sialkot / Gujranwala</option>
+                        <option value="Other City">Other City</option>
+                    </select>
+                </div>
+
+                <div id="booking-status" class="hidden p-4 rounded-2xl bg-[#B4D657]/30 border border-[#8BA838]/50 text-evee-void text-sm">
+                </div>
+
+                <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                    <button type="submit" class="flex-1 bg-[#B4D657] hover:bg-[#C9EB6B] text-evee-void font-display font-extrabold py-3.5 rounded-full text-sm transition">
+                        Confirm Request
+                    </button>
+                    <a href="https://wa.link/hyc5fh" target="_blank" class="flex-1 bg-evee-void hover:bg-neutral-800 text-white font-display font-bold py-3.5 rounded-full text-sm transition flex items-center justify-center gap-2">
+                        <i class="ph-fill ph-whatsapp-logo text-lg text-[#B4D657]"></i> WhatsApp
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Article Modal -->
+    <div id="guide-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/50 backdrop-blur-xs">
+        <div class="glass-panel rounded-[28px] max-w-2xl w-full p-6 sm:p-8 relative shadow-glass max-h-[85vh] overflow-y-auto">
+            <button onclick="closeGuideModal()" aria-label="Close" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-black/10 hover:bg-black/15 flex items-center justify-center text-evee-void">
+                <i class="ph-bold ph-x"></i>
+            </button>
+            <span class="font-mono text-xs font-extrabold uppercase text-[#6B8A12]">January 13, 2026 • By Ali</span>
+            <h3 class="font-display text-2xl sm:text-3xl font-extrabold text-evee-void mt-2 mb-4">
+                Why Electric Scooters in Pakistan Are Not a Trend, But a Necessity
+            </h3>
+            <div class="space-y-4 text-neutral-700 text-sm sm:text-base leading-relaxed">
+                <p>
+                    Across Pakistan's growing cities, rising fuel prices and air quality challenges have turned electric scooters into an everyday necessity.
+                </p>
+                <p>
+                    <strong class="text-evee-void">Lower Running Costs:</strong> Electric scooters replace recurring petrol and engine-oil bills with affordable home socket charging.
+                </p>
+                <p>
+                    <strong class="text-evee-void">Flexible Battery Choices:</strong> Graphene, Sodium-ion, and Lithium options offer up to 120 KM range tailored to different budgets and commutes.
+                </p>
+                <p>
+                    <strong class="text-evee-void">Broader Accessibility:</strong> Automatic riding and models like the 3-wheel <em>Evee S1 3W</em> open independent transport to more riders.
+                </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-black/10 flex justify-between items-center">
+                <a href="https://evee.pk/why-electric-scooters-in-pakistan-are-not-a-trend-but-a-necessity/" target="_blank" class="font-mono text-xs font-extrabold text-evee-void underline decoration-[#B4D657] decoration-2">
+                    Read on evee.pk ↗
+                </a>
+                <button onclick="closeGuideModal(); openBookingModal('Evee S1');" class="bg-[#B4D657] hover:bg-[#C9EB6B] text-evee-void font-display font-extrabold px-5 py-2.5 rounded-full text-xs">
+                    Book Test Ride
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Complete 8-Model Catalog
+        const fleet = [
+            {
+                id: 'evee-s1',
+                name: 'Evee S1',
+                group: 'flagship',
+                tag: 'Popular',
+                image: 'https://evee.pk/wp-content/uploads/2024/12/Untitled-37-jpeg.webp',
+                url: 'https://evee.pk/product/evee-s1/',
+                speed: '50 KM/hr',
+                range: '80 KM',
+                motor: '1500W',
+                battery: 'Graphene, Sodium-ion or Lithium',
+                warranty: '24 Months',
+                charging: '7 Hours',
+                price: 'Rs. 209,000',
+                swatches: ['#111827', '#F9FAFB', '#B4D657'],
+                variants: ['Graphene: Rs. 209,000', 'Sodium-ion: Rs. 255,000', 'Lithium: Rs. 275,000']
+            },
+            {
+                id: 'evee-s1-air',
+                name: 'Evee S1 Air',
+                group: 'flagship',
+                tag: 'High Output',
+                image: 'https://evee.pk/wp-content/uploads/2025/06/Untitled-2-4-jpeg.webp',
+                url: 'https://evee.pk/product/evee-s1-air/',
+                speed: '65 KM/hr',
+                range: '90 KM',
+                motor: '2200W',
+                battery: 'Graphene or Lithium',
+                warranty: '24 Months',
+                charging: '5 Hours',
+                price: 'Rs. 275,000',
+                swatches: ['#111827', '#E5E7EB', '#B4D657'],
+                variants: ['Graphene: Rs. 275,000', 'Lithium: Rs. 319,900']
+            },
+            {
+                id: 'evee-s1-3w',
+                name: 'Evee S1 3W',
+                group: 'special',
+                tag: '3-Wheeler',
+                image: 'https://evee.pk/wp-content/uploads/2026/06/Evee-S1-3W-jpeg.webp',
+                url: 'https://evee.pk/product/evee-s1-3w/',
+                speed: '45 KM/hr',
+                range: '85 KM',
+                motor: '1500W',
+                battery: 'Graphene / Lithium',
+                warranty: '24 Months',
+                charging: '6–7 Hours',
+                price: 'Request Quote',
+                swatches: ['#1F2937', '#EF4444', '#F9FAFB'],
+                variants: ['Three-Wheel Stability', 'Reverse Assist']
+            },
+            {
+                id: 'evee-gen-z',
+                name: 'Evee GEN-Z',
+                group: 'youth',
+                tag: 'Urban',
+                image: 'https://evee.pk/wp-content/uploads/2024/02/Untitled-3-3-jpeg.webp',
+                url: 'https://evee.pk/product/evee-gen-z/',
+                speed: '45 KM/hr',
+                range: '75 KM',
+                motor: '1200W',
+                battery: 'Graphene',
+                warranty: '24 Months',
+                charging: '6–7 Hours',
+                price: 'Rs. 179,000',
+                swatches: ['#3B82F6', '#F9FAFB', '#111827'],
+                variants: ['Graphene Pack', 'City Agile Chassis']
+            },
+            {
+                id: 'evee-gen-z-pro',
+                name: 'Evee GEN-Z Pro',
+                group: 'youth',
+                tag: '100 KM Range',
+                image: 'https://evee.pk/wp-content/uploads/2025/08/Untitled-4-jpeg.webp',
+                url: 'https://evee.pk/product/evee-gen-z-pro/',
+                speed: '55 KM/hr',
+                range: '100 KM',
+                motor: '1500W',
+                battery: 'Graphene / Lithium',
+                warranty: '24 Months',
+                charging: '5–6 Hours',
+                price: 'Rs. 215,000',
+                swatches: ['#B4D657', '#111827', '#E5E7EB'],
+                variants: ['Up to 100 KM Range', 'Digital Display']
+            },
+            {
+                id: 'evee-sqube',
+                name: 'Evee SQUBE',
+                group: 'youth',
+                tag: 'Compact',
+                image: 'https://evee.pk/wp-content/uploads/2026/03/Evee-2-jpeg.webp',
+                url: 'https://evee.pk/product/evee-sqube/',
+                speed: '45 KM/hr',
+                range: '70 KM',
+                motor: '1000W',
+                battery: 'Graphene',
+                warranty: '24 Months',
+                charging: '6 Hours',
+                price: 'Rs. 149,000',
+                swatches: ['#F59E0B', '#111827', '#F9FAFB'],
+                variants: ['Compact Commuter', 'Easy Home Charge']
+            },
+            {
+                id: 'evee-lx',
+                name: 'Evee LX',
+                group: 'special',
+                tag: '120 KM Max',
+                image: 'https://evee.pk/wp-content/uploads/2026/06/Evee-LX-jpeg.webp',
+                url: 'https://evee.pk/product/evee-lx/',
+                speed: '60 KM/hr',
+                range: '120 KM',
+                motor: '2000W',
+                battery: 'Lithium / Graphene',
+                warranty: '24 Months',
+                charging: '5 Hours',
+                price: 'Rs. 259,000',
+                swatches: ['#111827', '#B4D657', '#9CA3AF'],
+                variants: ['Up to 120 KM Range', 'Extended Comfort']
+            },
+            {
+                id: 'evee-mito',
+                name: 'Evee Mito+',
+                group: 'special',
+                tag: 'Sport',
+                image: 'https://evee.pk/wp-content/uploads/2026/02/EVEE-Mito-jpeg.webp',
+                url: 'https://evee.pk/product/evee-mito/',
+                speed: '55 KM/hr',
+                range: '95 KM',
+                motor: '1800W',
+                battery: 'Graphene / Lithium',
+                warranty: '24 Months',
+                charging: '5–6 Hours',
+                price: 'Rs. 235,000',
+                swatches: ['#F43F5E', '#111827', '#F9FAFB'],
+                variants: ['Sport Styling', 'Disc Brake Setup']
+            }
+        ];
+
+        // Hero Pod Switcher
+        const heroPods = {
+            air: {
+                name: 'Evee S1 Air',
+                label: 'Evee S1 Air • 2200W',
+                speed: '65 KM/hr',
+                range: '90 KM',
+                charge: '5 Hours',
+                price: 'Rs. 275,000',
+                img: 'https://evee.pk/wp-content/uploads/2025/06/Untitled-2-4-jpeg.webp'
+            },
+            lx: {
+                name: 'Evee LX',
+                label: 'Evee LX • 2000W Long Range',
+                speed: '60 KM/hr',
+                range: '120 KM',
+                charge: '5 Hours',
+                price: 'Rs. 259,000',
+                img: 'https://evee.pk/wp-content/uploads/2026/06/Evee-LX-jpeg.webp'
+            },
+            s1: {
+                name: 'Evee S1',
+                label: 'Evee S1 • 1500W Everyday',
+                speed: '50 KM/hr',
+                range: '80 KM',
+                charge: '7 Hours',
+                price: 'Rs. 209,000',
+                img: 'https://evee.pk/wp-content/uploads/2024/12/Untitled-37-jpeg.webp'
+            }
+        };
+
+        function switchHeroPod(key) {
+            const p = heroPods[key];
+            if (!p) return;
+            document.getElementById('hero-pod-label').textContent = p.label;
+            document.getElementById('hero-pod-speed').textContent = p.speed;
+            document.getElementById('hero-pod-range').textContent = p.range;
+            document.getElementById('hero-pod-charge').textContent = p.charge;
+            document.getElementById('hero-pod-price').textContent = p.price;
+            const img = document.getElementById('hero-pod-img');
+            img.src = p.img;
+            img.alt = p.name;
+            document.getElementById('hero-pod-cta').setAttribute('onclick', `openBookingModal('${p.name}')`);
+
+            ['air', 'lx', 's1'].forEach(k => {
+                const btn = document.getElementById(`pod-btn-${k}`);
+                btn.className = k === key
+                    ? 'px-3 py-1 rounded-full font-mono text-xs font-bold bg-[#B4D657] text-evee-void transition'
+                    : 'px-3 py-1 rounded-full font-mono text-xs font-bold text-neutral-600 hover:text-evee-void transition';
+            });
+        }
+
+        // Render Fleet with Interactive 3D Tilt
+        function renderFleet(filter = 'all') {
+            const grid = document.getElementById('fleet-grid');
+            const items = filter === 'all' ? fleet : fleet.filter(m => m.group === filter);
+
+            grid.innerHTML = items.map((m, idx) => `
+                <div class="tilt-card glass-panel rounded-[26px] hover:border-[#8BA838] transition-all duration-300 flex flex-col justify-between overflow-hidden group">
+                    <div>
+                        <div class="p-5 bg-gradient-to-b from-[#B4D657]/15 to-transparent border-b border-black/10">
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="font-mono text-xs font-bold text-neutral-400">0${idx + 1}</span>
+                                <span class="px-2.5 py-0.5 rounded-full bg-[#B4D657]/45 border border-[#8BA838]/40 text-evee-void font-mono text-[10px] font-extrabold uppercase">
+                                    ${m.tag}
+                                </span>
+                            </div>
+                            <div class="h-44 flex items-center justify-center">
+                                <img src="${m.image}"
+                                     onerror="this.onerror=null; this.src='https://placehold.co/400x320/FFFFFF/0B0F0C?text=${encodeURIComponent(m.name)}';"
+                                     alt="${m.name}"
+                                     class="h-full w-auto object-contain group-hover:scale-105 transition-transform duration-500 drop-shadow-[0_14px_20px_rgba(11,15,12,0.14)]">
+                            </div>
+                        </div>
+
+                        <div class="p-5">
+                            <div class="flex items-center justify-between gap-2 mb-3">
+                                <h3 class="font-display text-xl font-extrabold text-evee-void">${m.name}</h3>
+                                <div class="flex items-center gap-1">
+                                    ${m.swatches.map(c => `<span class="w-3 h-3 rounded-full border border-black/25" style="background:${c}"></span>`).join('')}
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-3 gap-2 py-3 border-y border-black/10 text-xs">
+                                <div>
+                                    <span class="font-mono text-[10px] text-neutral-400 block">Speed</span>
+                                    <span class="font-mono font-extrabold text-evee-void">${m.speed}</span>
+                                </div>
+                                <div>
+                                    <span class="font-mono text-[10px] text-neutral-400 block">Range</span>
+                                    <span class="font-mono font-extrabold text-[#5E7C0B] bg-[#B4D657]/35 px-1 rounded">${m.range}</span>
+                                </div>
+                                <div>
+                                    <span class="font-mono text-[10px] text-neutral-400 block">Motor</span>
+                                    <span class="font-mono font-extrabold text-evee-void">${m.motor}</span>
+                                </div>
+                            </div>
+
+                            <div class="pt-3.5">
+                                <span class="font-mono text-[10px] uppercase text-neutral-400 block">Starting From</span>
+                                <span class="font-mono text-xl font-extrabold text-evee-void">${m.price}</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="px-5 pb-5 flex items-center gap-2">
+                        <button onclick="openBookingModal('${m.name}')" class="flex-1 bg-[#B4D657] hover:bg-[#C9EB6B] text-evee-void font-display font-extrabold text-xs py-3 rounded-full transition">
+                            Book Now
+                        </button>
+                        <a href="${m.url}" target="_blank" class="px-4 py-3 rounded-full border border-black/15 hover:border-[#8BA838] text-evee-void font-mono text-xs font-bold transition">
+                            Specs ↗
+                        </a>
+                    </div>
+                </div>
+            `).join('');
+
+            bindTiltCards();
+        }
+
+        function bindTiltCards() {
+            document.querySelectorAll('.tilt-card').forEach(card => {
+                card.addEventListener('mousemove', (e) => {
+                    const rect = card.getBoundingClientRect();
+                    const x = (e.clientX - rect.left) / rect.width - 0.5;
+                    const y = (e.clientY - rect.top) / rect.height - 0.5;
+                    card.style.transform = `perspective(900px) rotateX(${(-y * 5).toFixed(2)}deg) rotateY(${(x * 5).toFixed(2)}deg)`;
+                });
+                card.addEventListener('mouseleave', () => {
+                    card.style.transform = 'perspective(900px) rotateX(0deg) rotateY(0deg)';
+                });
+            });
+        }
+
+        // Filter Buttons
+        document.querySelectorAll('.filter-pill').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-pill').forEach(b => {
+                    b.className = 'filter-pill px-4 py-2 rounded-xl font-mono text-xs font-bold text-neutral-600 hover:text-evee-void transition';
+                });
+                btn.className = 'filter-pill px-4 py-2 rounded-xl font-mono text-xs font-bold bg-[#B4D657] text-evee-void transition';
+                renderFleet(btn.dataset.filter);
+            });
+        });
+
+        // Side-by-Side Comparison
+        const cmpSelect1 = document.getElementById('cmp-select-1');
+        const cmpSelect2 = document.getElementById('cmp-select-2');
+
+        function setupComparison() {
+            fleet.forEach((m, i) => {
+                cmpSelect1.add(new Option(m.name, m.id, i === 0, i === 0));
+                cmpSelect2.add(new Option(m.name, m.id, i === 1, i === 1));
+            });
+            cmpSelect1.addEventListener('change', drawComparison);
+            cmpSelect2.addEventListener('change', drawComparison);
+            drawComparison();
+        }
+
+        function drawComparison() {
+            const a = fleet.find(m => m.id === cmpSelect1.value) || fleet[0];
+            const b = fleet.find(m => m.id === cmpSelect2.value) || fleet[1];
+            const wrap = document.getElementById('cmp-cards');
+
+            wrap.innerHTML = [a, b].map((m, idx) => `
+                <div class="glass-panel rounded-[28px] p-6 sm:p-8 ${idx === 0 ? 'border-[#8BA838]' : ''} flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-4 pb-5 border-b border-black/10">
+                            <div>
+                                <span class="px-2.5 py-0.5 rounded-full ${idx === 0 ? 'bg-[#B4D657] text-evee-void' : 'bg-black/10 text-evee-void'} font-mono text-[10px] font-extrabold uppercase">
+                                    Slot ${idx === 0 ? 'A' : 'B'}
+                                </span>
+                                <h3 class="font-display text-2xl font-extrabold text-evee-void mt-1.5">${m.name}</h3>
+                            </div>
+                            <img src="${m.image}" onerror="this.style.display='none'" alt="${m.name}" class="h-16 w-16 object-contain rounded-xl bg-white p-1.5 border border-black/10">
+                        </div>
+
+                        <div class="divide-y divide-black/10 text-sm">
+                            <div class="py-3.5 flex justify-between">
+                                <span class="text-neutral-500">Top Speed</span>
+                                <span class="font-mono font-extrabold text-evee-void">${m.speed}</span>
+                            </div>
+                            <div class="py-3.5 flex justify-between">
+                                <span class="text-neutral-500">Range / Charge</span>
+                                <span class="font-mono font-extrabold text-[#5E7C0B] bg-[#B4D657]/35 px-2 py-0.5 rounded">${m.range}</span>
+                            </div>
+                            <div class="py-3.5 flex justify-between">
+                                <span class="text-neutral-500">Motor</span>
+                                <span class="font-mono font-extrabold text-evee-void">${m.motor}</span>
+                            </div>
+                            <div class="py-3.5 flex justify-between">
+                                <span class="text-neutral-500">Battery</span>
+                                <span class="font-bold text-evee-void text-right">${m.battery}</span>
+                            </div>
+                            <div class="py-3.5 flex justify-between">
+                                <span class="text-neutral-500">Warranty</span>
+                                <span class="font-mono font-extrabold text-[#5E7C0B]">${m.warranty}</span>
+                            </div>
+                            <div class="py-3.5 flex justify-between">
+                                <span class="text-neutral-500">Charging Time</span>
+                                <span class="font-mono font-extrabold text-evee-void">${m.charging}</span>
+                            </div>
+                            <div class="py-4 flex justify-between items-start">
+                                <span class="text-neutral-500">Pricing & Variants</span>
+                                <div class="text-right font-mono font-extrabold text-evee-void space-y-1">
+                                    ${m.variants.map(v => `<p>${v}</p>`).join('')}
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-5">
+                        <button onclick="openBookingModal('${m.name}')" class="w-full bg-[#B4D657] hover:bg-[#C9EB6B] text-evee-void font-display font-extrabold py-3.5 rounded-full transition">
+                            Reserve ${m.name}
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Calculator Mode Switcher
+        function setCalcMode(mode) {
+            const sPanel = document.getElementById('mode-savings');
+            const iPanel = document.getElementById('mode-installment');
+            const sTab = document.getElementById('tab-savings');
+            const iTab = document.getElementById('tab-installment');
+
+            if (mode === 'savings') {
+                sPanel.classList.remove('hidden');
+                iPanel.classList.add('hidden');
+                sTab.className = 'flex-1 py-2.5 px-4 rounded-xl font-display font-bold text-xs sm:text-sm bg-[#B4D657] text-evee-void transition';
+                iTab.className = 'flex-1 py-2.5 px-4 rounded-xl font-display font-bold text-xs sm:text-sm text-neutral-600 hover:text-evee-void transition';
+            } else {
+                iPanel.classList.remove('hidden');
+                sPanel.classList.add('hidden');
+                iTab.className = 'flex-1 py-2.5 px-4 rounded-xl font-display font-bold text-xs sm:text-sm bg-[#B4D657] text-evee-void transition';
+                sTab.className = 'flex-1 py-2.5 px-4 rounded-xl font-display font-bold text-xs sm:text-sm text-neutral-600 hover:text-evee-void transition';
+                calcInstallment();
+            }
+        }
+
+        // Savings Calculator
+        const kmSlider = document.getElementById('km-slider');
+        const petrolSlider = document.getElementById('petrol-slider');
+
+        function calcSavings() {
+            const km = parseInt(kmSlider.value, 10);
+            const rate = parseInt(petrolSlider.value, 10);
+
+            document.getElementById('km-readout').textContent = `${km} KM`;
+            document.getElementById('petrol-readout').textContent = `Rs. ${rate}`;
+
+            const monthlyKm = km * 30;
+            const monthlyPetrol = Math.round((monthlyKm / 45) * rate);
+            const monthlyEv = Math.round(monthlyKm * 1.1);
+            const yearlySave = Math.max(0, (monthlyPetrol - monthlyEv) * 12);
+
+            document.getElementById('out-monthly-petrol').textContent = `Rs. ${monthlyPetrol.toLocaleString()}`;
+            document.getElementById('out-monthly-ev').textContent = `Rs. ${monthlyEv.toLocaleString()}`;
+            document.getElementById('out-yearly-save').textContent = `Rs. ${yearlySave.toLocaleString()}`;
+        }
+
+        kmSlider.addEventListener('input', calcSavings);
+        petrolSlider.addEventListener('input', calcSavings);
+
+        // Installment Calculator
+        const emiVehicle = document.getElementById('emi-vehicle');
+        const emiTenure = document.getElementById('emi-tenure');
+
+        function calcInstallment() {
+            const price = parseInt(emiVehicle.value, 10);
+            const months = parseInt(emiTenure.value, 10);
+            document.getElementById('emi-tenure-label').textContent = `${months} Months`;
+
+            const down = Math.round(price * 0.30);
+            const bal = price - down;
+            const monthly = Math.round(bal / months);
+
+            document.getElementById('emi-out-down').textContent = `Rs. ${down.toLocaleString()}`;
+            document.getElementById('emi-out-bal').textContent = `Rs. ${bal.toLocaleString()}`;
+            document.getElementById('emi-out-monthly').textContent = `Rs. ${monthly.toLocaleString()}`;
+        }
+
+        emiVehicle.addEventListener('change', calcInstallment);
+        emiTenure.addEventListener('input', calcInstallment);
+
+        // Mobile Drawer
+        const mobileToggle = document.getElementById('mobile-toggle');
+        const mobileDrawer = document.getElementById('mobile-drawer');
+        mobileToggle.addEventListener('click', () => mobileDrawer.classList.toggle('hidden'));
+        document.querySelectorAll('.mobile-nav-link').forEach(el => {
+            el.addEventListener('click', () => mobileDrawer.classList.add('hidden'));
+        });
+
+        // Booking Modal
+        const bookingModal = document.getElementById('booking-modal');
+        const bookingModelSelect = document.getElementById('booking-model-select');
+        const bookingForm = document.getElementById('booking-form');
+        const bookingStatus = document.getElementById('booking-status');
+
+        function initBookingModels() {
+            fleet.forEach(m => bookingModelSelect.add(new Option(`${m.name} (${m.price})`, m.name)));
+            bookingModelSelect.add(new Option('General Inquiry / Test Ride', 'General Inquiry'));
+        }
+
+        function openBookingModal(modelName) {
+            bookingStatus.classList.add('hidden');
+            for (let i = 0; i < bookingModelSelect.options.length; i++) {
+                if (bookingModelSelect.options[i].value === modelName) {
+                    bookingModelSelect.selectedIndex = i;
+                    break;
+                }
+            }
+            bookingModal.classList.remove('hidden');
+            bookingModal.classList.add('flex');
+        }
+
+        function closeBookingModal() {
+            bookingModal.classList.add('hidden');
+            bookingModal.classList.remove('flex');
+        }
+
+        bookingForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('booking-name').value.trim();
+            const phone = document.getElementById('booking-phone').value.trim();
+            const city = document.getElementById('booking-city').value;
+            const model = bookingModelSelect.value;
+
+            bookingStatus.innerHTML = `
+                <strong>Request Confirmed, ${name}.</strong> Our sales team (+92 325 2292290) will reach out on <strong>${phone}</strong> regarding <strong>${model}</strong> in <strong>${city}</strong>.
+            `;
+            bookingStatus.classList.remove('hidden');
+            bookingForm.reset();
+        });
+
+        // Article Modal
+        const guideModal = document.getElementById('guide-modal');
+        function openGuideModal() {
+            guideModal.classList.remove('hidden');
+            guideModal.classList.add('flex');
+        }
+        function closeGuideModal() {
+            guideModal.classList.add('hidden');
+            guideModal.classList.remove('flex');
+        }
+
+        window.addEventListener('click', (e) => {
+            if (e.target === bookingModal) closeBookingModal();
+            if (e.target === guideModal) closeGuideModal();
+        });
+
+        // Scroll Progress & Reveal
+        window.addEventListener('scroll', () => {
+            const scrolled = document.documentElement.scrollTop || document.body.scrollTop;
+            const total = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            document.getElementById('scroll-line').style.width = (total > 0 ? (scrolled / total) * 100 : 0) + '%';
+        });
+
+        function initReveal() {
+            const io = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) entry.target.classList.add('visible');
+                });
+            }, { threshold: 0.1 });
+            document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            renderFleet('all');
+            setupComparison();
+            calcSavings();
+            calcInstallment();
+            initBookingModels();
+            initReveal();
+        });
+    </script>
+</body>
+</html>
