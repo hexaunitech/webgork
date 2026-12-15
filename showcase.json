@@ -1,0 +1,14 @@
+[
+  {
+    "slug": "example-restaurant",
+    "name": "Restaurant Website Demo",
+    "title": "Modern Restaurant Website Concept",
+    "category": "Restaurant",
+    "description": "A restaurant website concept with an elegant menu, food photography, reservation details and quick WhatsApp ordering.",
+    "screenshot": "/showcase-images/example-restaurant.webp",
+    "screenshotAlt": "Preview of the restaurant website demo designed by WebGork",
+    "demoPath": "/demos/example-restaurant/",
+    "features": ["Digital menu", "WhatsApp ordering", "Reservations", "Food gallery"],
+    "technologies": ["HTML", "CSS", "JavaScript"]
+  }
+]
