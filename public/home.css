@@ -43,6 +43,10 @@ header .layout nav ul {
     list-style: none;
 }
 
+.mobile-menu-toggle {
+    display: none;
+}
+
 header .layout nav ul li a {
     text-decoration: none;
     color: #fff;
@@ -1782,50 +1786,138 @@ img {
 
 @media (max-width: 768px) {
 
-    /* Header */
+    /* Compact mobile header with an accessible dropdown menu */
     header {
-        padding: 1.25rem 0;
+        padding: 1rem 0;
     }
 
     header .layout {
-        flex-direction: column;
-        gap: 1.25rem;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1rem;
     }
 
     header .layout img {
-        max-height: 45px;
+        display: block;
+        max-height: 42px;
         width: auto;
     }
 
-    header .layout nav {
-        width: 100%;
-        overflow-x: auto;
-        scrollbar-width: none;
+    .mobile-menu-toggle {
+        display: inline-flex;
+        width: 44px;
+        height: 44px;
+        flex: 0 0 44px;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 5px;
+        padding: 0;
+        border: 1px solid rgba(255,255,255,.22);
+        border-radius: 12px;
+        background: rgba(255,255,255,.07);
+        color: #fff;
+        cursor: pointer;
+        -webkit-tap-highlight-color: transparent;
+        transition: background .2s ease, border-color .2s ease, transform .2s ease;
     }
 
-    header .layout nav::-webkit-scrollbar {
+    .mobile-menu-toggle:hover,
+    .mobile-menu-toggle[aria-expanded="true"] {
+        background: rgba(254,83,2,.18);
+        border-color: rgba(254,83,2,.65);
+    }
+
+    .mobile-menu-toggle:focus-visible {
+        outline: 2px solid #FE5302;
+        outline-offset: 3px;
+    }
+
+    .mobile-menu-toggle span {
+        display: block;
+        width: 19px;
+        height: 2px;
+        border-radius: 2px;
+        background: currentColor;
+        transition: transform .22s ease, opacity .22s ease;
+    }
+
+    .mobile-menu-toggle[aria-expanded="true"] span:first-child {
+        transform: translateY(7px) rotate(45deg);
+    }
+
+    .mobile-menu-toggle[aria-expanded="true"] span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .mobile-menu-toggle[aria-expanded="true"] span:last-child {
+        transform: translateY(-7px) rotate(-45deg);
+    }
+
+    header .layout nav {
         display: none;
+        position: absolute;
+        top: calc(100% - .15rem);
+        right: 5%;
+        z-index: 20;
+        width: min(90%, 22rem);
+        padding: .65rem;
+        border: 1px solid rgba(255,255,255,.12);
+        border-radius: 16px;
+        background: rgba(15,15,15,.96);
+        box-shadow: 0 18px 45px rgba(0,0,0,.35);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+    }
+
+    header .layout nav.is-open {
+        display: block;
+        animation: mobileMenuIn .18s ease-out both;
+    }
+
+    @keyframes mobileMenuIn {
+        from { opacity: 0; transform: translateY(-6px); }
+        to { opacity: 1; transform: translateY(0); }
     }
 
     header .layout nav ul {
-        justify-content: center;
-        gap: 1.25rem;
-        white-space: nowrap;
-        padding: 0.25rem 0;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: .15rem;
+        list-style: none;
     }
 
     header .layout nav ul li a {
-        font-size: 0.85rem;
+        display: block;
+        padding: .8rem .9rem;
+        border-radius: 10px;
+        color: rgba(255,255,255,.9);
+        font-size: .92rem;
+        text-decoration: none;
+        transition: background .2s ease, color .2s ease;
+    }
+
+    header .layout nav ul li a:hover,
+    header .layout nav ul li a:focus-visible {
+        background: rgba(254,83,2,.14);
+        color: #ff9a68;
+        outline: none;
     }
 
     header .layout .cta-button {
         display: none;
     }
 
-    /* Hero */
+    /* Remove viewport-height lock and excess inner spacing on mobile */
     .hero {
-        min-height: 100svh;
-        padding: 10rem 0 5rem;
+        min-height: auto;
+        padding: 7.5rem 0 3rem;
+    }
+
+    .hero .hero-inner {
+        padding: 0;
     }
 
     .hero .layout {
@@ -2068,18 +2160,14 @@ img {
         width: 90%;
     }
 
-    /* Header */
-    header .layout nav ul {
-        gap: 1rem;
+    /* Compact spacing on narrow phones */
+    header {
+        padding: .85rem 0;
     }
 
-    header .layout nav ul li a {
-        font-size: 0.78rem;
-    }
-
-    /* Hero */
     .hero {
-        padding-top: 11rem;
+        padding-top: 7rem;
+        padding-bottom: 2.5rem;
     }
 
     .hero h1 {
