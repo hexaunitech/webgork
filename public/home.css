@@ -2642,3 +2642,15 @@ img {
         padding: 2.75rem 0 3.25rem;
     }
 }
+
+/* =========================================
+   TABLET + MOBILE HEADER FLOW
+   Keep the stacked/wrapped header in document flow so it
+   cannot cover the hero content on smaller screens.
+========================================= */
+@media (max-width: 992px) {
+    header {
+        position: relative;
+        background-color: #0a0a0a;
+    }
+}
