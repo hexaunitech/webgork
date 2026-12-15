@@ -2619,3 +2619,24 @@ img {
 .contact .form-group select:focus,
 .contact .form-group textarea:focus { background: #fff; }
 .contact .form-note { color: #777; }
+
+/* =========================================
+   MOBILE HERO HEIGHT FIX
+   Keep the hero compact below the stacked mobile header.
+========================================= */
+@media (max-width: 768px) {
+    .hero {
+        min-height: auto;
+        padding: 3.25rem 0 3.75rem;
+    }
+
+    .hero .hero-inner {
+        padding: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        padding: 2.75rem 0 3.25rem;
+    }
+}
