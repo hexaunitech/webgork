@@ -179,6 +179,7 @@ header .layout .cta-button a {
     align-items: center;
     justify-content: center;   /* center horizontally */
     text-align: center;        /* center all text */
+    padding: 7rem 0;
 }
 
 .hero .hero-content {
