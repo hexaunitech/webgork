@@ -203,7 +203,8 @@ app.get('/sitemap.xml', (req, res, next) => {
        .filter(blog => fs.existsSync(path.join(BLOGS_DIR, String(blog.slug) + '.html')))
       .map(blog => '<url><loc>' + escapeXml(SITE_URL) + '/blogs/' + encodeURIComponent(blog.slug) + '</loc>' + (blog.dateModified || blog.datePublished ? '<lastmod>' + escapeXml(blog.dateModified || blog.datePublished) + '</lastmod>' : '') + '</url>')
       .join('');
-    res.type('application/xml').send(manualSitemap.replace('</urlset>', blogEntries + '</urlset>'));
+    const portfolioEntry = '<url><loc>' + escapeXml(SITE_URL) + '/portfolio</loc></url>';
+    res.type('application/xml').send(manualSitemap.replace('</urlset>', portfolioEntry + blogEntries + '</urlset>'));
   } catch (error) { next(error); }
 });
 
