@@ -42,5 +42,27 @@
       "Tailwind CSS",
       "JavaScript"
     ]
+  },
+  {
+    "slug": "johnny-jugnu-lahore-v2",
+    "name": "Johnny & Jugnu Lahore — Version 2",
+    "title": "Johnny & Jugnu Lahore — Restaurant Website Concept V2",
+    "category": "Restaurant",
+    "description": "A second restaurant website concept with a bold sauce-inspired hero, category-led menu, interactive cart, WhatsApp ordering, customer stories, and Lahore branch details.",
+    "screenshot": "/showcase-images/johnny-jugnu-lahore-v2.png",
+    "screenshotAlt": "Preview of the Johnny & Jugnu Lahore restaurant website concept version 2 by WebGork",
+    "demoPath": "/demos/johnny-jugnu-lahore-v2/",
+    "features": [
+      "Category-led menu",
+      "Interactive order cart",
+      "WhatsApp checkout",
+      "Lahore branch directory",
+      "Mobile navigation"
+    ],
+    "technologies": [
+      "HTML",
+      "Tailwind CSS",
+      "JavaScript"
+    ]
   }
 ]
