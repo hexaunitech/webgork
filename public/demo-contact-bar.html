@@ -10,7 +10,7 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Inter,-apple-system,sans-serif}
 html,body{width:100%;background:transparent}
-.top-bar{width:100%;background:linear-gradient(90deg,#ff006e,#fb5607,#ffbe0b,#8338ec,#3a86ff,#06d6a0,#ff006e);background-size:400% 400%;animation:bgFlow 15s ease infinite;color:#fff;font-size:12px;padding:6px 32px;display:flex;align-items:center;justify-content:space-between;position:relative;overflow:hidden;box-shadow:0 3px 20px rgba(131,56,236,.5),0 0 50px rgba(255,0,110,.3),inset 0 1px 0 rgba(255,255,255,.2)}
+.top-bar{width:100%;background:linear-gradient(90deg,#ff006e,#fb5607,#ffbe0b,#8338ec,#3a86ff,#06d6a0,#ff006e);background-size:400% 400%;animation:bgFlow 15s ease infinite;color:#fff;font-size:12px;padding:9px 32px;display:flex;align-items:center;justify-content:space-between;position:relative;overflow:hidden;box-shadow:0 3px 20px rgba(131,56,236,.5),0 0 50px rgba(255,0,110,.3),inset 0 1px 0 rgba(255,255,255,.2)}
 @keyframes bgFlow{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
 .top-bar:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.35));pointer-events:none;z-index:1}
 .shine,.shine-2{position:absolute;top:-50%;left:-150%;height:200%;transform:skewX(-20deg);pointer-events:none;z-index:2;filter:blur(1px)}
@@ -39,22 +39,22 @@ html,body{width:100%;background:transparent}
 .bar-cta:hover{transform:translateY(-1px) scale(1.04)}
 .moving-dot{position:absolute;width:6px;height:6px;background:#fff;border-radius:50%;box-shadow:0 0 12px #fff,0 0 24px #00f5a0;top:50%;transform:translateY(-50%);animation:moveDot 6s linear infinite;z-index:3;pointer-events:none}
 @keyframes moveDot{0%{left:0%;opacity:0}10%,90%{opacity:1}100%{left:100%;opacity:0}}
-@media(max-width:1024px){.bar-message span:not(.spark){display:none}.top-bar{padding:6px 18px}}
+@media(max-width:1024px){.bar-message span:not(.spark){display:none}.top-bar{padding:9px 18px}}
 @media(max-width:768px){.bar-message{display:none}.top-bar{justify-content:center;gap:14px}}
-@media(max-width:560px){.top-bar{flex-direction:column;gap:5px;padding:7px 12px}.bar-contact{gap:14px;flex-wrap:wrap;justify-content:center}.bar-contact .divider{display:none}.bar-cta{padding:5px 14px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+@media(max-width:560px){.top-bar{flex-direction:row;gap:10px;padding:9px 12px}.bar-contact{gap:10px;flex-wrap:nowrap;justify-content:center}.bar-contact .divider{display:none}.bar-contact a{font-size:10px}.bar-contact a:last-child{display:none}.bar-cta{padding:5px 11px;font-size:10px}}
+@media(max-width:390px){.top-bar{flex-wrap:wrap;justify-content:center;padding:8px 8px;gap:8px}.bar-contact{gap:12px}.bar-contact a:last-child{display:flex}.bar-cta{padding:5px 12px}}\n@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <div class="top-bar">
 <div class="shine"></div><div class="shine-2"></div><div class="moving-dot"></div>
-<div class="bar-message"><span class="spark"></span><span><i class="fa-solid fa-truck-fast" style="margin-right:4px"></i> Free shipping on orders over <strong>Rs. 2,000</strong> — Limited Time!</span></div>
+<div class="bar-message"><span class="spark"></span><span><i class="fa-solid fa-code" style="margin-right:5px"></i> Web Development <strong>•</strong> SEO <strong>•</strong> Digital Solutions</span></div>
 <div class="bar-contact">
 <a href="https://wa.me/923107454676" target="_blank" rel="noopener" class="whatsapp"><i class="fa-brands fa-whatsapp"></i>0310 7454676</a>
 <span class="divider"></span>
 <a href="mailto:info@webgork.online"><i class="fa-solid fa-envelope"></i>info@webgork.online</a>
 </div>
-<a href="#order" class="bar-cta"><i class="fa-solid fa-cart-shopping"></i>Order Now<i class="fa-solid fa-arrow-right"></i></a>
+<a href="https://webgork.online/#contact" target="_blank" rel="noopener" class="bar-cta"><i class="fa-solid fa-paper-plane"></i>Get a Free Quote<i class="fa-solid fa-arrow-right"></i></a>
 </div>
 </body>
 </html>
