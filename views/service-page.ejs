@@ -1,37 +1,94 @@
-<main class="service-page">
+<main class="service-page <%= service.slug === 'web-development' ? 'service-page-webdev' : '' %>">
   <nav class="service-breadcrumb" aria-label="Breadcrumb"><a href="/#services">Services</a><span aria-hidden="true"> / </span><%= service.title %></nav>
   <article>
-    <section class="service-hero">
-      <div class="service-hero-copy">
-        <p class="service-eyebrow">WebGork services · Karachi, Pakistan</p>
-        <h1><%= service.title %></h1>
-        <p class="service-intro"><%= service.intro %></p>
-        <div class="service-hero-actions">
-          <a class="service-cta" href="/#contact">Get a project estimate <span aria-hidden="true">→</span></a>
-          <a class="service-cta service-cta-secondary" href="/portfolio">Explore website demos</a>
+    <% if (service.slug === 'web-development') { %>
+      <section class="webdev-hero">
+        <div class="webdev-hero-copy">
+          <p class="webdev-kicker"><span></span> Web development studio · Karachi, Pakistan</p>
+          <h1>Websites that make your business <em>stand out.</em></h1>
+          <p class="webdev-lead">Custom website development for businesses ready to look more credible, reach more customers, and make it easier for people to take action.</p>
+          <div class="service-hero-actions">
+            <a class="service-cta" href="/#contact">Let's discuss your website <span aria-hidden="true">↗</span></a>
+            <a class="webdev-text-link" href="/portfolio">Explore our website demos <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="webdev-hero-proof" aria-label="WebGork development approach">
+            <span><b>01</b> Strategy-led structure</span>
+            <span><b>02</b> Responsive development</span>
+            <span><b>03</b> SEO-ready foundations</span>
+          </div>
         </div>
-      </div>
-      <img class="service-hero-image" src="<%= service.image %>" alt="<%= service.imageAlt %>" fetchpriority="high">
-    </section>
+        <div class="webdev-visual">
+          <div class="webdev-image-wrap">
+            <img src="<%= service.image %>" alt="<%= service.imageAlt %>" fetchpriority="high">
+            <div class="webdev-image-shade"></div>
+            <div class="webdev-image-caption"><span class="webdev-caption-dot"></span><span>Thoughtful design. Clean development.</span></div>
+          </div>
+          <div class="webdev-floating-card">
+            <span class="webdev-floating-icon" aria-hidden="true">↗</span>
+            <div><strong>Built around your goals</strong><small>Not a one-size-fits-all template</small></div>
+          </div>
+          <span class="webdev-visual-orbit" aria-hidden="true"></span>
+        </div>
+      </section>
 
-    <section class="service-details" aria-label="Service details">
-      <% service.sections.forEach(section => { %>
-        <div class="service-detail"><h2><%= section.heading %></h2><p><%= section.body %></p></div>
-      <% }) %>
-    </section>
+      <section class="webdev-intro-strip">
+        <p>From a focused business website to a tailored digital product, we shape the right solution around your customers and the way your business works.</p>
+        <a href="/#contact">Tell us what you need <span aria-hidden="true">↗</span></a>
+      </section>
 
-    <section class="service-features" aria-labelledby="service-features-title">
-      <h2 id="service-features-title">What we can build</h2>
-      <ul><% service.features.forEach(feature => { %><li><%= feature %></li><% }) %></ul>
-    </section>
+      <section class="webdev-offers" aria-labelledby="webdev-offers-title">
+        <div class="webdev-section-heading">
+          <div><p class="service-eyebrow">What we create</p><h2 id="webdev-offers-title">The right website for <em>your next move.</em></h2></div>
+          <p>Every project has a different job to do. We plan the structure, features and customer journey around the outcome you need.</p>
+        </div>
+        <div class="service-details">
+          <% service.sections.slice(0,3).forEach((section, index) => { %>
+            <section class="service-detail webdev-offer-card">
+              <span class="webdev-card-number">0<%= index + 1 %></span>
+              <div class="webdev-card-symbol" aria-hidden="true"><%= ['▤','⌘','◇'][index] %></div>
+              <h3><%= section.heading %></h3>
+              <p><%= section.body %></p>
+              <a href="/#contact" aria-label="Discuss <%= section.heading %> with WebGork">Discuss this solution <span aria-hidden="true">↗</span></a>
+            </section>
+          <% }) %>
+        </div>
+      </section>
+
+      <section class="webdev-showcase-band">
+        <div><p class="service-eyebrow">See the work in action</p><h2>Explore ideas brought to life.</h2><p>Browse interactive website concepts to get a feel for the layouts, features and experiences we can create for different types of businesses.</p><a class="webdev-band-link" href="/portfolio">Explore website demos <span aria-hidden="true">↗</span></a></div>
+        <div class="webdev-demo-stack" aria-hidden="true"><span class="webdev-demo-window webdev-demo-window-back"></span><span class="webdev-demo-window webdev-demo-window-front"><i></i><i></i><i></i><b></b><b></b><b></b></span><span class="webdev-demo-tag">WebGork / Selected concepts</span></div>
+      </section>
+
+      <section class="webdev-capabilities">
+        <div class="webdev-section-heading">
+          <div><p class="service-eyebrow">Made to work beautifully</p><h2>More than a good-looking <em>website.</em></h2></div>
+          <p>We consider the full experience: how the site looks, how it works, how people find information, and what happens when a visitor is ready to contact you.</p>
+        </div>
+        <div class="service-details webdev-capability-grid">
+          <% service.sections.slice(3).forEach((section, index) => { %>
+            <section class="service-detail"><span class="webdev-card-number">0<%= index + 4 %></span><h3><%= section.heading %></h3><p><%= section.body %></p></section>
+          <% }) %>
+        </div>
+        <div class="service-features">
+          <div><p class="service-eyebrow">Project capabilities</p><h2>What we can build together</h2><p class="webdev-feature-note">The final feature set is based on your goals, budget and agreed project scope.</p></div>
+          <ul><% service.features.forEach(feature => { %><li><%= feature %></li><% }) %></ul>
+        </div>
+      </section>
+    <% } else { %>
+      <section class="service-hero">
+        <div class="service-hero-copy"><p class="service-eyebrow">WebGork services · Karachi, Pakistan</p><h1><%= service.title %></h1><p class="service-intro"><%= service.intro %></p><div class="service-hero-actions"><a class="service-cta" href="/#contact">Get a project estimate <span aria-hidden="true">→</span></a><a class="service-cta service-cta-secondary" href="/portfolio">Explore website demos</a></div></div>
+        <img class="service-hero-image" src="<%= service.image %>" alt="<%= service.imageAlt %>" fetchpriority="high">
+      </section>
+      <section class="service-details" aria-label="Service details"><% service.sections.forEach(section => { %><div class="service-detail"><h2><%= section.heading %></h2><p><%= section.body %></p></div><% }) %></section>
+      <section class="service-features" aria-labelledby="service-features-title"><h2 id="service-features-title">How we can help</h2><ul><% service.features.forEach(feature => { %><li><%= feature %></li><% }) %></ul></section>
+    <% } %>
 
     <% if (service.slug === 'web-development') { %>
-      <section class="service-next-steps" aria-labelledby="service-next-title">
-        <p class="service-eyebrow">A straightforward process</p>
-        <h2 id="service-next-title">From first conversation to launch</h2>
+      <section class="service-next-steps webdev-process" aria-labelledby="service-next-title">
+        <div class="webdev-section-heading"><div><p class="service-eyebrow">A clear path forward</p><h2 id="service-next-title">From first conversation <em>to launch.</em></h2></div><p>No guesswork. We align on what needs to be built, what is included, and what happens next.</p></div>
         <ol>
           <li><strong>Understand the goal</strong><span>We discuss your business, audience, required pages, features and priorities.</span></li>
-          <li><strong>Agree on scope</strong><span>We outline deliverables, content needs, integrations, milestones and the project estimate.</span></li>
+          <li><strong>Agree on the scope</strong><span>We outline deliverables, content needs, integrations, milestones and the estimate.</span></li>
           <li><strong>Design and develop</strong><span>We build the agreed experience and keep the work aligned with the approved scope.</span></li>
           <li><strong>Test and launch</strong><span>We check key journeys across devices, prepare deployment and discuss post-launch support.</span></li>
         </ol>
@@ -39,33 +96,17 @@
     <% } %>
 
     <% if (Array.isArray(service.faqs) && service.faqs.length) { %>
-      <section class="service-faq" aria-labelledby="service-faq-title">
-        <p class="service-eyebrow">Helpful answers</p>
-        <h2 id="service-faq-title">Frequently asked questions</h2>
-        <% service.faqs.forEach((faq, index) => { %>
-          <details class="service-faq-item"<%= index === 0 ? ' open' : '' %>>
-            <summary><%= faq.question %></summary>
-            <p><%= faq.answer %></p>
-          </details>
-        <% }) %>
-      </section>
+      <section class="service-faq" aria-labelledby="service-faq-title"><p class="service-eyebrow">Helpful answers</p><h2 id="service-faq-title">Frequently asked questions</h2><% service.faqs.forEach((faq, index) => { %><details class="service-faq-item"<%= index === 0 ? ' open' : '' %>><summary><%= faq.question %></summary><p><%= faq.answer %></p></details><% }) %></section>
     <% } %>
 
     <% if (Array.isArray(service.relatedResources) && service.relatedResources.length) { %>
-      <section class="service-resources" aria-labelledby="service-resources-title">
-        <h2 id="service-resources-title">Related website development guides</h2>
-        <ul><% service.relatedResources.forEach(resource => { %><li><a href="<%= resource.url %>"><%= resource.title %></a></li><% }) %></ul>
-      </section>
+      <section class="service-resources" aria-labelledby="service-resources-title"><h2 id="service-resources-title">Related website development guides</h2><ul><% service.relatedResources.forEach(resource => { %><li><a href="<%= resource.url %>"><%= resource.title %></a></li><% }) %></ul></section>
     <% } %>
 
-    <section class="service-bottom-cta">
-      <p class="service-eyebrow">Have a project in mind?</p>
-      <h2>Let's plan a website around your business.</h2>
+    <section class="service-bottom-cta <%= service.slug === 'web-development' ? 'webdev-final-cta' : '' %>">
+      <p class="service-eyebrow">Have a project in mind?</p><h2><%= service.slug === 'web-development' ? 'Let’s build a website your customers remember.' : "Let's plan a website around your business." %></h2>
       <p>Tell us what you're building, what your customers need to do, and any features you have in mind. We'll discuss a practical next step.</p>
-      <div class="service-hero-actions">
-        <a class="service-cta" href="/#contact">Discuss your project <span aria-hidden="true">→</span></a>
-        <a class="service-cta service-cta-secondary" href="https://wa.me/923107454676?text=Hi%20WebGork%2C%20I%20want%20to%20discuss%20a%20website%20project." target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
-      </div>
+      <div class="service-hero-actions"><a class="service-cta" href="/#contact">Discuss your project <span aria-hidden="true">↗</span></a><a class="service-cta service-cta-secondary" href="https://wa.me/923107454676?text=Hi%20WebGork%2C%20I%20want%20to%20discuss%20a%20website%20project." target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a></div>
     </section>
   </article>
 </main>
