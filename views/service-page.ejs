@@ -1,20 +1,71 @@
 <main class="service-page">
-  <nav class="service-breadcrumb"><a href="/#services">Services</a><span aria-hidden="true"> / </span><%= service.title %></nav>
+  <nav class="service-breadcrumb" aria-label="Breadcrumb"><a href="/#services">Services</a><span aria-hidden="true"> / </span><%= service.title %></nav>
   <article>
     <section class="service-hero">
-      <div class="service-hero-copy"><p class="service-eyebrow">WebGork services</p><h1><%= service.title %></h1><p class="service-intro"><%= service.intro %></p><a class="service-cta" href="/#contact">Discuss your project <span aria-hidden="true">→</span></a></div>
+      <div class="service-hero-copy">
+        <p class="service-eyebrow">WebGork services · Karachi, Pakistan</p>
+        <h1><%= service.title %></h1>
+        <p class="service-intro"><%= service.intro %></p>
+        <div class="service-hero-actions">
+          <a class="service-cta" href="/#contact">Get a project estimate <span aria-hidden="true">→</span></a>
+          <a class="service-cta service-cta-secondary" href="/portfolio">Explore website demos</a>
+        </div>
+      </div>
       <img class="service-hero-image" src="<%= service.image %>" alt="<%= service.imageAlt %>" fetchpriority="high">
     </section>
-    <section class="service-details" aria-label="About this service">
-      <% service.sections.forEach(section => { %><div class="service-detail"><h2><%= section.heading %></h2><p><%= section.body %></p></div><% }) %>
+
+    <section class="service-details" aria-label="Service details">
+      <% service.sections.forEach(section => { %>
+        <div class="service-detail"><h2><%= section.heading %></h2><p><%= section.body %></p></div>
+      <% }) %>
     </section>
-    <section class="service-features"><h2>How we can help</h2><ul><% service.features.forEach(feature => { %><li><%= feature %></li><% }) %></ul></section>
-    <% if (Array.isArray(service.relatedResources) && service.relatedResources.length) { %>
-    <section class="service-resources" aria-labelledby="service-resources-title">
-      <h2 id="service-resources-title">Related guides and resources</h2>
-      <ul><% service.relatedResources.forEach(resource => { %><li><a href="<%= resource.url %>"><%= resource.title %></a></li><% }) %></ul>
+
+    <section class="service-features" aria-labelledby="service-features-title">
+      <h2 id="service-features-title">What we can build</h2>
+      <ul><% service.features.forEach(feature => { %><li><%= feature %></li><% }) %></ul>
     </section>
+
+    <% if (service.slug === 'web-development') { %>
+      <section class="service-next-steps" aria-labelledby="service-next-title">
+        <p class="service-eyebrow">A straightforward process</p>
+        <h2 id="service-next-title">From first conversation to launch</h2>
+        <ol>
+          <li><strong>Understand the goal</strong><span>We discuss your business, audience, required pages, features and priorities.</span></li>
+          <li><strong>Agree on scope</strong><span>We outline deliverables, content needs, integrations, milestones and the project estimate.</span></li>
+          <li><strong>Design and develop</strong><span>We build the agreed experience and keep the work aligned with the approved scope.</span></li>
+          <li><strong>Test and launch</strong><span>We check key journeys across devices, prepare deployment and discuss post-launch support.</span></li>
+        </ol>
+      </section>
     <% } %>
-    <section class="service-bottom-cta"><h2>Have a project in mind?</h2><p>Tell us what you need and we can talk through the next steps.</p><a class="service-cta" href="/#contact">Let's talk <span aria-hidden="true">→</span></a></section>
+
+    <% if (Array.isArray(service.faqs) && service.faqs.length) { %>
+      <section class="service-faq" aria-labelledby="service-faq-title">
+        <p class="service-eyebrow">Helpful answers</p>
+        <h2 id="service-faq-title">Frequently asked questions</h2>
+        <% service.faqs.forEach((faq, index) => { %>
+          <details class="service-faq-item"<%= index === 0 ? ' open' : '' %>>
+            <summary><%= faq.question %></summary>
+            <p><%= faq.answer %></p>
+          </details>
+        <% }) %>
+      </section>
+    <% } %>
+
+    <% if (Array.isArray(service.relatedResources) && service.relatedResources.length) { %>
+      <section class="service-resources" aria-labelledby="service-resources-title">
+        <h2 id="service-resources-title">Related website development guides</h2>
+        <ul><% service.relatedResources.forEach(resource => { %><li><a href="<%= resource.url %>"><%= resource.title %></a></li><% }) %></ul>
+      </section>
+    <% } %>
+
+    <section class="service-bottom-cta">
+      <p class="service-eyebrow">Have a project in mind?</p>
+      <h2>Let's plan a website around your business.</h2>
+      <p>Tell us what you're building, what your customers need to do, and any features you have in mind. We'll discuss a practical next step.</p>
+      <div class="service-hero-actions">
+        <a class="service-cta" href="/#contact">Discuss your project <span aria-hidden="true">→</span></a>
+        <a class="service-cta service-cta-secondary" href="https://wa.me/923107454676?text=Hi%20WebGork%2C%20I%20want%20to%20discuss%20a%20website%20project." target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+      </div>
+    </section>
   </article>
 </main>
