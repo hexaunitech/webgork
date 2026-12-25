@@ -609,41 +609,109 @@
   },
   {
     "slug": "website-maintenance",
-    "title": "Website Maintenance & Support",
-    "metaTitle": "Website Maintenance Services | WebGork",
-    "description": "Keep your website secure, updated and dependable with WebGork website maintenance. Get practical help with backups, bug fixes, updates, monitoring and performance checks.",
+    "title": "Website Maintenance & Support Services",
+    "metaTitle": "Website Maintenance Services in Pakistan | WebGork",
+    "description": "Keep your business website updated, secure and reliable with WebGork website maintenance services in Pakistan. Get planned updates, backups, bug fixes, monitoring and technical support.",
     "keywords": [
       "website maintenance services Pakistan",
-      "website support and maintenance",
-      "website security updates",
-      "website backup service",
-      "website bug fixes",
-      "WordPress website maintenance"
+      "website maintenance company Pakistan",
+      "website support services Pakistan",
+      "website maintenance Karachi",
+      "business website maintenance",
+      "website security and updates",
+      "website backup and restore service",
+      "website bug fixing services",
+      "WordPress website maintenance Pakistan",
+      "website performance monitoring",
+      "website technical support",
+      "website care plans Pakistan"
     ],
     "image": "https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1600&q=80",
     "imageAlt": "Technician reviewing a computer system during maintenance",
-    "intro": "A website needs attention after launch. WebGork helps keep business websites healthy through planned updates, backups, troubleshooting and practical technical support. Maintenance work is scoped around your platform, current condition and the level of support your team needs.",
+    "intro": "A business website needs regular care after launch. Outdated software, broken forms, expired certificates, missing backups and small technical faults can quietly affect customer trust and enquiries. WebGork provides practical website maintenance and support for businesses in Pakistan, with work planned around your platform, website condition and operational needs. We agree the tasks, frequency, access and response expectations before maintenance begins.",
     "sections": [
       {
-        "heading": "Updates, fixes and compatibility checks",
-        "body": "We help review and apply relevant platform, dependency and plugin updates, test important site functions, and investigate issues that appear after changes. Work is planned carefully to reduce avoidable disruption."
+        "heading": "Routine website updates and compatibility checks",
+        "body": "Websites rely on platforms, themes, plugins, libraries and other dependencies that may need updates over time. We review relevant updates, check compatibility and test important pages and functions after agreed changes. The process is adapted to your website rather than applying updates blindly."
       },
       {
-        "heading": "Backups, security and availability",
-        "body": "A maintenance routine can include backup checks, security configuration reviews, SSL and domain checks, uptime monitoring recommendations, and guidance for restoring a site if something goes wrong. No website can be promised to be completely risk-free, so preparation matters."
+        "heading": "Backups and restore-readiness",
+        "body": "A backup is useful only if it can be accessed and restored when needed. We can help configure scheduled backups, define retention and storage arrangements, and check restore readiness within the agreed scope. Backup frequency, storage location and responsibility for recovery are confirmed before work starts."
       },
       {
-        "heading": "Performance and content support",
-        "body": "As a site grows, images, scripts, content and integrations can affect performance. We can help resolve layout or functionality bugs, improve slow pages, and make agreed content or technical updates so the website remains useful."
+        "heading": "Security, SSL and website health checks",
+        "body": "We review practical website health items such as HTTPS and certificate status, domain configuration, software update needs, access permissions and common security weaknesses. No website can be guaranteed completely risk-free, but sensible maintenance and clear access controls help reduce avoidable exposure."
+      },
+      {
+        "heading": "Fix broken pages, forms and website functionality",
+        "body": "A broken contact form, layout issue, missing image or failed integration can cost a business an enquiry. We investigate reported faults, reproduce issues where possible and implement agreed fixes. Larger rebuilds, new features and third-party provider problems are assessed separately from routine support."
+      },
+      {
+        "heading": "Monitor performance and resolve technical issues",
+        "body": "As content and integrations grow, websites can become slower or less reliable. We can review important pages, loading behaviour, server errors and resource usage, then recommend practical improvements. Where a problem is caused by hosting or an external provider, we identify that dependency clearly."
+      },
+      {
+        "heading": "Content updates and small website improvements",
+        "body": "Keep business information current with agreed text, image, service, pricing or contact-detail updates. Depending on your platform and support scope, we can also make small layout refinements and minor functionality adjustments. New page builds and larger development work are estimated separately."
+      },
+      {
+        "heading": "Maintenance plans with clear scope and responsibilities",
+        "body": "Every website has different needs. Before support begins, we confirm the platform, access required, included maintenance tasks, check frequency, support channel and response expectations. Hosting, paid licences, premium plugins and third-party subscriptions are identified separately so responsibilities remain clear."
       }
     ],
     "features": [
-      "Routine software and dependency updates",
-      "Website backups and restore-readiness checks",
-      "Bug fixes and troubleshooting",
-      "Security, SSL and domain configuration reviews",
-      "Uptime and performance checks",
-      "Content, layout and small feature updates"
+      "Routine CMS, plugin, theme and dependency updates",
+      "Website backup configuration and restore-readiness checks",
+      "Security, SSL and domain health reviews",
+      "Bug fixing and website troubleshooting",
+      "Contact form and key functionality checks",
+      "Performance and uptime review guidance",
+      "Content, image and small layout updates",
+      "Technical support with agreed scope and response expectations"
+    ],
+    "relatedResources": [
+      {
+        "title": "Website Hosting & Server Management",
+        "url": "/services/hosting"
+      },
+      {
+        "title": "Website Speed Optimization Services",
+        "url": "/services/speed-optimization"
+      },
+      {
+        "title": "Custom Website Development",
+        "url": "/services/web-development"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is included in website maintenance?",
+        "answer": "Depending on the agreed plan, maintenance can include software updates, backups, restore-readiness checks, security and SSL reviews, bug fixes, form checks, performance reviews and small content updates. The exact tasks and frequency are confirmed before support starts."
+      },
+      {
+        "question": "Do you provide website maintenance in Pakistan?",
+        "answer": "Yes. WebGork is based in Karachi and can discuss website maintenance and technical support for businesses in Pakistan. The website platform, access requirements and support scope are reviewed before confirming the work."
+      },
+      {
+        "question": "Can you maintain a website that another developer built?",
+        "answer": "Usually, after reviewing its platform, codebase, hosting setup and available access. We first assess the website's condition and dependencies so that existing issues or limitations are understood before changes are made."
+      },
+      {
+        "question": "Do you provide WordPress website maintenance?",
+        "answer": "We can assess WordPress websites for updates, plugin and theme compatibility, backups, security checks and troubleshooting. The available work depends on the site's configuration, licences and access."
+      },
+      {
+        "question": "Will you back up my website before updates?",
+        "answer": "Backup arrangements can be included in the maintenance scope. We confirm what is backed up, where it is stored and whether a restore-readiness check is included before carrying out higher-impact changes."
+      },
+      {
+        "question": "Can you fix a broken contact form or website bug?",
+        "answer": "We can investigate issues such as failed forms, broken layouts, missing content and common functionality faults. If the cause is an external service, hosting provider or a larger architectural problem, we explain the dependency and scope the next step."
+      },
+      {
+        "question": "How much does website maintenance cost in Pakistan?",
+        "answer": "Pricing depends on the platform, website size, update frequency, support expectations and whether monitoring or ongoing development is required. We review your website and agree the included tasks before preparing a quote."
+      }
     ]
   }
 ]
