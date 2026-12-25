@@ -2,53 +2,58 @@
   {
     "slug": "web-development",
     "title": "Custom Website Development",
-    "metaTitle": "Custom Website Development in Pakistan | WebGork",
-    "description": "Need a business website or custom web application? WebGork provides custom website development in Karachi, Pakistan, from responsive company sites to ecommerce and tailored web solutions.",
+    "metaTitle": "Custom Website Development Company in Pakistan | WebGork",
+    "description": "Looking for a website development company in Pakistan? WebGork builds custom business websites, ecommerce stores and web applications for businesses in Karachi and beyond.",
     "keywords": [
       "custom website development Pakistan",
-      "custom website development",
-      "custom web development",
-      "website design and development Pakistan",
-      "business website development",
+      "website development company Pakistan",
       "web development company Karachi",
+      "business website development",
+      "custom web development",
       "ecommerce website development Pakistan",
-      "custom web applications",
+      "website design and development",
       "responsive website development",
-      "backend and API development"
+      "custom web application development",
+      "website developers Pakistan"
     ],
     "image": "https://images.unsplash.com/photo-1618477388954-7852f32655ec?auto=format&fit=crop&w=1600&q=80",
     "imageAlt": "Developer working at a laptop with code on screen",
-    "intro": "WebGork provides custom website development for businesses in Karachi and across Pakistan. We plan and build responsive business websites, ecommerce stores, and tailored web applications around your goals, customers, and day-to-day workflows. Each project starts with a clear scope and considers usability, technical SEO foundations, performance, and long-term maintenance.",
+    "intro": "WebGork is a website development studio based in Karachi, Pakistan, building custom websites for businesses that need more than a generic template. From professional company websites and lead-generation landing pages to ecommerce stores and custom web applications, we plan each project around your customers, goals and day-to-day operations. We work with businesses in Pakistan and can discuss suitable projects with clients in international markets.",
     "sections": [
       {
-        "heading": "Business websites built around your goals",
-        "body": "A business website should make it easy for visitors to understand what you offer and take the next step. We plan clear page structures, service information, contact journeys, and responsive layouts around your audience and business objectives."
+        "heading": "Business websites that turn visitors into enquiries",
+        "body": "Your website should quickly explain what your business offers, build trust and make the next step obvious. We plan service pages, clear calls to action, contact journeys and responsive layouts around the people you want to reach—whether the goal is more enquiries, bookings or product sales."
       },
       {
-        "heading": "Custom web applications and integrations",
-        "body": "When a standard website is not enough, a tailored application can support workflows such as customer portals, booking, dashboards, product catalogues, and business-specific tools. Depending on the agreed scope, development can include frontend interfaces, backend logic, databases, APIs, and third-party integrations."
+        "heading": "Custom web applications and business systems",
+        "body": "When an off-the-shelf website cannot support the way your business works, a custom web application may be a better fit. Depending on the agreed scope, we can build customer portals, booking flows, dashboards, product catalogues and tailored tools with frontend interfaces, backend logic, databases and API integrations."
       },
       {
-        "heading": "Ecommerce website development",
-        "body": "An online store needs more than product pages. Its catalogue, cart, checkout, order management, payment options, and delivery workflow should work together. We plan the required customer and admin journeys before choosing an implementation that fits the store's size and operations."
+        "heading": "Ecommerce website development in Pakistan",
+        "body": "A successful online store needs a clear product catalogue and a reliable buying journey. We plan product pages, cart and checkout flows, order management, payment options and delivery requirements around your products and operations. The exact platform and integrations are selected after understanding your store's needs."
       },
       {
-        "heading": "Responsive, accessible, and search-friendly foundations",
-        "body": "We use semantic page structure, descriptive content, accessible interface patterns, and responsive layouts. Technical foundations can include crawlable navigation, page metadata, canonical URLs, structured data where relevant, and performance-conscious assets. These practices support discoverability but do not guarantee search rankings."
+        "heading": "Technical SEO, mobile experience and performance",
+        "body": "We build with semantic page structure, descriptive headings, crawlable navigation, useful metadata and responsive layouts. We also consider image weight, scripts and page performance during development. These foundations help search engines understand your pages and give visitors a smoother experience, but no development approach can guarantee rankings."
       },
       {
-        "heading": "A clear process from scope to launch",
-        "body": "Projects move through requirements, planning, design and development, testing, deployment, and agreed post-launch support. The scope, integrations, content responsibilities, and maintenance needs are clarified before work begins so expectations remain practical."
+        "heading": "A defined development process and project scope",
+        "body": "Before development begins, we clarify your goals, required pages, features, content responsibilities, integrations and priorities. The project then moves through planning, design and development, testing, deployment and any agreed post-launch support. You know what is included and what the next milestone is."
+      },
+      {
+        "heading": "Website projects for Pakistan and international businesses",
+        "body": "Based in Karachi, WebGork is positioned to discuss website projects with businesses in Pakistan and clients in international markets. We can review your audience, time zone, required features and communication needs before confirming whether the project is a suitable fit."
       }
     ],
     "features": [
       "Custom business website design and development",
+      "Lead-generation websites and landing pages",
       "Responsive company websites and service pages",
-      "Ecommerce catalogues, carts, and checkout workflows",
-      "Custom web applications, portals, and dashboards",
-      "Backend, database, API, and third-party integrations",
+      "Ecommerce catalogues, carts and checkout workflows",
+      "Custom web applications, portals and dashboards",
+      "Backend, database, API and third-party integrations",
       "Semantic structure and technical SEO foundations",
-      "Testing, deployment, and maintenance planning"
+      "Testing, deployment and maintenance planning"
     ],
     "relatedResources": [
       {
@@ -71,23 +76,27 @@
     "faqs": [
       {
         "question": "How much does a business website cost in Pakistan?",
-        "answer": "The cost depends on the number of pages, design requirements, content, integrations, ecommerce features, and ongoing support. Share your requirements with WebGork and we can discuss a suitable scope before quoting."
+        "answer": "The cost depends on the number of pages, design requirements, content, integrations and features such as ecommerce or customer portals. Share your requirements with WebGork and we can discuss a suitable scope before preparing an estimate."
       },
       {
         "question": "How long does custom website development take?",
-        "answer": "The timeline depends on the project scope, content readiness, design feedback, and integrations. A focused business website usually needs less work than a custom portal or ecommerce platform, so we confirm milestones after understanding the requirements."
+        "answer": "The timeline depends on the project scope, content readiness, design feedback and integrations. A focused business website generally requires less work than a custom portal or ecommerce platform. We confirm milestones after understanding your requirements."
       },
       {
         "question": "Can you develop an ecommerce website for a Pakistani business?",
-        "answer": "Yes. Ecommerce scope can include product catalogues, cart and checkout journeys, order management, delivery workflows, and payment options available to the business. The exact setup is agreed before development."
+        "answer": "Yes. Ecommerce scope can include product catalogues, cart and checkout journeys, order management, delivery workflows and payment options suitable for your business. The exact setup is agreed before development."
+      },
+      {
+        "question": "Do you work with businesses outside Pakistan?",
+        "answer": "WebGork is based in Karachi and can discuss suitable website projects with businesses in international markets. We review the project requirements, communication needs and scope before confirming the engagement."
       },
       {
         "question": "Will my website work on mobile and be SEO-friendly?",
-        "answer": "We build responsive layouts and include technical SEO foundations such as semantic HTML, descriptive page structure, crawlable links, metadata, and performance-conscious assets. Rankings depend on many factors beyond development alone."
+        "answer": "We build responsive layouts and include technical SEO foundations such as semantic HTML, descriptive page structure, crawlable links, metadata and performance-conscious assets. Search rankings depend on many factors beyond development alone."
       },
       {
         "question": "Do you provide website maintenance after launch?",
-        "answer": "Post-launch support and maintenance can be included when agreed in the project scope. This may cover updates, backups, bug fixes, monitoring, and further improvements."
+        "answer": "Post-launch support and maintenance can be included when agreed in the project scope. This may cover updates, backups, bug fixes, monitoring and further improvements."
       }
     ]
   },
