@@ -100,7 +100,7 @@
     <% } %>
 
     <% if (Array.isArray(service.relatedResources) && service.relatedResources.length) { %>
-      <section class="service-resources" aria-labelledby="service-resources-title"><h2 id="service-resources-title">Related website development guides</h2><ul><% service.relatedResources.forEach(resource => { %><li><a href="<%= resource.url %>"><%= resource.title %></a></li><% }) %></ul></section>
+      <section class="service-resources" aria-labelledby="service-resources-title"><h2 id="service-resources-title">Related guides & resources</h2><ul><% service.relatedResources.forEach(resource => { %><li><a href="<%= resource.url %>"><%= resource.title %></a></li><% }) %></ul></section>
     <% } %>
 
     <section class="service-bottom-cta <%= service.slug === 'web-development' ? 'webdev-final-cta' : '' %>">
