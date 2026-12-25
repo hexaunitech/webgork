@@ -200,38 +200,61 @@
   },
   {
     "slug": "seo",
-    "title": "Search Engine Optimization (SEO)",
-    "metaTitle": "SEO Services | Technical and On-Page SEO | WebGork",
-    "description": "Improve your website's search visibility with technical SEO, on-page improvements, structured content, and a practical measurement plan.",
+    "title": "SEO Services",
+    "metaTitle": "SEO Services in Pakistan | Technical, Local & On-Page SEO | WebGork",
+    "description": "Grow your website's search visibility with practical SEO services in Pakistan. WebGork helps businesses with technical SEO, on-page improvements, local search optimisation, content structure and performance measurement.",
     "keywords": [
-      "SEO services",
-      "technical SEO",
-      "on-page SEO",
-      "local SEO",
-      "search optimization"
+      "SEO services Pakistan",
+      "SEO company Pakistan",
+      "SEO agency Karachi",
+      "SEO services Karachi",
+      "technical SEO services",
+      "on-page SEO services",
+      "local SEO Pakistan",
+      "Google Maps SEO Pakistan",
+      "website SEO audit",
+      "SEO for small businesses Pakistan",
+      "website search engine optimization",
+      "SEO consultant Pakistan"
     ],
     "image": "https://images.unsplash.com/photo-1709281847780-2b34c28853c0?auto=format&fit=crop&w=1600&q=80",
     "imageAlt": "Professional reviewing an SEO focused laptop workspace",
-    "intro": "Search optimization helps the right people find useful pages on your site. We focus on the technical and on-page foundations that make your content easier to crawl, understand, and use.",
+    "intro": "Want more relevant people to find your business through Google? WebGork helps businesses improve the parts of SEO they can control: technical accessibility, useful page content, local search signals and a clear measurement process. We start by understanding your website, services and target customers, then prioritise work based on evidence rather than promising instant rankings.",
     "sections": [
       {
-        "heading": "Technical SEO foundations",
-        "body": "We review crawlability, indexing signals, canonical URLs, redirects, internal links, and page structure. Fixing these foundations helps search engines reach the pages you want discovered."
+        "heading": "Technical SEO: make important pages accessible",
+        "body": "We review the foundations that help search engines discover and understand your website, including crawling, indexing directives, XML sitemaps, canonical URLs, redirects, page structure and internal links. We prioritise issues that affect important pages and verify fixes after implementation."
       },
       {
-        "heading": "Useful on-page improvements",
-        "body": "Clear page titles, descriptive headings, helpful content, and relevant internal links make pages easier to understand for both visitors and search systems. We align improvements with what each page is meant to answer."
+        "heading": "On-page SEO: align pages with real search intent",
+        "body": "We improve page titles, meta descriptions, headings, content structure and contextual internal links so each important page has a clear purpose. Recommendations are based on the service you offer and the questions potential customers are likely to ask—not keyword repetition."
       },
       {
-        "heading": "Measure and refine",
-        "body": "SEO takes ongoing attention. We use available search and analytics data to identify opportunities, monitor changes, and prioritize work that supports your business goals."
+        "heading": "Local SEO: help nearby customers find your business",
+        "body": "For eligible local businesses, we review website location signals, service-area information and Google Business Profile guidance. We focus on accurate business details, useful local landing-page content and consistent customer information. We do not create fake locations or promise a fixed Maps position."
+      },
+      {
+        "heading": "Content strategy built around business opportunities",
+        "body": "We identify gaps between what your website offers and what potential customers search for. This can include improving existing service pages, planning useful supporting articles and connecting informational content to relevant service pages through natural internal links."
+      },
+      {
+        "heading": "Measure progress and prioritise the next work",
+        "body": "We use available Search Console and analytics data to review impressions, clicks, queries and landing-page performance. SEO is an ongoing process, so we use the evidence to decide what to improve next and explain what the data can—and cannot—prove."
+      },
+      {
+        "heading": "A practical SEO plan, not ranking guarantees",
+        "body": "Every website starts from a different position. We review your current setup, competitors, available resources and business goals before agreeing priorities. Search results change and no agency can guarantee a specific ranking, traffic level or number of leads."
       }
     ],
     "features": [
-      "Technical SEO review and fixes",
-      "On-page titles, headings, and content structure",
-      "Internal linking and site architecture",
-      "Search visibility measurement and recommendations"
+      "Technical SEO audit and prioritised issue list",
+      "Crawlability, indexing and sitemap checks",
+      "Canonical, redirect and URL structure review",
+      "Page titles, meta descriptions and heading improvements",
+      "Service-page content and search-intent recommendations",
+      "Contextual internal linking and site architecture",
+      "Local SEO and Google Business Profile guidance",
+      "Search Console performance review and reporting"
     ],
     "relatedResources": [
       {
@@ -239,8 +262,38 @@
         "url": "/blogs/technical-seo-checklist"
       },
       {
-        "title": "Custom Website Development Guide",
-        "url": "/blogs/custom-website-development-guide"
+        "title": "How to Rank Your Business on Google Maps in Pakistan",
+        "url": "/blogs/rank-business-google-maps-pakistan-2027"
+      },
+      {
+        "title": "Web Design for Plumbers: 12 Features Every Plumbing Website Needs",
+        "url": "/blogs/web-design-for-plumbers-website-features"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How long does SEO take to show results?",
+        "answer": "SEO timelines vary with your website's current condition, competition, content, location and the work required. Some technical fixes can be verified quickly, while meaningful search visibility changes often take months. We review progress using available search data rather than promising a fixed timeline."
+      },
+      {
+        "question": "Do you provide SEO services for businesses in Pakistan?",
+        "answer": "Yes. WebGork is based in Karachi and can discuss SEO requirements for businesses in Pakistan and suitable international projects. The plan depends on your target audience, locations served, website and competition."
+      },
+      {
+        "question": "Can you help my business rank on Google Maps?",
+        "answer": "We can review local SEO foundations and provide Google Business Profile guidance for eligible businesses. Local results depend on relevance, distance and prominence, so no agency can guarantee a number-one Maps position."
+      },
+      {
+        "question": "What is included in a technical SEO audit?",
+        "answer": "A technical review can cover crawling and indexing, sitemap and canonical signals, redirects, URL structure, internal links, mobile usability and performance-related issues. The exact scope depends on your website platform and size."
+      },
+      {
+        "question": "Do you guarantee first-page Google rankings?",
+        "answer": "No. Google rankings depend on many factors outside any agency's control, including competition and search-system changes. We focus on clear deliverables, sound implementation and transparent measurement instead of guaranteed positions."
+      },
+      {
+        "question": "Can you improve SEO on my existing website without rebuilding it?",
+        "answer": "Often, yes. Many issues involving metadata, content structure, internal links, redirects and indexing can be improved without a full rebuild. We first check the platform and technical constraints to determine what is practical."
       }
     ]
   },
