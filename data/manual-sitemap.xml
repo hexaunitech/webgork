@@ -3,6 +3,7 @@
   <url><loc>{{SITE_URL}}/</loc></url>
   <url><loc>{{SITE_URL}}/blogs</loc></url>
   <url><loc>{{SITE_URL}}/services/web-development</loc></url>
+  <url><loc>{{SITE_URL}}/services/ecommerce-website-development</loc></url>
   <url><loc>{{SITE_URL}}/services/seo</loc></url>
   <url><loc>{{SITE_URL}}/services/speed-optimization</loc></url>
   <url><loc>{{SITE_URL}}/services/hosting</loc></url>
